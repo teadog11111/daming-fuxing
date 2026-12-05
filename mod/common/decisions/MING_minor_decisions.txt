@@ -1,0 +1,627 @@
+MING_mil_dec_cat = {
+	MING_md_02 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_total_war NOT = { has_country_flag = MING_md_02_done } }
+		complete_effect = {
+			set_country_flag = MING_md_02_done
+			add_war_support = 0.05
+			add_ideas = MING_idea_war_empire
+			# MING_EXTRA_EFFECTS
+			add_ideas = war_economy
+			# MING_BUFF
+			add_ideas = MING_buff_eco
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_03 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_heavenly_army NOT = { has_country_flag = MING_md_03_done } }
+		complete_effect = {
+			set_country_flag = MING_md_03_done
+			add_ideas = MING_idea_immortal_guard
+			army_experience = 50
+			add_to_variable = {MING_mandate=10}
+			# MING_EXTRA2
+			add_manpower = 40000
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 6000 }
+			# MING_BUFF
+			add_ideas = MING_buff_army
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_07 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_divine_artillery NOT = { has_country_flag = MING_md_07_done } }
+		complete_effect = {
+			set_country_flag = MING_md_07_done
+			add_ideas = MING_idea_war_machine
+			add_war_support = 0.05
+			# MING_EXTRA_EFFECTS
+			random_owned_state = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_army
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_08 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_moon_colony NOT = { has_country_flag = MING_md_08_done } }
+		complete_effect = {
+			set_country_flag = MING_md_08_done
+			add_ideas = MING_idea_moon_fleet
+			navy_experience = 50
+			# MING_FLAVOR
+			add_equipment_to_stockpile = { type = convoy amount = 60 }
+			random_owned_state = { add_building_construction = { type = naval_base level = 2 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_navy
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_10 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_air_superiority NOT = { has_country_flag = MING_md_10_done } }
+		complete_effect = {
+			set_country_flag = MING_md_10_done
+			add_ideas = MING_idea_sky_armada
+			# MING_EXTRA2
+			random_owned_state = { add_building_construction = { type = air_base level = 2 instant_build = yes } }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 3000 }
+			# MING_BUFF
+			add_ideas = MING_buff_air
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_12 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_grand_review NOT = { has_country_flag = MING_md_12_done } }
+		complete_effect = {
+			set_country_flag = MING_md_12_done
+			add_command_power = 25
+			add_ideas = MING_idea_special_forces
+			# MING_EXTRA2
+			add_manpower = 40000
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 6000 }
+			# MING_BUFF
+			add_ideas = MING_buff_army
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_13 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_divine_artillery NOT = { has_country_flag = MING_md_13_done } }
+		complete_effect = {
+			set_country_flag = MING_md_13_done
+			add_ideas = MING_idea_artillery_doctrine
+			# MING_EXTRA2
+			add_manpower = 40000
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 6000 }
+			# MING_BUFF
+			add_ideas = MING_buff_army
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_30 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_weishuo_reform NOT = { has_country_flag = MING_md_30_done } }
+		complete_effect = {
+			set_country_flag = MING_md_30_done
+			add_ideas = MING_idea_dragon_cavalry
+			army_experience = 25
+			# MING_EXTRA_EFFECTS
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 8000 }
+			add_war_support = 0.05
+			# MING_BUFF
+			add_ideas = MING_buff_army
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_36 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_marines NOT = { has_country_flag = MING_md_36_done } }
+		complete_effect = {
+			set_country_flag = MING_md_36_done
+			add_ideas = MING_idea_river_fleet
+			# MING_EXTRA2
+			add_equipment_to_stockpile = { type = convoy amount = 30 }
+			random_owned_state = { add_building_construction = { type = naval_base level = 2 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_navy
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_40 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_weishuo_reform NOT = { has_country_flag = MING_md_40_done } }
+		complete_effect = {
+			set_country_flag = MING_md_40_done
+			army_experience = 50
+			add_ideas = MING_idea_armor_corps
+			# MING_EXTRA2
+			add_manpower = 40000
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 6000 }
+			# MING_BUFF
+			add_ideas = MING_buff_army
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
+
+MING_pol_dec_cat = {
+	MING_md_01 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_league_exit NOT = { has_country_flag = MING_md_01_done } }
+		complete_effect = {
+			set_country_flag = MING_md_01_done
+			add_political_power = 100
+			add_ideas = MING_idea_suzerain
+			# MING_EXTRA3
+			if = { limit = { country_exists = SIA SIA = { NOT = { is_puppet_of = ROOT } } } puppet = SIA }
+			add_political_power = 75
+			# MING_BUFF
+			add_ideas = MING_buff_politics
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_04 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_star_navigation NOT = { has_country_flag = MING_md_04_done } }
+		complete_effect = {
+			set_country_flag = MING_md_04_done
+			add_ideas = MING_idea_eternal_engine
+			add_research_slot = 1
+			add_to_variable = {MING_mandate=10}
+			# MING_FLAVOR
+			random_owned_state = { add_resource = { type = oil amount = 40 } }
+			random_owned_state = { add_building_construction = { type = synthetic_refinery level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_research
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_05 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_star_fleet NOT = { has_country_flag = MING_md_05_done } }
+		complete_effect = {
+			set_country_flag = MING_md_05_done
+			add_ideas = MING_idea_ocean_of_stars
+			add_war_support = 0.05
+			country_event = MING.19
+			# MING_FLAVOR
+			add_equipment_to_stockpile = { type = convoy amount = 40 }
+			random_owned_state = { add_building_construction = { type = naval_base level = 2 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_navy
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_06 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_divine_theocracy NOT = { has_country_flag = MING_md_06_done } }
+		complete_effect = {
+			set_country_flag = MING_md_06_done
+			add_ideas = MING_idea_stellar_empire
+			country_event = MING.3
+			add_stability = 0.10
+			add_war_support = 0.10
+			add_to_variable = {MING_mandate=20}
+			# MING_FLAVOR
+			random_owned_state = { add_building_construction = { type = air_base level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = radar_station level = 2 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_eco
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_11 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_conquer_japan NOT = { has_country_flag = MING_md_11_done } }
+		complete_effect = {
+			set_country_flag = MING_md_11_done
+			add_war_support = 0.05
+			add_ideas = MING_idea_divine_punishment
+			# MING_EXTRA2
+			if = { limit = { country_exists = JAP } create_wargoal = { type = annex_everything target = JAP } }
+			add_command_power = 30
+			# MING_BUFF
+			add_ideas = MING_buff_eco
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_15 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_jet_program NOT = { has_country_flag = MING_md_15_done } }
+		complete_effect = {
+			set_country_flag = MING_md_15_done
+			add_research_slot = 1
+			add_ideas = MING_idea_aerospace
+			# MING_FLAVOR
+			random_owned_state = { add_building_construction = { type = air_base level = 3 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = radar_station level = 2 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_air
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_17 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_pacific_campaign NOT = { has_country_flag = MING_md_17_done } }
+		complete_effect = {
+			set_country_flag = MING_md_17_done
+			add_stability = 0.05
+			add_ideas = MING_idea_home_front
+			# MING_EXTRA_EFFECTS
+			add_ideas = service_by_requirement
+			# MING_BUFF
+			add_ideas = MING_buff_politics
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_21 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_expand_13 NOT = { has_country_flag = MING_md_21_done } }
+		complete_effect = {
+			set_country_flag = MING_md_21_done
+			# MING_EXTRA4
+			random_owned_state = { add_building_construction = { type = air_base level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_air
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_22 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_expand_14 NOT = { has_country_flag = MING_md_22_done } }
+		complete_effect = {
+			set_country_flag = MING_md_22_done
+			# MING_EXTRA4
+			random_owned_state = { add_building_construction = { type = air_base level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_air
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_23 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_expand_15 NOT = { has_country_flag = MING_md_23_done } }
+		complete_effect = {
+			set_country_flag = MING_md_23_done
+			# MING_EXTRA4
+			random_owned_state = { add_building_construction = { type = air_base level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_air
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_24 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_expand_16 NOT = { has_country_flag = MING_md_24_done } }
+		complete_effect = {
+			set_country_flag = MING_md_24_done
+			# MING_EXTRA4
+			random_owned_state = { add_building_construction = { type = air_base level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_air
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_25 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_expand_33 NOT = { has_country_flag = MING_md_25_done } }
+		complete_effect = {
+			set_country_flag = MING_md_25_done
+			# MING_EXTRA4
+			add_political_power = 100
+			add_stability = 0.03
+			# MING_BUFF
+			add_ideas = MING_buff_politics
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_26 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_expand_34 NOT = { has_country_flag = MING_md_26_done } }
+		complete_effect = {
+			set_country_flag = MING_md_26_done
+			# MING_EXTRA4
+			add_political_power = 100
+			add_stability = 0.03
+			# MING_BUFF
+			add_ideas = MING_buff_politics
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_27 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_expand_35 NOT = { has_country_flag = MING_md_27_done } }
+		complete_effect = {
+			set_country_flag = MING_md_27_done
+			# MING_EXTRA4
+			add_political_power = 100
+			add_stability = 0.03
+			# MING_BUFF
+			add_ideas = MING_buff_politics
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_28 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_expand_36 NOT = { has_country_flag = MING_md_28_done } }
+		complete_effect = {
+			set_country_flag = MING_md_28_done
+			# MING_EXTRA4
+			load_oob = "MING_divine_guard"
+			set_country_flag = MING_shenji_unlocked
+			add_equipment_to_stockpile = { type = MING_shenji_equipment_1 amount = 1000 }
+			# MING_BUFF
+			add_ideas = MING_buff_army
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_29 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_reform_grand_secretariat NOT = { has_country_flag = MING_md_29_done } }
+		complete_effect = {
+			set_country_flag = MING_md_29_done
+			add_ideas = MING_idea_moon_censorate
+			add_stability = 0.05
+			add_to_variable = {MING_mandate=5}
+			# MING_EXTRA_EFFECTS
+			add_political_power = 100
+			# MING_BUFF
+			add_ideas = MING_buff_politics
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_31 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_southern_sea_route NOT = { has_country_flag = MING_md_31_done } }
+		complete_effect = {
+			set_country_flag = MING_md_31_done
+			add_ideas = MING_idea_smuggler_purge
+			add_stability = 0.05
+			# MING_EXTRA2
+			add_equipment_to_stockpile = { type = convoy amount = 30 }
+			random_owned_state = { add_building_construction = { type = naval_base level = 2 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_eco
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_32 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_restore_princes NOT = { has_country_flag = MING_md_32_done } }
+		complete_effect = {
+			set_country_flag = MING_md_32_done
+			add_stability = 0.05
+			add_ideas = MING_idea_move_capital
+			# MING_FIX
+			set_capital = { state = 744 remember_old_capital = no }
+			add_state_core = 744
+			# MING_BUFF
+			add_ideas = MING_buff_eco
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_33 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_eunuch_purge NOT = { has_country_flag = MING_md_33_done } }
+		complete_effect = {
+			set_country_flag = MING_md_33_done
+			add_political_power = 75
+			country_event = MING.24
+			add_ideas = MING_idea_zongrenfu
+			# MING_EXTRA_EFFECTS
+			add_stability = 0.05
+			# MING_BUFF
+			add_ideas = MING_buff_politics
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_34 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_reform_grand_secretariat NOT = { has_country_flag = MING_md_34_done } }
+		complete_effect = {
+			set_country_flag = MING_md_34_done
+			add_political_power = 100
+			add_ideas = MING_idea_cabinet
+			# MING_EXTRA_EFFECTS
+			add_command_power = 50
+			# MING_BUFF
+			add_ideas = MING_buff_politics
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_35 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_carrier NOT = { has_country_flag = MING_md_35_done } }
+		complete_effect = {
+			set_country_flag = MING_md_35_done
+			add_command_power = 50
+			add_ideas = MING_idea_yellow_sea
+			# MING_EXTRA2
+			add_equipment_to_stockpile = { type = convoy amount = 30 }
+			random_owned_state = { add_building_construction = { type = naval_base level = 2 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_navy
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_37 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_sea_trade NOT = { has_country_flag = MING_md_37_done } }
+		complete_effect = {
+			set_country_flag = MING_md_37_done
+			add_research_slot = 1
+			add_ideas = MING_idea_circumnavigation
+			# MING_EXTRA2
+			add_political_power = 50
+			# MING_BUFF
+			add_ideas = MING_buff_research
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_38 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_american_aid NOT = { has_country_flag = MING_md_38_done } }
+		complete_effect = {
+			set_country_flag = MING_md_38_done
+			add_political_power = 100
+			country_event = MING.23
+			add_ideas = MING_idea_dollar_diplomacy
+			# MING_EXTRA3
+			add_political_power = 100
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 5000 }
+			# MING_BUFF
+			add_ideas = MING_buff_politics
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_39 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_american_aid NOT = { has_country_flag = MING_md_39_done } }
+		complete_effect = {
+			set_country_flag = MING_md_39_done
+			add_ideas = MING_idea_bamboo_network
+			# MING_EXTRA3
+			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 20 military_intel = 20 } }
+			# MING_BUFF
+			add_ideas = MING_buff_politics
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
+
+MING_eco_dec_cat = {
+	MING_md_09 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_qi_industry NOT = { has_country_flag = MING_md_09_done } }
+		complete_effect = {
+			set_country_flag = MING_md_09_done
+			add_ideas = MING_idea_heavenly_workshop
+			add_tech_bonus = {name=MING_bonus_industry bonus=1 uses=1 category=industry}
+			# MING_FLAVOR
+			add_research_slot = 1
+			random_owned_state = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_eco
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_14 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_second_expedition NOT = { has_country_flag = MING_md_14_done } }
+		complete_effect = {
+			set_country_flag = MING_md_14_done
+			add_ideas = MING_idea_maritime_empire
+			add_command_power = 50
+			# MING_EXTRA2
+			add_political_power = 50
+			# MING_BUFF
+			add_ideas = MING_buff_eco
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_16 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_pacific_campaign NOT = { has_country_flag = MING_md_16_done } }
+		complete_effect = {
+			set_country_flag = MING_md_16_done
+			add_political_power = 75
+			if = {limit={country_exists=SIK} create_wargoal={type=annex_everything target=SIK expire=0}}
+			add_ideas = MING_idea_silk_road
+			# MING_EXTRA_EFFECTS
+			random_owned_state = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_eco
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_18 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_railways NOT = { has_country_flag = MING_md_18_done } }
+		complete_effect = {
+			set_country_flag = MING_md_18_done
+			613 = {add_building_construction={type=arms_factory level=1 instant_build=yes}}
+			add_ideas = MING_idea_chemical
+			# MING_EXTRA_EFFECTS
+			random_owned_state = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_eco
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_19 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_railways NOT = { has_country_flag = MING_md_19_done } }
+		complete_effect = {
+			set_country_flag = MING_md_19_done
+			1035 = {add_building_construction={type=industrial_complex level=2 instant_build=yes}}
+			add_ideas = MING_idea_power
+			# MING_EXTRA_EFFECTS
+			random_owned_state = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_eco
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_md_20 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MING_buzhou_mountain NOT = { has_country_flag = MING_md_20_done } }
+		complete_effect = {
+			set_country_flag = MING_md_20_done
+			1035 = {add_building_construction={type=infrastructure level=1 instant_build=yes}}
+			add_ideas = MING_idea_canal
+			# MING_EXTRA_EFFECTS
+			random_owned_state = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			# MING_BUFF
+			add_ideas = MING_buff_eco
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

@@ -1,0 +1,14 @@
+ideas = {
+	country = {
+		MING_qm_orthodoxy_idea = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.10
+				stability_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}
+	}
+}

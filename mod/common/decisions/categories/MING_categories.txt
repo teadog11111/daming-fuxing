@@ -1,0 +1,11 @@
+MING_restoration_cat = {
+	icon = generic_political_actions
+
+	allowed = {
+		tag = CHI
+	}
+
+	visible = {
+		NOT = { has_country_flag = MING_restored }
+	}
+}

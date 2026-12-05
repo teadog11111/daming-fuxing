@@ -1,0 +1,1125 @@
+add_namespace = MING
+
+country_event = {
+	id = MING.1
+	title = MING_1_t
+	desc = MING_1_d
+	picture = GFX_report_event_canada_ronnie
+	is_triggered_only = yes
+
+	option = {
+		name = MING_1_a
+
+		set_cosmetic_tag = CHI_ming
+
+		set_politics = {
+			ruling_party = neutrality
+			elections_allowed = no
+			long_name = MING_party_long
+			name = MING_party
+		}
+
+		set_country_leader_name = { name = "朱中正" }
+		set_country_leader_description = { desc = MING_leader_desc }
+
+		add_ideas = CHI_ming_restored
+		set_country_flag = MING_restored
+		set_variable = { MING_mandate = 0 }
+		set_variable = { MING_court_crown = 50 }
+		set_variable = { MING_court_scholar = 50 }
+		set_variable = { MING_court_army = 50 }
+		set_variable = { MING_debt = 30 }
+		set_variable = { MING_inflation = 20 }
+		set_variable = { MING_budget_army = 33 }
+		set_variable = { MING_budget_navy = 33 }
+		set_variable = { MING_budget_air = 33 }
+		country_event = { id = MING.28 days = 7 }
+
+		load_focus_tree = {
+			tree = ming_divine_focus
+			keep_completed = yes
+		}
+
+		complete_national_focus = MING_divine_blood
+
+
+		add_stability = 0.10
+		add_war_support = 0.10
+	}
+
+	option = {
+		name = MING_1_b
+
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = MING.2
+	title = MING_2_t
+	desc = MING_2_d
+	picture = GFX_report_event_generic_funeral
+	is_triggered_only = yes
+
+	option = {
+		name = MING_2_a
+		add_stability = 0.05
+		add_political_power = 100
+	}
+}
+
+country_event = {
+	id = MING.3
+	title = MING_3_t
+	desc = MING_3_d
+	picture = GFX_report_event_generic_read_write
+	is_triggered_only = yes
+
+	option = {
+		name = MING_3_a
+		add_political_power = 200
+		add_stability = 0.05
+		add_war_support = 0.05
+	}
+}
+
+country_event = {
+	id = MING.4
+	title = MING_4_t
+	desc = MING_4_d
+	picture = GFX_report_event_generic_sign_treaty2
+	is_triggered_only = yes
+
+	option = {
+		name = MING_4_a
+		add_stability = 0.05
+	}
+
+	option = {
+		name = MING_4_b
+		add_political_power = 100
+	}
+}
+
+country_event = {
+	id = MING.5
+	title = MING_5_t
+	desc = MING_5_d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+
+	option = {
+		name = MING_5_a
+		add_manpower = 50000
+	}
+
+	option = {
+		name = MING_5_b
+		add_stability = 0.05
+		add_political_power = 50
+	}
+}
+
+country_event = {
+	id = MING.6
+	title = MING_6_t
+	desc = MING_6_d
+	picture = GFX_report_event_tanks_mexico_city
+	is_triggered_only = yes
+
+	option = {
+		name = MING_6_a
+		add_political_power = 100
+		add_stability = 0.05
+	}
+
+	option = {
+		name = MING_6_b
+		add_war_support = 0.10
+	}
+}
+
+country_event = {
+	id = MING.7
+	title = MING_7_t
+	desc = MING_7_d
+	picture = GFX_report_event_hindenburg_flames
+	is_triggered_only = yes
+
+	option = {
+		name = MING_7_a
+		add_stability = -0.05
+		add_timed_idea = {
+			idea = MING_timed_qi_boom
+			days = 240
+		}
+	}
+
+	option = {
+		name = MING_7_b
+		add_political_power = -50
+		add_stability = 0.05
+	}
+}
+
+country_event = {
+	id = MING.8
+	title = MING_8_t
+	desc = MING_8_d
+	picture = GFX_report_event_airplane_crash
+	is_triggered_only = yes
+
+	option = {
+		name = MING_8_a
+		add_war_support = 0.05
+		army_experience = 25
+	}
+
+	option = {
+		name = MING_8_b
+		add_political_power = 100
+	}
+}
+
+country_event = {
+	id = MING.9
+	title = MING_9_t
+	desc = MING_9_d
+	picture = GFX_report_event_001
+	is_triggered_only = yes
+
+	option = {
+		name = MING_9_a
+		add_stability = 0.05
+	}
+
+	option = {
+		name = MING_9_b
+		add_political_power = 75
+		add_stability = -0.03
+	}
+}
+
+country_event = {
+	id = MING.10
+	title = MING_10_t
+	desc = MING_10_d
+	picture = GFX_report_event_albanian_king_zog
+	is_triggered_only = yes
+
+	option = {
+		name = MING_10_a
+		navy_experience = 50
+	}
+
+	option = {
+		name = MING_10_b
+		add_political_power = 75
+	}
+}
+
+country_event = {
+	id = MING.11
+	title = MING_11_t
+	desc = MING_11_d
+	picture = GFX_report_event_albanian_partisans
+	is_triggered_only = yes
+
+	option = {
+		name = MING_11_a
+		add_stability = 0.05
+		add_political_power = -30
+	}
+
+	option = {
+		name = MING_11_b
+		add_stability = -0.05
+		add_political_power = 75
+	}
+}
+
+country_event = {
+	id = MING.12
+	title = MING_12_t
+	desc = MING_12_d
+	picture = GFX_report_event_asian_politicians
+	is_triggered_only = yes
+
+	option = {
+		name = MING_12_a
+		add_political_power = 100
+	}
+
+	option = {
+		name = MING_12_b
+		add_stability = 0.05
+		add_manpower = 30000
+	}
+}
+
+country_event = {
+	id = MING.13
+	title = MING_13_t
+	desc = MING_13_d
+	picture = GFX_report_event_british_artillery
+	is_triggered_only = yes
+
+	option = {
+		name = MING_13_a
+		add_stability = -0.05
+		add_political_power = 100
+	}
+
+	option = {
+		name = MING_13_b
+		add_stability = 0.05
+		add_political_power = -50
+	}
+}
+
+country_event = {
+	id = MING.14
+	title = MING_14_t
+	desc = MING_14_d
+	picture = GFX_report_event_british_inspect_troops
+	is_triggered_only = yes
+
+	option = {
+		name = MING_14_a
+		add_political_power = 100
+	}
+
+	option = {
+		name = MING_14_b
+		add_war_support = 0.10
+	}
+}
+
+country_event = {
+	id = MING.15
+	title = MING_15_t
+	desc = MING_15_d
+	picture = GFX_report_event_bunker_01
+	is_triggered_only = yes
+
+	option = {
+		name = MING_15_a
+		add_research_slot = 1
+	}
+
+	option = {
+		name = MING_15_b
+		add_political_power = 100
+	}
+}
+
+country_event = {
+	id = MING.16
+	title = MING_16_t
+	desc = MING_16_d
+	picture = GFX_report_event_burma_road
+	is_triggered_only = yes
+
+	option = {
+		name = MING_16_a
+		add_stability = 0.05
+		add_political_power = 50
+	}
+
+	option = {
+		name = MING_16_b
+		add_research_slot = 1
+	}
+}
+
+country_event = {
+	id = MING.17
+	title = MING_17_t
+	desc = MING_17_d
+	picture = GFX_report_event_chamberlain
+	is_triggered_only = yes
+
+	option = {
+		name = MING_17_a
+		add_stability = 0.05
+	}
+
+	option = {
+		name = MING_17_b
+		add_research_slot = 1
+		add_stability = -0.03
+	}
+}
+
+country_event = {
+	id = MING.18
+	title = MING_18_t
+	desc = MING_18_d
+	picture = GFX_report_event_chamberlain_announce
+	is_triggered_only = yes
+
+	option = {
+		name = MING_18_a
+		add_political_power = 100
+	}
+
+	option = {
+		name = MING_18_b
+		add_stability = 0.05
+	}
+}
+
+country_event = {
+	id = MING.19
+	title = MING_19_t
+	desc = MING_19_d
+	picture = GFX_report_event_china_politicians_captured
+	is_triggered_only = yes
+
+	option = {
+		name = MING_19_a
+		add_political_power = 150
+	}
+
+	option = {
+		name = MING_19_b
+		add_war_support = 0.10
+	}
+}
+
+country_event = {
+	id = MING.20
+	title = MING_20_t
+	desc = MING_20_d
+	picture = GFX_report_event_chinese_japanese_handshake
+	is_triggered_only = yes
+
+	option = {
+		name = MING_20_a
+		add_equipment_to_stockpile = { type = infantry_equipment amount = 3000 }
+		add_equipment_to_stockpile = { type = artillery_equipment amount = 300 }
+	}
+
+	option = {
+		name = MING_20_b
+		add_tech_bonus = { name = MING_tiangong_bonus bonus = 1 uses = 1 category = industry }
+	}
+}
+
+country_event = {
+	id = MING.21
+	title = MING_21_t
+	desc = MING_21_d
+	picture = GFX_report_event_chinese_soldiers
+	is_triggered_only = yes
+
+	option = {
+		name = MING_21_a
+		add_timed_idea = { idea = MING_timed_qi_boom days = 180 }
+	}
+
+	option = {
+		name = MING_21_b
+		add_political_power = 150
+	}
+}
+
+country_event = {
+	id = MING.22
+	title = MING_22_t
+	desc = MING_22_d
+	picture = GFX_report_event_chinese_soldiers_01
+	is_triggered_only = yes
+
+	option = {
+		name = MING_22_a
+		navy_experience = 50
+		add_equipment_to_stockpile = { type = convoy amount = 60 }
+	}
+
+	option = {
+		name = MING_22_b
+		add_war_support = 0.10
+	}
+}
+
+country_event = {
+	id = MING.23
+	title = MING_23_t
+	desc = MING_23_d
+	picture = GFX_report_event_chinese_soldiers_02
+	is_triggered_only = yes
+
+	option = {
+		name = MING_23_a
+		add_state_claim = 597
+	}
+
+	option = {
+		name = MING_23_b
+		add_political_power = 120
+	}
+}
+
+country_event = {
+	id = MING.24
+	title = MING_24_t
+	desc = MING_24_d
+	picture = GFX_report_event_chinese_soldiers_fighting
+	is_triggered_only = yes
+
+	option = {
+		name = MING_24_a
+		add_manpower = 60000
+	}
+
+	option = {
+		name = MING_24_b
+		add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 }
+	}
+}
+
+country_event = {
+	id = MING.25
+	title = MING_25_t
+	desc = MING_25_d
+	picture = GFX_report_event_chinese_soldiers_running
+	is_triggered_only = yes
+
+	option = {
+		name = MING_25_a
+		add_research_slot = 1
+	}
+
+	option = {
+		name = MING_25_b
+		add_tech_bonus = { name = MING_star_chart_bonus bonus = 1 uses = 1 category = air_equipment }
+	}
+}
+
+country_event = {
+	id = MING.26
+	title = MING_26_t
+	desc = MING_26_d
+	picture = GFX_report_event_czech_soldiers_01
+	is_triggered_only = yes
+
+	option = {
+		name = MING_26_a
+		add_stability = 0.05
+	}
+
+	option = {
+		name = MING_26_b
+		add_political_power = 120
+		add_command_power = 25
+	}
+}
+
+country_event = {
+	id = MING.27
+	title = MING_27_t
+	desc = MING_27_d
+	picture = GFX_report_event_czech_soldiers_02
+	is_triggered_only = yes
+
+	option = {
+		name = MING_27_a
+		add_timed_idea = { idea = MING_timed_dragon_vein days = 240 }
+	}
+
+	option = {
+		name = MING_27_b
+		add_political_power = 150
+	}
+}
+
+country_event = {
+	id = MING.28
+	title = MING_28_t
+	desc = MING_28_d
+	picture = GFX_report_event_communist_leader
+	is_triggered_only = yes
+
+	option = {
+		name = MING_28_a
+
+		remove_trait = { trait = generallissimo }
+		remove_trait = { trait = CHI_generallissimo_sea }
+		remove_trait = { trait = blue_shirt_connections_0 }
+		add_trait = { trait = MING_son_of_heaven }
+		add_trait = { trait = MING_restorer_of_ming }
+	}
+}
+
+country_event = {
+	id = MING.40
+	title = MING_40_t
+	desc = MING_40_d
+	picture = GFX_report_event_dead_soldiers
+	is_triggered_only = yes
+
+	option = {
+		name = MING_40_a
+	}
+}
+
+country_event = {
+	id = MING.41
+	title = MING_41_t
+	desc = MING_41_d
+	picture = GFX_report_event_degaulle_churchill
+	is_triggered_only = yes
+
+	option = {
+		name = MING_41_a
+	}
+}
+
+country_event = {
+	id = MING.42
+	title = MING_42_t
+	desc = MING_42_d
+	picture = GFX_report_event_degaulle_inspect_troops
+	is_triggered_only = yes
+
+	option = {
+		name = MING_42_a
+	}
+}
+
+country_event = {
+	id = MING.43
+	title = MING_43_t
+	desc = MING_43_d
+	picture = GFX_report_event_europe_funeral
+	is_triggered_only = yes
+
+	option = {
+		name = MING_43_a
+	}
+}
+
+country_event = {
+	id = MING.44
+	title = MING_44_t
+	desc = MING_44_d
+	picture = GFX_report_event_worker_protests
+	is_triggered_only = yes
+
+	option = {
+		name = MING_44_a
+	}
+}
+
+country_event = {
+	id = MING.45
+	title = MING_45_t
+	desc = MING_45_d
+	picture = GFX_report_event_gathering_protest
+	is_triggered_only = yes
+
+	option = {
+		name = MING_45_a
+	}
+}
+
+country_event = {
+	id = MING.46
+	title = MING_46_t
+	desc = MING_46_d
+	picture = GFX_report_event_fascist_gathering
+	is_triggered_only = yes
+
+	option = {
+		name = MING_46_a
+	}
+}
+
+country_event = {
+	id = MING.47
+	title = MING_47_t
+	desc = MING_47_d
+	picture = GFX_report_event_fascist_speech
+	is_triggered_only = yes
+
+	option = {
+		name = MING_47_a
+	}
+}
+
+country_event = {
+	id = MING.48
+	title = MING_48_t
+	desc = MING_48_d
+	picture = GFX_report_event_fascist_militia
+	is_triggered_only = yes
+
+	option = {
+		name = MING_48_a
+	}
+}
+
+country_event = {
+	id = MING.49
+	title = MING_49_t
+	desc = MING_49_d
+	picture = GFX_report_event_airplane_factory
+	is_triggered_only = yes
+
+	option = {
+		name = MING_49_a
+	}
+}
+
+country_event = {
+	id = MING.50
+	title = MING_50_t
+	desc = MING_50_d
+	picture = GFX_report_event_tank_factory
+	is_triggered_only = yes
+
+	option = {
+		name = MING_50_a
+	}
+}
+
+country_event = {
+	id = MING.51
+	title = MING_51_t
+	desc = MING_51_d
+	picture = GFX_report_event_journalists_speech
+	is_triggered_only = yes
+
+	option = {
+		name = MING_51_a
+	}
+}
+
+country_event = {
+	id = MING.52
+	title = MING_52_t
+	desc = MING_52_d
+	picture = GFX_report_event_election_vote
+	is_triggered_only = yes
+
+	option = {
+		name = MING_52_a
+	}
+}
+
+country_event = {
+	id = MING.53
+	title = MING_53_t
+	desc = MING_53_d
+	picture = GFX_report_event_FDR_speech
+	is_triggered_only = yes
+
+	option = {
+		name = MING_53_a
+	}
+}
+
+country_event = {
+	id = MING.54
+	title = MING_54_t
+	desc = MING_54_d
+	picture = GFX_report_event_finnish_letter
+	is_triggered_only = yes
+
+	option = {
+		name = MING_54_a
+	}
+}
+
+country_event = {
+	id = MING.55
+	title = MING_55_t
+	desc = MING_55_d
+	picture = GFX_report_event_finnish_soldiers_snow
+	is_triggered_only = yes
+
+	option = {
+		name = MING_55_a
+	}
+}
+
+country_event = {
+	id = MING.56
+	title = MING_56_t
+	desc = MING_56_d
+	picture = GFX_report_event_french_british_officers
+	is_triggered_only = yes
+
+	option = {
+		name = MING_56_a
+	}
+}
+
+country_event = {
+	id = MING.57
+	title = MING_57_t
+	desc = MING_57_d
+	picture = GFX_report_event_french_liberation
+	is_triggered_only = yes
+
+	option = {
+		name = MING_57_a
+	}
+}
+
+country_event = {
+	id = MING.60
+	title = MING_60_t
+	desc = MING_60_d
+	picture = GFX_report_event_french_resistance_01
+	is_triggered_only = yes
+
+	option = {
+		name = MING_60_a
+	}
+}
+
+country_event = {
+	id = MING.61
+	title = MING_61_t
+	desc = MING_61_d
+	picture = GFX_report_event_french_resistance_02
+	is_triggered_only = yes
+
+	option = {
+		name = MING_61_a
+	}
+}
+
+country_event = {
+	id = MING.62
+	title = MING_62_t
+	desc = MING_62_d
+	picture = GFX_report_event_german_advisors_remain
+	is_triggered_only = yes
+
+	option = {
+		name = MING_62_a
+	}
+}
+
+country_event = {
+	id = MING.63
+	title = MING_63_t
+	desc = MING_63_d
+	picture = GFX_report_event_germany_victory
+	is_triggered_only = yes
+
+	option = {
+		name = MING_63_a
+	}
+}
+
+country_event = {
+	id = MING.64
+	title = MING_64_t
+	desc = MING_64_d
+	picture = GFX_report_event_german_detained_china
+	is_triggered_only = yes
+
+	option = {
+		name = MING_64_a
+	}
+}
+
+country_event = {
+	id = MING.65
+	title = MING_65_t
+	desc = MING_65_d
+	picture = GFX_report_event_german_inspect_troops
+	is_triggered_only = yes
+
+	option = {
+		name = MING_65_a
+	}
+}
+
+country_event = {
+	id = MING.66
+	title = MING_66_t
+	desc = MING_66_d
+	picture = GFX_report_event_german_italian_pact
+	is_triggered_only = yes
+
+	option = {
+		name = MING_66_a
+	}
+}
+
+country_event = {
+	id = MING.67
+	title = MING_67_t
+	desc = MING_67_d
+	picture = GFX_report_event_german_parade_paris
+	is_triggered_only = yes
+
+	option = {
+		name = MING_67_a
+	}
+}
+
+country_event = {
+	id = MING.68
+	title = MING_68_t
+	desc = MING_68_d
+	picture = GFX_report_event_german_polish_border
+	is_triggered_only = yes
+
+	option = {
+		name = MING_68_a
+	}
+}
+
+country_event = {
+	id = MING.69
+	title = MING_69_t
+	desc = MING_69_d
+	picture = GFX_report_event_german_politician_speech
+	is_triggered_only = yes
+
+	option = {
+		name = MING_69_a
+	}
+}
+
+country_event = {
+	id = MING.70
+	title = MING_70_t
+	desc = MING_70_d
+	picture = GFX_report_event_german_reichstag_bombed
+	is_triggered_only = yes
+
+	option = {
+		name = MING_70_a
+	}
+}
+
+country_event = {
+	id = MING.71
+	title = MING_71_t
+	desc = MING_71_d
+	picture = GFX_report_event_german_reichstag_gathering
+	is_triggered_only = yes
+
+	option = {
+		name = MING_71_a
+	}
+}
+
+country_event = {
+	id = MING.80
+	title = MING_80_t
+	desc = MING_80_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+
+	option = {
+		name = MING_80_a
+		add_to_variable = { MING_court_crown = 12 }
+		if = { limit = { check_variable = { var = MING_court_scholar value > 8 } } subtract_from_variable = { MING_court_scholar = 8 } }
+		if = { limit = { check_variable = { var = MING_court_crown value > 74 } } country_event = MING.81 }
+		if = { limit = { check_variable = { var = MING_court_scholar value > 74 } } country_event = MING.82 }
+		if = { limit = { check_variable = { var = MING_court_army value > 74 } } country_event = MING.83 }
+		if = {
+			limit = {
+				check_variable = { var = MING_court_crown value > 39 }
+				check_variable = { var = MING_court_crown value < 61 }
+				check_variable = { var = MING_court_scholar value > 39 }
+				check_variable = { var = MING_court_scholar value < 61 }
+				check_variable = { var = MING_court_army value > 39 }
+				check_variable = { var = MING_court_army value < 61 }
+				NOT = { has_country_flag = MING_balance_recent }
+			}
+			set_country_flag = MING_balance_recent
+			country_event = MING.84
+		}
+	}
+	option = {
+		name = MING_80_b
+		add_to_variable = { MING_court_scholar = 12 }
+		if = { limit = { check_variable = { var = MING_court_army value > 8 } } subtract_from_variable = { MING_court_army = 8 } }
+		if = { limit = { check_variable = { var = MING_court_crown value > 74 } } country_event = MING.81 }
+		if = { limit = { check_variable = { var = MING_court_scholar value > 74 } } country_event = MING.82 }
+		if = { limit = { check_variable = { var = MING_court_army value > 74 } } country_event = MING.83 }
+		if = {
+			limit = {
+				check_variable = { var = MING_court_crown value > 39 }
+				check_variable = { var = MING_court_crown value < 61 }
+				check_variable = { var = MING_court_scholar value > 39 }
+				check_variable = { var = MING_court_scholar value < 61 }
+				check_variable = { var = MING_court_army value > 39 }
+				check_variable = { var = MING_court_army value < 61 }
+				NOT = { has_country_flag = MING_balance_recent }
+			}
+			set_country_flag = MING_balance_recent
+			country_event = MING.84
+		}
+	}
+	option = {
+		name = MING_80_c
+		add_to_variable = { MING_court_army = 12 }
+		if = { limit = { check_variable = { var = MING_court_crown value > 8 } } subtract_from_variable = { MING_court_crown = 8 } }
+		if = { limit = { check_variable = { var = MING_court_crown value > 74 } } country_event = MING.81 }
+		if = { limit = { check_variable = { var = MING_court_scholar value > 74 } } country_event = MING.82 }
+		if = { limit = { check_variable = { var = MING_court_army value > 74 } } country_event = MING.83 }
+		if = {
+			limit = {
+				check_variable = { var = MING_court_crown value > 39 }
+				check_variable = { var = MING_court_crown value < 61 }
+				check_variable = { var = MING_court_scholar value > 39 }
+				check_variable = { var = MING_court_scholar value < 61 }
+				check_variable = { var = MING_court_army value > 39 }
+				check_variable = { var = MING_court_army value < 61 }
+				NOT = { has_country_flag = MING_balance_recent }
+			}
+			set_country_flag = MING_balance_recent
+			country_event = MING.84
+		}
+	}
+}
+
+country_event = {
+	id = MING.81
+	title = MING_81_t
+	desc = MING_81_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_81_a
+		add_timed_idea = { idea = MING_court_crown_dom days = 180 }
+		if = { limit = { check_variable = { var = MING_court_crown value > 14 } } subtract_from_variable = { MING_court_crown = 14 } }
+	}
+}
+
+country_event = {
+	id = MING.82
+	title = MING_82_t
+	desc = MING_82_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_82_a
+		add_timed_idea = { idea = MING_court_scholar_dom days = 180 }
+		if = { limit = { check_variable = { var = MING_court_scholar value > 14 } } subtract_from_variable = { MING_court_scholar = 14 } }
+	}
+}
+
+country_event = {
+	id = MING.83
+	title = MING_83_t
+	desc = MING_83_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_83_a
+		add_timed_idea = { idea = MING_court_army_dom days = 180 }
+		if = { limit = { check_variable = { var = MING_court_army value > 14 } } subtract_from_variable = { MING_court_army = 14 } }
+	}
+}
+
+country_event = {
+	id = MING.84
+	title = MING_84_t
+	desc = MING_84_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_84_a
+		add_timed_idea = { idea = MING_court_balance days = 180 }
+		add_stability = 0.05
+	}
+}
+
+country_event = {
+	id = MING.86
+	title = MING_86_t
+	desc = MING_86_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_86_a
+		country_event = MING.89
+		add_stability = -0.05
+	}
+	option = {
+		name = MING_86_b
+		add_to_variable = { MING_inflation = 15 }
+		if = { limit = { check_variable = { var = MING_debt value > 34 } } subtract_from_variable = { MING_debt = 35 } }
+		country_event = MING.89
+	}
+}
+
+country_event = {
+	id = MING.87
+	title = MING_87_t
+	desc = MING_87_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_87_a
+		if = { limit = { check_variable = { var = MING_inflation value > 34 } } subtract_from_variable = { MING_inflation = 35 } }
+		add_stability = -0.05
+		country_event = MING.89
+	}
+	option = {
+		name = MING_87_b
+		if = { limit = { check_variable = { var = MING_inflation value > 24 } } subtract_from_variable = { MING_inflation = 25 } }
+		if = { limit = { check_variable = { var = MING_debt value > 14 } } subtract_from_variable = { MING_debt = 15 } }
+		country_event = MING.89
+	}
+}
+
+country_event = {
+	id = MING.89
+	title = MING_89_t
+	desc = MING_89_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_89_a
+		clr_country_flag = MING_fiscal_crisis
+		clr_country_flag = MING_inflation_crisis
+	}
+}
+
+country_event = {
+	id = MING.90
+	title = MING_90_t
+	desc = MING_90_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_90_a
+		if = { limit = { NOT = { has_country_flag = MING_budget_dom } } add_timed_idea = { idea = MING_budget_army_dom days = 180 } set_country_flag = MING_budget_dom }
+	}
+}
+
+country_event = {
+	id = MING.91
+	title = MING_91_t
+	desc = MING_91_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_91_a
+		if = { limit = { NOT = { has_country_flag = MING_budget_dom } } add_timed_idea = { idea = MING_budget_navy_dom days = 180 } set_country_flag = MING_budget_dom }
+	}
+}
+
+country_event = {
+	id = MING.92
+	title = MING_92_t
+	desc = MING_92_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_92_a
+		if = { limit = { NOT = { has_country_flag = MING_budget_dom } } add_timed_idea = { idea = MING_budget_air_dom days = 180 } set_country_flag = MING_budget_dom }
+	}
+}

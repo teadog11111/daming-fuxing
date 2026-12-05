@@ -1,0 +1,21 @@
+on_actions = {
+	on_monthly = {
+		effect = {
+			if = {
+				limit = { has_country_flag = MING_restored }
+				add_to_variable = { MING_debt = 2 }
+				if = { limit = { check_variable = { var = MING_debt value > 60 } } add_to_variable = { MING_inflation = 1 } }
+			}
+			if = {
+				limit = { has_country_flag = MING_restored check_variable = { var = MING_debt value > 79 } NOT = { has_country_flag = MING_fiscal_crisis } }
+				set_country_flag = MING_fiscal_crisis
+				country_event = MING.86
+			}
+			if = {
+				limit = { has_country_flag = MING_restored check_variable = { var = MING_inflation value > 69 } NOT = { has_country_flag = MING_inflation_crisis } }
+				set_country_flag = MING_inflation_crisis
+				country_event = MING.87
+			}
+		}
+	}
+}

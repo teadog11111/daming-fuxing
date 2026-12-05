@@ -1,0 +1,63 @@
+ideas = {
+	country = {
+		MING_buff_eco = {
+			picture = generic_research_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.03
+			}
+		}
+		MING_buff_build = {
+			picture = generic_research_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				production_speed_buildings_factor = 0.03
+			}
+		}
+		MING_buff_army = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				army_org_factor = 0.03
+				war_support_factor = 0.02
+			}
+		}
+		MING_buff_navy = {
+			picture = generic_navy_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				navy_org_factor = 0.03
+			}
+		}
+		MING_buff_air = {
+			picture = generic_air_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				air_power_projection_factor = 0.03
+			}
+		}
+		MING_buff_research = {
+			picture = generic_research_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				research_speed_factor = 0.03
+			}
+		}
+		MING_buff_politics = {
+			picture = generic_pp_unity_bonus
+			allowed = { always = yes }
+			removal_cost = -1
+			modifier = {
+				political_power_gain = 0.05
+				stability_factor = 0.01
+			}
+		}
+	}
+}

@@ -1,0 +1,10 @@
+# local build artefacts
+build/
+pkg*/
+*.zip
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

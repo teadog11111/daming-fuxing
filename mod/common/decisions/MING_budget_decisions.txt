@@ -1,0 +1,58 @@
+	MING_army_first = {
+		icon = GFX_decision_generic_army_support
+		cost = 50
+		days_re_enable = 90
+		available = { always = yes }
+		complete_effect = {
+			add_to_variable = { MING_budget_army = 15 }
+			if = { limit = { check_variable = { var = MING_budget_navy value > 4 } } subtract_from_variable = { MING_budget_navy = 5 } }
+			if = { limit = { check_variable = { var = MING_budget_air value > 4 } } subtract_from_variable = { MING_budget_air = 5 } }
+			add_manpower = 20000
+			if = { limit = { check_variable = { var = MING_budget_army value > 59 } } country_event = { id = MING.90 days = 1 } }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_navy_first = {
+		icon = GFX_decision_generic_civil_support
+		cost = 50
+		days_re_enable = 90
+		available = { always = yes }
+		complete_effect = {
+			add_to_variable = { MING_budget_navy = 15 }
+			if = { limit = { check_variable = { var = MING_budget_army value > 4 } } subtract_from_variable = { MING_budget_army = 5 } }
+			if = { limit = { check_variable = { var = MING_budget_air value > 4 } } subtract_from_variable = { MING_budget_air = 5 } }
+			add_equipment_to_stockpile = { type = convoy amount = 20 }
+			if = { limit = { check_variable = { var = MING_budget_navy value > 59 } } country_event = { id = MING.91 days = 1 } }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_air_first = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 50
+		days_re_enable = 90
+		available = { always = yes }
+		complete_effect = {
+			add_to_variable = { MING_budget_air = 15 }
+			if = { limit = { check_variable = { var = MING_budget_army value > 4 } } subtract_from_variable = { MING_budget_army = 5 } }
+			if = { limit = { check_variable = { var = MING_budget_navy value > 4 } } subtract_from_variable = { MING_budget_navy = 5 } }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 3000 }
+			if = { limit = { check_variable = { var = MING_budget_air value > 59 } } country_event = { id = MING.92 days = 1 } }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_budget_balance = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 75
+		days_re_enable = 120
+		available = { always = yes }
+		complete_effect = {
+			set_variable = { MING_budget_army = 33 }
+			set_variable = { MING_budget_navy = 33 }
+			set_variable = { MING_budget_air = 33 }
+			clr_country_flag = MING_budget_dom
+			add_timed_idea = { idea = MING_budget_balanced days = 180 }
+			add_war_support = 0.03
+		}
+		ai_will_do = { factor = 0 }
+	}
+

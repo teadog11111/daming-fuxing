@@ -1,0 +1,73 @@
+MING_restoration_cat = {
+
+	MING_sacrifice_at_xiaoling = {
+		icon = generic_monarchy
+		cost = 50
+		fire_only_once = yes
+
+		available = {
+			controls_state = 1035
+		}
+
+		visible = {
+			NOT = { has_country_flag = MING_restored }
+		}
+
+		complete_effect = {
+			country_event = MING.70
+			add_ideas = CHI_ming_ancestral_blessing
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	MING_reform_the_imperial_guard = {
+		icon = generic_military
+		cost = 75
+		fire_only_once = yes
+
+		available = {
+			has_idea = CHI_ming_ancestral_blessing
+			controls_state = 1035
+		}
+
+		visible = {
+			NOT = { has_country_flag = MING_restored }
+		}
+
+		complete_effect = {
+			country_event = MING.71
+			add_ideas = CHI_ming_imperial_guard
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	MING_proclaim_the_great_ming = {
+		icon = generic_nationalism
+		cost = 150
+
+		available = {
+			has_idea = CHI_ming_ancestral_blessing
+			has_idea = CHI_ming_imperial_guard
+			controls_state = 1035
+			has_stability > 0.4
+		}
+
+		visible = {
+			NOT = { has_country_flag = MING_restored }
+		}
+
+		complete_effect = {
+			country_event = MING.1
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

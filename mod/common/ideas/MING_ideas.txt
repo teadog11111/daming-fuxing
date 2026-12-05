@@ -1,0 +1,36 @@
+ideas = {
+	country = {
+
+		CHI_ming_ancestral_blessing = {
+			picture = generic_pp_unity_bonus
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.10
+				war_support_factor = 0.05
+			}
+		}
+
+		CHI_ming_imperial_guard = {
+			picture = generic_infantry_bonus
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				max_planning_factor = 0.05
+			}
+		}
+
+		CHI_ming_restored = {
+			picture = generic_morale_bonus
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.10
+				stability_factor = 0.10
+				war_support_factor = 0.10
+			}
+		}
+	}
+}

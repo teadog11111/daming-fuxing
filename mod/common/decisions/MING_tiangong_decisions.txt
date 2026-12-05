@@ -1,0 +1,81 @@
+MING_tiangong_cat = {
+
+	MING_fund_tiangong = {
+		icon = generic_research
+		cost = 100
+
+		available = {
+			has_country_flag = MING_tiangong
+		}
+
+		visible = {
+			has_country_flag = MING_tiangong
+		}
+
+		complete_effect = {
+			country_event = MING.55
+			add_tech_bonus = {
+				name = MING_fund_tiangong_bonus
+				bonus = 0.5
+				uses = 1
+				category = industry
+			}
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	MING_recruit_artisans = {
+		icon = generic_construction
+		cost = 75
+
+		available = {
+			has_country_flag = MING_tiangong
+		}
+
+		visible = {
+			has_country_flag = MING_tiangong
+		}
+
+		complete_effect = {
+			country_event = MING.56
+			add_manpower = 50000
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = 1000
+			}
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	MING_forge_divine_arms = {
+		icon = generic_military
+		cost = 150
+
+		available = {
+			has_country_flag = MING_tiangong
+		}
+
+		visible = {
+			has_country_flag = MING_tiangong
+		}
+
+		complete_effect = {
+			country_event = MING.57
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = 500
+			}
+			army_experience = 25
+		}
+
+		ai_will_do = {
+			factor = 0
+		}
+	}
+}

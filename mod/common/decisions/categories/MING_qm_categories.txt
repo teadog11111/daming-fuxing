@@ -1,0 +1,5 @@
+MING_qm_cat = {
+	icon = GFX_decision_generic_political_discourse
+	allowed = { tag = MAN }
+	visible = { has_country_flag = MING_qm_active }
+}

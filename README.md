@@ -1,1 +1,80 @@
-# daming-fuxing
+# 大明复兴 / Great Ming Restoration
+
+A Hearts of Iron IV mod that turns the Republic of China into the Great Ming and expands Manchukuo into the Great Qing.
+
+钢铁雄心4 模组：中华民国 → 大明，满洲国 → 大清。
+
+![Ming tree](docs/screenshots/ming_tree.png)
+
+## Features / 内容
+
+### 民国 → 大明
+- 116 个国策，政治 / 军事 / 经济三条主干，主干带侧枝
+- 40 个末梢国策转为决议，完成对应主干后解锁
+- 三套系统：朝局（皇权/士绅/军方）、财政（债务/通胀/危机）、军备（陆海空预算）
+- 「考文复古」：全部文本切换为古体字
+- 神机营、神机新军编制
+
+### 满洲国 → 大清
+- 原版树下方扩展 51 个国策，7 条支线 + 3 条正统支线
+- 「不战而复」和平路线：傀儡日本、中日白和、直接复辟大清
+- 清明争锋：正统值、正统之争、天下共主、划江而治
+- 26 个后续国策转为决议
+
+### 图标
+- 大明：红底黑龙 + 金徽，116 张独立图标
+- 大清：黄龙旗底 + 金徽，51 张独立图标
+- 互不共用，也不覆盖原版图标
+
+## Install / 安装
+
+1. Download the latest release (or clone this repo and copy `mod/`).
+2. Put it under:
+   `Documents\Paradox Interactive\Hearts of Iron IV\mod\1145`
+3. Put `1145.mod` next to the folder:
+   ```
+   mod/
+     1145.mod
+     1145/descriptor.mod
+     1145/common/...
+   ```
+4. Enable **大明复兴** in the Paradox launcher.
+
+## Repository layout / 目录
+
+```
+mod/            the mod itself (this is what players install)
+tools/          Python build / QA scripts used to generate and verify the mod
+docs/           screenshots
+```
+
+## Build / 构建
+
+The mod is generated and validated by Python scripts in `tools/`.
+Paths inside the scripts are placeholders (`<WORKSPACE>`, `<HOI4_DIR>`, `<MOD_DEPLOY_DIR>`) — set them to your local paths first.
+
+Typical flow:
+```bash
+python tools/dedicated_icons.py    # build focus icons
+python tools/deploy.py             # sync into the game mod folder
+python tools/qa_full.py            # quick QA
+python tools/global_check2.py      # full consistency check
+```
+
+## Compatibility / 兼容性
+
+- HOI4 1.20.x
+- Overrides the vanilla Manchukuo tree and disables the DLC Manchukuo tree for MAN on purpose
+- New game recommended
+
+## Credits / 致谢
+
+- Art direction and reference images: the mod author
+- Built with Python + Pillow
+
+## License / 许可
+
+- Build scripts (`tools/`): MIT
+- Mod content (focus trees, events, localisation, icons, art): all rights reserved by the author.
+  Free to download, play and redistribute unmodified. Commercial use is not allowed.
+- Hearts of Iron IV and its assets belong to Paradox Interactive.

@@ -1,0 +1,270 @@
+MING_mech_cat = {
+
+	MING_mech_dragonvein_search = {
+		icon = generic_political_discourse
+		cost = 40
+
+		available = { has_country_flag = MING_mech_dragonvein }
+		visible = { has_country_flag = MING_mech_dragonvein }
+
+		complete_effect = {
+			country_event = MING.45
+			random_list = {
+				55 = {
+					add_to_variable = { MING_mandate = 5 }
+					add_stability = 0.02
+				}
+				35 = {
+					add_political_power = 50
+				}
+				10 = {
+					add_to_variable = { MING_mandate = 10 }
+					add_timed_idea = { idea = MING_timed_dragon_vein days = 120 }
+				}
+			}
+		}
+
+		ai_will_do = { factor = 0 }
+	}
+
+	MING_mech_investigate = {
+		icon = generic_intelligence_operation
+		cost = 30
+
+		available = { has_country_flag = MING_mech_investigate }
+		visible = { has_country_flag = MING_mech_investigate }
+
+		complete_effect = {
+			country_event = MING.46
+			random_list = {
+				50 = {
+					add_political_power = 60
+				}
+				30 = {
+					add_stability = 0.02
+					add_command_power = 15
+				}
+				20 = {
+					add_stability = -0.02
+					add_political_power = 100
+				}
+			}
+		}
+
+		ai_will_do = { factor = 0 }
+	}
+
+	MING_mech_exam = {
+		icon = generic_political_rally
+		cost = 40
+
+		available = { has_country_flag = MING_mech_exam }
+		visible = { has_country_flag = MING_mech_exam }
+
+		complete_effect = {
+			country_event = MING.47
+			random_list = {
+				50 = {
+					add_manpower = 30000
+				}
+				35 = {
+					add_political_power = 50
+				}
+				15 = {
+					add_tech_bonus = {
+						name = MING_exam_bonus
+						bonus = 0.5
+						uses = 1
+						category = electronics
+					}
+				}
+			}
+		}
+
+		ai_will_do = { factor = 0 }
+	}
+
+	MING_mech_arsenal = {
+		icon = generic_military
+		cost = 50
+
+		available = { has_country_flag = MING_mech_arsenal }
+		visible = { has_country_flag = MING_mech_arsenal }
+
+		complete_effect = {
+			country_event = MING.48
+			random_list = {
+				50 = {
+					add_equipment_to_stockpile = { type = infantry_equipment amount = 1500 }
+				}
+				35 = {
+					army_experience = 25
+				}
+				15 = {
+					add_equipment_to_stockpile = { type = artillery_equipment amount = 200 }
+					army_experience = 25
+				}
+			}
+		}
+
+		ai_will_do = { factor = 0 }
+	}
+
+	MING_mech_farm = {
+		icon = generic_construction
+		cost = 40
+
+		available = { has_country_flag = MING_mech_farm }
+		visible = { has_country_flag = MING_mech_farm }
+
+		complete_effect = {
+			country_event = MING.49
+			random_list = {
+				60 = {
+					add_manpower = 20000
+				}
+				40 = {
+					add_stability = 0.02
+					add_political_power = 40
+				}
+			}
+		}
+
+		ai_will_do = { factor = 0 }
+	}
+
+	MING_mech_route = {
+		icon = generic_naval
+		cost = 50
+
+		available = { has_country_flag = MING_mech_route }
+		visible = { has_country_flag = MING_mech_route }
+
+		complete_effect = {
+			country_event = MING.50
+			random_list = {
+				50 = {
+					add_equipment_to_stockpile = { type = convoy amount = 40 }
+				}
+				30 = {
+					add_political_power = 60
+				}
+				20 = {
+					navy_experience = 25
+					add_equipment_to_stockpile = { type = convoy amount = 20 }
+				}
+			}
+		}
+
+		ai_will_do = { factor = 0 }
+	}
+
+	MING_mech_tribute = {
+		icon = generic_political_pressure
+		cost = 50
+
+		available = { has_country_flag = MING_mech_tribute }
+		visible = { has_country_flag = MING_mech_tribute }
+
+		complete_effect = {
+			country_event = MING.51
+			random_list = {
+				55 = {
+					add_political_power = 70
+				}
+				30 = {
+					add_stability = 0.03
+				}
+				15 = {
+					add_political_power = 100
+					add_stability = 0.02
+				}
+			}
+		}
+
+		ai_will_do = { factor = 0 }
+	}
+
+	MING_mech_moon = {
+		icon = generic_research
+		cost = 60
+
+		available = { has_country_flag = MING_mech_moon }
+		visible = { has_country_flag = MING_mech_moon }
+
+		complete_effect = {
+			country_event = MING.52
+			random_list = {
+				50 = {
+					add_tech_bonus = {
+						name = MING_moon_bonus
+						bonus = 1
+						uses = 1
+						category = industry
+					}
+				}
+				30 = {
+					add_political_power = 80
+				}
+				20 = {
+					add_to_variable = { MING_mandate = 8 }
+				}
+			}
+		}
+
+		ai_will_do = { factor = 0 }
+	}
+
+	MING_mech_research = {
+		icon = generic_research
+		cost = 60
+
+		available = { has_country_flag = MING_mech_research }
+		visible = { has_country_flag = MING_mech_research }
+
+		complete_effect = {
+			country_event = MING.53
+			random_list = {
+				55 = {
+					add_tech_bonus = {
+						name = MING_academy_bonus
+						bonus = 1
+						uses = 1
+						category = industry
+					}
+				}
+				45 = {
+					add_political_power = 70
+				}
+			}
+		}
+
+		ai_will_do = { factor = 0 }
+	}
+
+	MING_mech_purge = {
+		icon = generic_political_discourse
+		cost = 35
+
+		available = { has_country_flag = MING_mech_purge }
+		visible = { has_country_flag = MING_mech_purge }
+
+		complete_effect = {
+			country_event = MING.54
+			random_list = {
+				55 = {
+					add_political_power = 60
+				}
+				30 = {
+					add_stability = 0.02
+				}
+				15 = {
+					add_political_power = 40
+					add_stability = 0.03
+				}
+			}
+		}
+
+		ai_will_do = { factor = 0 }
+	}
+}

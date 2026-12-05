@@ -1,0 +1,1097 @@
+ideas = {
+	country = {
+
+MING_idea_divine_blood = {
+			picture = generic_degauss_ship_hulls
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.05
+				political_power_factor = 0.10
+				stability_factor = 0.05
+			}
+		}
+
+MING_idea_cleansed_bureaucracy = {
+			picture = generic_agrarian_society
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.10
+				consumer_goods_factor = -0.05
+			}
+		}
+
+MING_idea_psionic_jinyiwei = {
+			picture = raj_all_india_forward_bloc
+			removal_cost = -1
+
+			modifier = {
+				intelligence_agency_defense = 0.25
+				decryption = 0.25
+				stability_factor = 0.05
+			}
+		}
+
+MING_idea_dongchang = {
+			picture = raj_all_india_forward_bloc_communism
+			removal_cost = -1
+
+			modifier = {
+				intelligence_agency_defense = 0.25
+				war_support_factor = 0.05
+			}
+		}
+
+MING_idea_exams = {
+			picture = raj_all_india_forward_bloc_fascism
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.10
+				research_speed_factor = 0.05
+			}
+		}
+
+MING_idea_eight_legged = {
+			picture = raj_marginalized_muslim_community
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.10
+				political_power_factor = 0.05
+			}
+		}
+
+MING_idea_grand_secretariat = {
+			picture = raj_marginalized_muslim_community_angry
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.05
+			}
+		}
+
+MING_idea_purple_star = {
+			picture = raj_marginalized_muslim_community_happy
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.10
+				stability_factor = 0.05
+			}
+		}
+
+MING_idea_mandate_of_heaven = {
+			picture = raj_risk_of_famine
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.15
+				stability_factor = 0.10
+				conscription_factor = 0.05
+			}
+		}
+
+MING_idea_theocracy = {
+			picture = raj_quit_india_movement
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.15
+				war_support_factor = 0.10
+				political_power_factor = 0.10
+			}
+		}
+
+MING_idea_enlightened = {
+			picture = raj_indian_gentlemen_officers
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.15
+				political_power_factor = 0.10
+			}
+		}
+
+MING_idea_moon_censorate = {
+			picture = ast_all_in
+			removal_cost = -1
+
+			modifier = {
+				intelligence_agency_defense = 0.15
+				stability_factor = 0.05
+			}
+		}
+
+MING_idea_shenjiying = {
+			picture = ast_abandon_the_westminster_system
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.10
+				army_org_factor = 0.05
+			}
+		}
+
+MING_idea_nine_borders = {
+			picture = ast_abandon_the_westminster_system_communism
+			removal_cost = -1
+
+			modifier = {
+				army_defence_factor = 0.10
+				max_dig_in = 0.50
+			}
+		}
+
+MING_idea_weishuo = {
+			picture = ast_abandon_the_westminster_system_fascism
+			removal_cost = -1
+
+			modifier = {
+				conscription_factor = 0.10
+				training_time_factor = -0.10
+			}
+		}
+
+MING_idea_terracotta = {
+			picture = ast_classify_aliens
+			removal_cost = -1
+
+			modifier = {
+				conscription_factor = 0.10
+				army_morale_factor = 0.10
+				training_time_factor = -0.10
+			}
+		}
+
+MING_idea_dragon_cavalry = {
+			picture = ast_naval_auxiliary_patrol
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.05
+				army_speed_factor = 0.05
+			}
+		}
+
+MING_idea_heavenly_soldiers = {
+			picture = ast_volunteer_defence_corps
+			removal_cost = -1
+
+			modifier = {
+				army_morale_factor = 0.10
+				army_org_factor = 0.05
+			}
+		}
+
+MING_idea_grand_review = {
+			picture = tfv_can_conscription_crisis
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.05
+				max_planning_factor = 0.05
+			}
+		}
+
+MING_idea_divine_artillery = {
+			picture = can_defence_of_canada_regulations_communism
+			removal_cost = -1
+
+			modifier = {
+				army_artillery_attack_factor = 0.10
+				army_artillery_defence_factor = 0.05
+			}
+		}
+
+MING_idea_heavenly_army = {
+			picture = can_defence_of_canada_regulations_democratic
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.10
+				army_defence_factor = 0.10
+				army_org_factor = 0.05
+			}
+		}
+
+MING_idea_immortal_guard = {
+			picture = can_defence_of_canada_regulations_fascism
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.05
+				army_defence_factor = 0.10
+				army_org_factor = 0.10
+			}
+		}
+
+MING_idea_war_machine = {
+			picture = can_patriation
+			removal_cost = -1
+
+			modifier = {
+				industrial_capacity_factory = 0.10
+				war_support_factor = 0.05
+			}
+		}
+
+MING_idea_yongle_dadian = {
+			picture = can_send_in_the_zombies
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.10
+				political_power_factor = 0.10
+			}
+		}
+
+MING_idea_tiangong_yuan = {
+			picture = can_wartime_prices_and_trade_board
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.10
+				production_speed_buildings_factor = 0.10
+			}
+		}
+
+MING_idea_academy = {
+			picture = saf_ossewabrandwag
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.15
+			}
+		}
+
+MING_idea_buzhou = {
+			picture = saf_history_of_segregation
+			removal_cost = -1
+
+			modifier = {
+				production_speed_buildings_factor = 0.15
+				industrial_capacity_factory = 0.05
+			}
+		}
+
+MING_idea_moon_colony = {
+			picture = saf_history_of_segregation_2
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.15
+				political_power_factor = 0.15
+				stability_factor = 0.10
+			}
+		}
+
+MING_idea_lunar_calendar = {
+			picture = saf_ossewabrandwag_2
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.10
+				political_power_factor = 0.05
+			}
+		}
+
+MING_idea_qi_industry = {
+			picture = saf_ossewabrandwag_fascism
+			removal_cost = -1
+
+			modifier = {
+				industrial_capacity_factory = 0.10
+				research_speed_factor = 0.05
+			}
+		}
+
+MING_idea_star_navigation = {
+			picture = saf_soviet_advisers
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.15
+				political_power_factor = 0.05
+			}
+		}
+
+MING_idea_moon_fleet = {
+			picture = ger_rebuild_the_nation
+			removal_cost = -1
+
+			modifier = {
+				naval_speed_factor = 0.10
+				industrial_capacity_dockyard = 0.10
+			}
+		}
+
+MING_idea_eternal_engine = {
+			picture = ger_the_great_red_menace
+			removal_cost = -1
+
+			modifier = {
+				industrial_capacity_factory = 0.15
+				production_speed_buildings_factor = 0.10
+			}
+		}
+
+MING_idea_heavenly_workshop = {
+			picture = combined_bomber_offensive
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.10
+				industrial_capacity_factory = 0.05
+			}
+		}
+
+MING_idea_treasure_fleet = {
+			picture = office_of_strategic_services
+			removal_cost = -1
+
+			modifier = {
+				naval_speed_factor = 0.10
+				industrial_capacity_dockyard = 0.10
+			}
+		}
+
+MING_idea_open_seas = {
+			picture = FRA_matignon_agreements
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.10
+				consumer_goods_factor = -0.03
+			}
+		}
+
+MING_idea_sea_ban = {
+			picture = FRA_factory_strikes
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.10
+				political_power_factor = 0.05
+			}
+		}
+
+MING_idea_tribute = {
+			picture = FRA_army_of_aggression_focus
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.05
+			}
+		}
+
+MING_idea_second_expedition = {
+			picture = FRA_national_mobilization_focus
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.10
+				political_power_factor = 0.10
+			}
+		}
+
+MING_idea_ten_thousand_nations = {
+			picture = FRA_scw_intervention_nationalists_focus
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.15
+				war_support_factor = 0.05
+			}
+		}
+
+MING_idea_star_fleet = {
+			picture = FRA_scw_intervention_republicans_focus
+			removal_cost = -1
+
+			modifier = {
+				naval_speed_factor = 0.10
+				research_speed_factor = 0.10
+				industrial_capacity_dockyard = 0.15
+			}
+		}
+
+MING_idea_ocean_of_stars = {
+			picture = FRA_motorized_focus
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.15
+				political_power_factor = 0.10
+			}
+		}
+
+MING_idea_southern_route = {
+			picture = FRA_fortification_focus
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.10
+				industrial_capacity_dockyard = 0.05
+			}
+		}
+
+MING_idea_smuggler_purge = {
+			picture = SOV_scientist_defect
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.10
+				political_power_factor = 0.05
+			}
+		}
+
+MING_idea_maritime_empire = {
+			picture = socialist_science_focus
+			removal_cost = -1
+
+			modifier = {
+				naval_speed_factor = 0.10
+				industrial_capacity_dockyard = 0.15
+			}
+		}
+
+MING_idea_stellar_empire = {
+			picture = nkvd
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.15
+				political_power_factor = 0.15
+				war_support_factor = 0.15
+				stability_factor = 0.15
+				industrial_capacity_factory = 0.10
+			}
+		}
+
+MING_timed_dream_purge = {
+			picture = nkvd_2
+
+			modifier = {
+				stability_factor = 0.10
+				political_power_factor = 0.10
+			}
+		}
+
+MING_timed_qi_boom = {
+			picture = warrior_traditions_idea
+
+			modifier = {
+				industrial_capacity_factory = 0.15
+				research_speed_factor = 0.10
+			}
+		}
+
+MING_timed_dragon_vein = {
+			picture = imperial_glory_idea
+
+			modifier = {
+				stability_factor = 0.15
+				political_power_factor = 0.10
+			}
+		}
+
+MING_idea_eternal_mandate = {
+			picture = the_long_lance
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.20
+				stability_factor = 0.15
+				war_support_factor = 0.10
+			}
+		}
+
+MING_idea_air_academy = {
+			picture = air_support_focus
+			removal_cost = -1
+
+			modifier = {
+				air_attack_factor = 0.05
+				air_defence_factor = 0.05
+			}
+		}
+
+MING_idea_divine_flyers = {
+			picture = strategic_bombing_focus
+			removal_cost = -1
+
+			modifier = {
+				air_agility_factor = 0.10
+				air_maximum_speed_factor = 0.05
+			}
+		}
+
+MING_idea_sky_fleet = {
+			picture = air_war_plans_division_focus
+			removal_cost = -1
+
+			modifier = {
+				air_attack_factor = 0.10
+				air_defence_factor = 0.05
+			}
+		}
+
+MING_idea_strategic_bombing = {
+			picture = escort_effort_focus
+			removal_cost = -1
+
+			modifier = {
+				air_strategic_bomber_bombing_factor = 0.15
+				air_range_factor = 0.10
+			}
+		}
+
+MING_idea_moon_airbase = {
+			picture = liberty_ships_focus
+			removal_cost = -1
+
+			modifier = {
+				air_range_factor = 0.15
+				air_detection = 0.10
+			}
+		}
+
+MING_idea_air_superiority = {
+			picture = stiff_upper_lip
+			removal_cost = -1
+
+			modifier = {
+				air_superiority_efficiency = 0.15
+				air_agility_factor = 0.05
+			}
+		}
+
+MING_idea_jet_program = {
+			picture = ENG_the_war_to_end_all_wars
+			removal_cost = -1
+
+			modifier = {
+				air_maximum_speed_factor = 0.15
+				air_attack_factor = 0.05
+			}
+		}
+
+MING_idea_sky_armada = {
+			picture = vittoria_mutilata
+			removal_cost = -1
+
+			modifier = {
+				air_attack_factor = 0.10
+				air_defence_factor = 0.10
+			}
+		}
+
+MING_idea_air_industry = {
+			picture = home_of_revolution
+			removal_cost = -1
+
+			modifier = {
+				industrial_capacity_factory = 0.05
+				air_attack_factor = 0.05
+			}
+		}
+
+MING_idea_aerospace = {
+			picture = state_shintoism
+			removal_cost = -1
+
+			modifier = {
+				air_range_factor = 0.20
+				air_attack_factor = 0.10
+			}
+		}
+
+MING_idea_donglin = {
+			picture = neutrality_idea
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.10
+				stability_factor = 0.05
+			}
+		}
+
+MING_idea_ancient_script = {
+			picture = soviet_german_friendship
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.05
+			}
+		}
+
+MING_idea_princes = {
+			picture = anti_soviet_pact
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = 0.05
+			}
+		}
+
+MING_idea_eunuch_purge = {
+			picture = officers_purged
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.10
+				stability_factor = 0.05
+			}
+		}
+
+MING_idea_move_capital = {
+			picture = trotskyite_plot_purged
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.05
+				production_speed_buildings_factor = 0.05
+			}
+		}
+
+MING_idea_zongrenfu = {
+			picture = fourth_international
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.05
+				stability_factor = 0.05
+			}
+		}
+
+MING_idea_cabinet = {
+			picture = trotskyite_plot
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.05
+			}
+		}
+
+MING_idea_submarines = {
+			picture = wilkies_new_deal
+			removal_cost = -1
+
+			modifier = {
+				naval_damage_factor = 0.05
+				convoy_raiding_efficiency_factor = 0.15
+			}
+		}
+
+MING_idea_carrier = {
+			picture = new_deal
+			removal_cost = -1
+
+			modifier = {
+				naval_speed_factor = 0.10
+				naval_coordination = 0.05
+			}
+		}
+
+MING_idea_marines = {
+			picture = great_depression
+			removal_cost = -1
+
+			modifier = {
+				naval_invasion_capacity = 0.20
+				naval_coordination = 0.05
+			}
+		}
+
+MING_idea_sea_trade = {
+			picture = triumphant_will
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.10
+				industrial_capacity_dockyard = 0.10
+			}
+		}
+
+MING_idea_yellow_sea = {
+			picture = sisu
+			removal_cost = -1
+
+			modifier = {
+				naval_hit_chance = 0.10
+				naval_defense_factor = 0.05
+			}
+		}
+
+MING_idea_river_fleet = {
+			picture = german_advisors
+			removal_cost = -1
+
+			modifier = {
+				naval_speed_factor = 0.10
+				naval_coordination = 0.05
+			}
+		}
+
+MING_idea_circumnavigation = {
+			picture = generic_neutrality_drift_bonus
+			removal_cost = -1
+
+			modifier = {
+				naval_speed_factor = 0.15
+				naval_coordination = 0.10
+			}
+		}
+
+MING_idea_rites = {
+			picture = generic_build_infrastructure
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.10
+				stability_factor = 0.05
+			}
+		}
+
+MING_idea_tributary_reform = {
+			picture = generic_oppression
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.10
+				stability_factor = 0.05
+			}
+		}
+
+MING_idea_open_ports = {
+			picture = received_attache
+			removal_cost = -1
+
+			modifier = {
+				consumer_goods_factor = -0.03
+				political_power_factor = 0.05
+			}
+		}
+
+MING_idea_united_front = {
+			picture = generic_fascism_banned
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.15
+				stability_factor = 0.05
+			}
+		}
+
+MING_idea_soviet_pact = {
+			picture = generic_sea_focused_navy
+			removal_cost = -1
+
+			modifier = {
+				research_speed_factor = 0.05
+				industrial_capacity_factory = 0.05
+			}
+		}
+
+MING_idea_american_aid = {
+			picture = generic_coastal_navy
+			removal_cost = -1
+
+			modifier = {
+				industrial_capacity_factory = 0.10
+				research_speed_factor = 0.05
+			}
+		}
+
+MING_idea_abolish_treaties = {
+			picture = generic_armor
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.10
+				political_power_factor = 0.05
+			}
+		}
+
+MING_idea_dollar_diplomacy = {
+			picture = generic_communist_army
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.10
+				consumer_goods_factor = -0.03
+			}
+		}
+
+MING_idea_bamboo_network = {
+			picture = generic_fascism_drift_2
+			removal_cost = -1
+
+			modifier = {
+				intelligence_agency_defense = 0.20
+				decryption = 0.20
+			}
+		}
+
+MING_idea_asian_monroe = {
+			picture = generic_air_research
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.10
+				political_power_factor = 0.10
+			}
+		}
+
+MING_idea_world_tribute = {
+			picture = generic_artillery_regiments
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.15
+				stability_factor = 0.05
+			}
+		}
+
+MING_idea_league_exit = {
+			picture = generic_reserve_divisions
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.10
+				political_power_factor = 0.05
+			}
+		}
+
+MING_idea_suzerain = {
+			picture = generic_fortify_the_borders
+			removal_cost = -1
+
+			modifier = {
+				political_power_factor = 0.15
+				war_support_factor = 0.05
+			}
+		}
+
+MING_idea_war_ministry = {
+			picture = generic_coastal_defense_ships2
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.10
+				army_attack_factor = 0.05
+			}
+		}
+
+MING_idea_retake_north = {
+			picture = generic_coastal_defense_ships
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}
+
+MING_idea_retake_south = {
+			picture = generic_agrarian_reform
+			removal_cost = -1
+
+			modifier = {
+				army_defence_factor = 0.05
+				war_support_factor = 0.05
+			}
+		}
+
+MING_idea_recover_hongkong = {
+			picture = generic_flexible_foreign_policy2
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.10
+				political_power_factor = 0.05
+			}
+		}
+
+MING_idea_pacific = {
+			picture = generic_flexible_foreign_policy
+			removal_cost = -1
+
+			modifier = {
+				naval_coordination = 0.10
+				naval_damage_factor = 0.05
+			}
+		}
+
+MING_idea_conquer_japan = {
+			picture = generic_air_payment
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.15
+				army_attack_factor = 0.05
+			}
+		}
+
+MING_idea_silk_road = {
+			picture = generic_acquire_tanks
+			removal_cost = -1
+
+			modifier = {
+				production_speed_buildings_factor = 0.10
+				political_power_factor = 0.05
+			}
+		}
+
+MING_idea_home_front = {
+			picture = generic_bomber_production_diverted
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = 0.10
+				conscription_factor = 0.05
+			}
+		}
+
+MING_idea_world_war = {
+			picture = generic_fighter_production_diverted
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.15
+				army_attack_factor = 0.05
+			}
+		}
+
+MING_idea_total_war = {
+			picture = generic_exploit_mines
+			removal_cost = -1
+
+			modifier = {
+				conscription_factor = 0.15
+				industrial_capacity_factory = 0.10
+			}
+		}
+
+MING_idea_war_empire = {
+			picture = generic_war_preparation
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.15
+				army_attack_factor = 0.10
+			}
+		}
+
+MING_idea_divine_punishment = {
+			picture = generic_foreign_capital
+			removal_cost = -1
+
+			modifier = {
+				war_support_factor = 0.10
+				army_attack_factor = 0.05
+			}
+		}
+
+MING_idea_armor_corps = {
+			picture = generic_army_war_college
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.05
+				army_breakthrough_against_major_factor = 0.05
+			}
+		}
+
+MING_idea_logistics = {
+			picture = generic_secret_police
+			removal_cost = -1
+
+			modifier = {
+				supply_consumption_factor = -0.05
+				army_org_factor = 0.05
+			}
+		}
+
+MING_idea_special_forces = {
+			picture = generic_deal_with_the_devil2
+			removal_cost = -1
+
+			modifier = {
+				army_attack_factor = 0.05
+				army_org_factor = 0.05
+			}
+		}
+
+MING_idea_artillery_doctrine = {
+			picture = generic_deal_with_the_devil
+			removal_cost = -1
+
+			modifier = {
+				army_artillery_attack_factor = 0.15
+				army_artillery_defence_factor = 0.05
+			}
+		}
+
+MING_idea_railways = {
+			picture = generic_central_management
+			removal_cost = -1
+
+			modifier = {
+				production_speed_buildings_factor = 0.10
+				industrial_capacity_factory = 0.05
+			}
+		}
+
+MING_idea_steel = {
+			picture = generic_local_self_management
+			removal_cost = -1
+
+			modifier = {
+				industrial_capacity_factory = 0.10
+				production_speed_buildings_factor = 0.05
+			}
+		}
+
+MING_idea_chemical = {
+			picture = generic_constitutional_guarantees
+			removal_cost = -1
+
+			modifier = {
+				industrial_capacity_factory = 0.05
+				fuel_gain_factor = 0.10
+			}
+		}
+
+MING_idea_power = {
+			picture = generic_king_handled
+			removal_cost = -1
+
+			modifier = {
+				industrial_capacity_factory = 0.10
+				research_speed_factor = 0.05
+			}
+		}
+
+MING_idea_canal = {
+			picture = generic_license_production
+			removal_cost = -1
+
+			modifier = {
+				production_speed_buildings_factor = 0.10
+				supply_consumption_factor = -0.05
+			}
+		}
+
+	}
+}

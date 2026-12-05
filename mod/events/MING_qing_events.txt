@@ -1,0 +1,138 @@
+country_event = {
+	id = MING.100
+	title = MING_100_qing_t
+	desc = MING_100_qing_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_100_qing_a
+	}
+}
+
+country_event = {
+	id = MING.101
+	title = MING_101_qing_t
+	desc = MING_101_qing_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_101_qing_a
+	}
+}
+
+country_event = {
+	id = MING.102
+	title = MING_102_qing_t
+	desc = MING_102_qing_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_102_qing_a
+	}
+}
+
+country_event = {
+	id = MING.103
+	title = MING_103_qing_t
+	desc = MING_103_qing_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_103_qing_a
+	}
+}
+
+country_event = {
+	id = MING.104
+	title = MING_104_qing_t
+	desc = MING_104_qing_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_104_qing_a
+	}
+}
+
+country_event = {
+	id = MING.105
+	title = MING_105_qing_t
+	desc = MING_105_qing_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_105_qing_a
+	}
+}
+
+country_event = {
+	id = MING.106
+	title = MING_106_qing_t
+	desc = MING_106_qing_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_106_qing_a
+	}
+}
+
+country_event = {
+	id = MING.110
+	title = MING_110_qm_t
+	desc = MING_110_qm_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = { name = MING_110_qm_a add_timed_idea = { idea = MING_qm_orthodoxy_idea days = 180 } clr_country_flag = MING_qm_high }
+}
+country_event = {
+	id = MING.111
+	title = MING_111_qm_t
+	desc = MING_111_qm_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = { name = MING_111_qm_a add_stability = -0.05 clr_country_flag = MING_qm_low }
+}
+country_event = {
+	id = MING.112
+	title = MING_112_qm_t
+	desc = MING_112_qm_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_112_qm_a
+		if = { limit = { country_exists = CHI } create_wargoal = { type = annex_everything target = CHI } }
+	}
+	option = {
+		name = MING_112_qm_b
+		if = { limit = { country_exists = CHI } white_peace = CHI }
+	}
+}
+
+country_event = {
+	id = MING.113
+	title = MING_113_ming_t
+	desc = MING_113_ming_d
+	picture = GFX_report_event_china_chiang_kai_shek
+	is_triggered_only = yes
+	option = {
+		name = MING_113_ming_a
+		set_cosmetic_tag = CHI_ming
+		set_country_flag = MING_restored
+		set_country_leader_name = { name = "朱中正" }
+		set_variable = { MING_mandate = 0 }
+		set_variable = { MING_court_crown = 50 }
+		set_variable = { MING_court_scholar = 50 }
+		set_variable = { MING_court_army = 50 }
+		set_variable = { MING_debt = 30 }
+		set_variable = { MING_inflation = 20 }
+		set_variable = { MING_budget_army = 33 }
+		set_variable = { MING_budget_navy = 33 }
+		set_variable = { MING_budget_air = 33 }
+		add_ideas = CHI_ming_restored
+		load_focus_tree = {
+			tree = ming_divine_focus
+			keep_completed = yes
+		}
+		add_political_power = 100
+		add_war_support = 0.10
+	}
+}

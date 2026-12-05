@@ -1,0 +1,927 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_MINGf_001"
+		texturefile = "gfx/interface/goals/MING/MING_divine_blood.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_002"
+		texturefile = "gfx/interface/goals/MING/MING_cleanse_the_bureaucracy.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_003"
+		texturefile = "gfx/interface/goals/MING/MING_psionic_jinyiwei.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_004"
+		texturefile = "gfx/interface/goals/MING/MING_dongchang_dreams.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_005"
+		texturefile = "gfx/interface/goals/MING/MING_restore_exams.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_006"
+		texturefile = "gfx/interface/goals/MING/MING_eight_legged_essay.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_007"
+		texturefile = "gfx/interface/goals/MING/MING_reform_grand_secretariat.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_008"
+		texturefile = "gfx/interface/goals/MING/MING_purple_star_altar.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_009"
+		texturefile = "gfx/interface/goals/MING/MING_mandate_of_heaven.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_010"
+		texturefile = "gfx/interface/goals/MING/MING_divine_theocracy.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_011"
+		texturefile = "gfx/interface/goals/MING/MING_enlightened_despotism.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_012"
+		texturefile = "gfx/interface/goals/MING/MING_shenjiying.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_013"
+		texturefile = "gfx/interface/goals/MING/MING_nine_borders.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_014"
+		texturefile = "gfx/interface/goals/MING/MING_weishuo_reform.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_015"
+		texturefile = "gfx/interface/goals/MING/MING_terracotta_legion.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_016"
+		texturefile = "gfx/interface/goals/MING/MING_heavenly_soldiers.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_017"
+		texturefile = "gfx/interface/goals/MING/MING_grand_review.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_018"
+		texturefile = "gfx/interface/goals/MING/MING_divine_artillery.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_019"
+		texturefile = "gfx/interface/goals/MING/MING_heavenly_army.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_020"
+		texturefile = "gfx/interface/goals/MING/MING_yongle_dadian.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_021"
+		texturefile = "gfx/interface/goals/MING/MING_tiangong_yuan.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_022"
+		texturefile = "gfx/interface/goals/MING/MING_academy_of_sciences.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_023"
+		texturefile = "gfx/interface/goals/MING/MING_buzhou_mountain.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_024"
+		texturefile = "gfx/interface/goals/MING/MING_moon_colony.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_025"
+		texturefile = "gfx/interface/goals/MING/MING_lunar_calendar.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_026"
+		texturefile = "gfx/interface/goals/MING/MING_qi_industry.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_027"
+		texturefile = "gfx/interface/goals/MING/MING_star_navigation.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_028"
+		texturefile = "gfx/interface/goals/MING/MING_treasure_fleet.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_029"
+		texturefile = "gfx/interface/goals/MING/MING_open_seas.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_030"
+		texturefile = "gfx/interface/goals/MING/MING_sea_ban.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_031"
+		texturefile = "gfx/interface/goals/MING/MING_tribute_system.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_032"
+		texturefile = "gfx/interface/goals/MING/MING_second_expedition.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_033"
+		texturefile = "gfx/interface/goals/MING/MING_ten_thousand_nations.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_034"
+		texturefile = "gfx/interface/goals/MING/MING_star_fleet.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_035"
+		texturefile = "gfx/interface/goals/MING/MING_southern_sea_route.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_036"
+		texturefile = "gfx/interface/goals/MING/MING_air_academy.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_037"
+		texturefile = "gfx/interface/goals/MING/MING_divine_flyers.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_038"
+		texturefile = "gfx/interface/goals/MING/MING_sky_fleet.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_039"
+		texturefile = "gfx/interface/goals/MING/MING_strategic_bombing.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_040"
+		texturefile = "gfx/interface/goals/MING/MING_moon_airbase.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_041"
+		texturefile = "gfx/interface/goals/MING/MING_air_superiority.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_042"
+		texturefile = "gfx/interface/goals/MING/MING_jet_program.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_043"
+		texturefile = "gfx/interface/goals/MING/MING_air_industry.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_044"
+		texturefile = "gfx/interface/goals/MING/MING_donglin_revival.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_045"
+		texturefile = "gfx/interface/goals/MING/MING_ancient_script.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_046"
+		texturefile = "gfx/interface/goals/MING/MING_restore_princes.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_047"
+		texturefile = "gfx/interface/goals/MING/MING_eunuch_purge.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_048"
+		texturefile = "gfx/interface/goals/MING/MING_submarines.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_049"
+		texturefile = "gfx/interface/goals/MING/MING_carrier.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_050"
+		texturefile = "gfx/interface/goals/MING/MING_marines.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_051"
+		texturefile = "gfx/interface/goals/MING/MING_sea_trade.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_052"
+		texturefile = "gfx/interface/goals/MING/MING_ministry_of_rites.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_053"
+		texturefile = "gfx/interface/goals/MING/MING_tributary_reform.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_054"
+		texturefile = "gfx/interface/goals/MING/MING_open_ports.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_055"
+		texturefile = "gfx/interface/goals/MING/MING_united_front.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_056"
+		texturefile = "gfx/interface/goals/MING/MING_soviet_pact.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_057"
+		texturefile = "gfx/interface/goals/MING/MING_american_aid.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_058"
+		texturefile = "gfx/interface/goals/MING/MING_abolish_treaties.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_059"
+		texturefile = "gfx/interface/goals/MING/MING_asian_monroe.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_060"
+		texturefile = "gfx/interface/goals/MING/MING_world_tribute.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_061"
+		texturefile = "gfx/interface/goals/MING/MING_league_exit.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_062"
+		texturefile = "gfx/interface/goals/MING/MING_war_ministry.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_063"
+		texturefile = "gfx/interface/goals/MING/MING_retake_north.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_064"
+		texturefile = "gfx/interface/goals/MING/MING_retake_south.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_065"
+		texturefile = "gfx/interface/goals/MING/MING_recover_hongkong.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_066"
+		texturefile = "gfx/interface/goals/MING/MING_pacific_campaign.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_067"
+		texturefile = "gfx/interface/goals/MING/MING_conquer_japan.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_068"
+		texturefile = "gfx/interface/goals/MING/MING_world_war.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_069"
+		texturefile = "gfx/interface/goals/MING/MING_total_war.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_070"
+		texturefile = "gfx/interface/goals/MING/MING_logistics.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_071"
+		texturefile = "gfx/interface/goals/MING/MING_railways.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_072"
+		texturefile = "gfx/interface/goals/MING/MING_steel.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_073"
+		texturefile = "gfx/interface/goals/MING/MING_reform_absolutism.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_074"
+		texturefile = "gfx/interface/goals/MING/MING_reform_secret_police.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_075"
+		texturefile = "gfx/interface/goals/MING/MING_reform_divine_right.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_076"
+		texturefile = "gfx/interface/goals/MING/MING_reform_cabinet.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_077"
+		texturefile = "gfx/interface/goals/MING/MING_reform_parliament.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_078"
+		texturefile = "gfx/interface/goals/MING/MING_reform_local_self.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_079"
+		texturefile = "gfx/interface/goals/MING/MING_reform_german_army.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_080"
+		texturefile = "gfx/interface/goals/MING/MING_reform_soviet_army.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_081"
+		texturefile = "gfx/interface/goals/MING/MING_reform_japanese_army.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_082"
+		texturefile = "gfx/interface/goals/MING/MING_reform_five_year.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_083"
+		texturefile = "gfx/interface/goals/MING/MING_reform_great_leap.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_084"
+		texturefile = "gfx/interface/goals/MING/MING_reform_world_factory.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_085"
+		texturefile = "gfx/interface/goals/MING/MING_expand_01.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_086"
+		texturefile = "gfx/interface/goals/MING/MING_expand_02.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_087"
+		texturefile = "gfx/interface/goals/MING/MING_expand_03.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_088"
+		texturefile = "gfx/interface/goals/MING/MING_expand_04.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_089"
+		texturefile = "gfx/interface/goals/MING/MING_expand_05.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_090"
+		texturefile = "gfx/interface/goals/MING/MING_expand_06.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_091"
+		texturefile = "gfx/interface/goals/MING/MING_expand_07.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_092"
+		texturefile = "gfx/interface/goals/MING/MING_expand_08.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_093"
+		texturefile = "gfx/interface/goals/MING/MING_expand_09.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_094"
+		texturefile = "gfx/interface/goals/MING/MING_expand_10.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_095"
+		texturefile = "gfx/interface/goals/MING/MING_expand_11.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_096"
+		texturefile = "gfx/interface/goals/MING/MING_expand_12.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_097"
+		texturefile = "gfx/interface/goals/MING/MING_expand_13.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_098"
+		texturefile = "gfx/interface/goals/MING/MING_expand_14.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_099"
+		texturefile = "gfx/interface/goals/MING/MING_expand_15.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_100"
+		texturefile = "gfx/interface/goals/MING/MING_expand_16.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_101"
+		texturefile = "gfx/interface/goals/MING/MING_expand_21.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_102"
+		texturefile = "gfx/interface/goals/MING/MING_expand_22.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_103"
+		texturefile = "gfx/interface/goals/MING/MING_expand_23.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_104"
+		texturefile = "gfx/interface/goals/MING/MING_expand_24.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_105"
+		texturefile = "gfx/interface/goals/MING/MING_expand_25.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_106"
+		texturefile = "gfx/interface/goals/MING/MING_expand_26.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_107"
+		texturefile = "gfx/interface/goals/MING/MING_expand_27.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_108"
+		texturefile = "gfx/interface/goals/MING/MING_expand_28.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_109"
+		texturefile = "gfx/interface/goals/MING/MING_expand_29.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_110"
+		texturefile = "gfx/interface/goals/MING/MING_expand_30.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_111"
+		texturefile = "gfx/interface/goals/MING/MING_expand_31.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_112"
+		texturefile = "gfx/interface/goals/MING/MING_expand_32.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_113"
+		texturefile = "gfx/interface/goals/MING/MING_expand_33.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_114"
+		texturefile = "gfx/interface/goals/MING/MING_expand_34.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_115"
+		texturefile = "gfx/interface/goals/MING/MING_expand_35.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MINGf_116"
+		texturefile = "gfx/interface/goals/MING/MING_expand_36.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_1"
+		texturefile = "gfx/event_pictures/MING/evt_1.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_2"
+		texturefile = "gfx/event_pictures/MING/evt_2.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_3"
+		texturefile = "gfx/event_pictures/MING/evt_3.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_4"
+		texturefile = "gfx/event_pictures/MING/evt_4.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_5"
+		texturefile = "gfx/event_pictures/MING/evt_5.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_6"
+		texturefile = "gfx/event_pictures/MING/evt_6.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_7"
+		texturefile = "gfx/event_pictures/MING/evt_7.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_8"
+		texturefile = "gfx/event_pictures/MING/evt_8.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_9"
+		texturefile = "gfx/event_pictures/MING/evt_9.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_10"
+		texturefile = "gfx/event_pictures/MING/evt_10.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_11"
+		texturefile = "gfx/event_pictures/MING/evt_11.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_12"
+		texturefile = "gfx/event_pictures/MING/evt_12.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_13"
+		texturefile = "gfx/event_pictures/MING/evt_13.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_14"
+		texturefile = "gfx/event_pictures/MING/evt_14.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_15"
+		texturefile = "gfx/event_pictures/MING/evt_15.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_16"
+		texturefile = "gfx/event_pictures/MING/evt_16.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_17"
+		texturefile = "gfx/event_pictures/MING/evt_17.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_18"
+		texturefile = "gfx/event_pictures/MING/evt_18.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_19"
+		texturefile = "gfx/event_pictures/MING/evt_19.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_20"
+		texturefile = "gfx/event_pictures/MING/evt_20.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_21"
+		texturefile = "gfx/event_pictures/MING/evt_21.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_22"
+		texturefile = "gfx/event_pictures/MING/evt_22.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_23"
+		texturefile = "gfx/event_pictures/MING/evt_23.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_24"
+		texturefile = "gfx/event_pictures/MING/evt_24.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_25"
+		texturefile = "gfx/event_pictures/MING/evt_25.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_26"
+		texturefile = "gfx/event_pictures/MING/evt_26.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_27"
+		texturefile = "gfx/event_pictures/MING/evt_27.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_28"
+		texturefile = "gfx/event_pictures/MING/evt_28.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_40"
+		texturefile = "gfx/event_pictures/MING/evt_40.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_41"
+		texturefile = "gfx/event_pictures/MING/evt_41.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_42"
+		texturefile = "gfx/event_pictures/MING/evt_42.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_43"
+		texturefile = "gfx/event_pictures/MING/evt_43.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_44"
+		texturefile = "gfx/event_pictures/MING/evt_44.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_45"
+		texturefile = "gfx/event_pictures/MING/evt_45.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_46"
+		texturefile = "gfx/event_pictures/MING/evt_46.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_47"
+		texturefile = "gfx/event_pictures/MING/evt_47.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_48"
+		texturefile = "gfx/event_pictures/MING/evt_48.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_49"
+		texturefile = "gfx/event_pictures/MING/evt_49.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_50"
+		texturefile = "gfx/event_pictures/MING/evt_50.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_51"
+		texturefile = "gfx/event_pictures/MING/evt_51.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_52"
+		texturefile = "gfx/event_pictures/MING/evt_52.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_53"
+		texturefile = "gfx/event_pictures/MING/evt_53.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_54"
+		texturefile = "gfx/event_pictures/MING/evt_54.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_55"
+		texturefile = "gfx/event_pictures/MING/evt_55.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_56"
+		texturefile = "gfx/event_pictures/MING/evt_56.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_57"
+		texturefile = "gfx/event_pictures/MING/evt_57.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_60"
+		texturefile = "gfx/event_pictures/MING/evt_60.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_61"
+		texturefile = "gfx/event_pictures/MING/evt_61.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_62"
+		texturefile = "gfx/event_pictures/MING/evt_62.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_63"
+		texturefile = "gfx/event_pictures/MING/evt_63.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_64"
+		texturefile = "gfx/event_pictures/MING/evt_64.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_65"
+		texturefile = "gfx/event_pictures/MING/evt_65.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_66"
+		texturefile = "gfx/event_pictures/MING/evt_66.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_67"
+		texturefile = "gfx/event_pictures/MING/evt_67.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_68"
+		texturefile = "gfx/event_pictures/MING/evt_68.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_69"
+		texturefile = "gfx/event_pictures/MING/evt_69.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_70"
+		texturefile = "gfx/event_pictures/MING/evt_70.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_71"
+		texturefile = "gfx/event_pictures/MING/evt_71.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_80"
+		texturefile = "gfx/event_pictures/MING/evt_80.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_81"
+		texturefile = "gfx/event_pictures/MING/evt_81.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_82"
+		texturefile = "gfx/event_pictures/MING/evt_82.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_83"
+		texturefile = "gfx/event_pictures/MING/evt_83.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_84"
+		texturefile = "gfx/event_pictures/MING/evt_84.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_86"
+		texturefile = "gfx/event_pictures/MING/evt_86.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_87"
+		texturefile = "gfx/event_pictures/MING/evt_87.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_89"
+		texturefile = "gfx/event_pictures/MING/evt_89.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_90"
+		texturefile = "gfx/event_pictures/MING/evt_90.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_91"
+		texturefile = "gfx/event_pictures/MING/evt_91.tga"
+	}
+
+	spriteType = {
+		name = "GFX_MING_evt_92"
+		texturefile = "gfx/event_pictures/MING/evt_92.tga"
+	}
+
+}

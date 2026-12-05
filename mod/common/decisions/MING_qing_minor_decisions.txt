@@ -1,0 +1,447 @@
+MING_qd_mil_cat = {
+	MAN_qd_05 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing_dockyard NOT = { has_country_flag = MAN_qd_05_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_05_done
+			add_political_power = 100
+			add_stability = 0.03
+			add_ideas = MAN_buff_politics
+			# QING_MAGIC
+			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 15 } }
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_research
+			add_manpower = 20000
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_09 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing_homeland NOT = { has_country_flag = MAN_qd_09_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_09_done
+			random_owned_state = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_ideas = MAN_buff_eco
+			# QING_MAGIC
+			add_manpower = 80000
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = naval_base level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = dockyard level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_navy
+			random_owned_state = { add_resource = { type = steel amount = 15 } }
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
+
+MING_qd_pol_cat = {
+	MAN_qd_08 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing_household NOT = { has_country_flag = MAN_qd_08_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_08_done
+			add_manpower = 40000
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 6000 }
+			add_ideas = MAN_buff_army
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_eco
+			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 15 } }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_11 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing2_01 NOT = { has_country_flag = MAN_qd_11_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_11_done
+			random_owned_state = { add_building_construction = { type = air_base level = 1 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+			add_ideas = MAN_buff_air
+			# MING_RICH
+			add_political_power = 100
+			add_ideas = MAN_buff_politics
+			add_manpower = 20000
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_14 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing2_04 NOT = { has_country_flag = MAN_qd_14_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_14_done
+			add_political_power = 75
+			add_ideas = MAN_buff_politics
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = bunker level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_army
+			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 15 } }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_16 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing_bloodless_restoration NOT = { has_country_flag = MAN_qd_16_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_16_done
+			random_owned_state = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_ideas = MAN_buff_eco
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = naval_base level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = dockyard level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_navy
+			add_equipment_to_stockpile = { type = support_equipment amount = 3000 }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_19 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing_bloodless_restoration NOT = { has_country_flag = MAN_qd_19_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_19_done
+			add_political_power = 100
+			add_stability = 0.03
+			add_ideas = MAN_buff_politics
+			# QING_MAGIC
+			add_equipment_to_stockpile = { type = convoy amount = 40 }
+			random_owned_state = { add_building_construction = { type = naval_base level = 2 instant_build = yes } }
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_research
+			add_war_support = 0.03
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_20 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing2_10 NOT = { has_country_flag = MAN_qd_20_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_20_done
+			add_research_slot = 1
+			add_ideas = MAN_buff_research
+			# QING_MAGIC
+			random_owned_state = { add_building_construction = { type = air_base level = 2 instant_build = yes } }
+			add_research_slot = 1
+			# MING_RICH
+			add_political_power = 100
+			add_stability = 0.03
+			add_ideas = MAN_buff_politics
+			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 15 } }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_23 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing2_13 NOT = { has_country_flag = MAN_qd_23_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_23_done
+			random_owned_state = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_ideas = MAN_buff_eco
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = naval_base level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = dockyard level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_navy
+			add_manpower = 20000
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_25 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing_bloodless_restoration NOT = { has_country_flag = MAN_qd_25_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_25_done
+			random_owned_state = { add_building_construction = { type = air_base level = 1 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+			add_ideas = MAN_buff_air
+			# MING_RICH
+			add_political_power = 100
+			add_ideas = MAN_buff_politics
+			add_war_support = 0.03
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_28 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing_bloodless_restoration NOT = { has_country_flag = MAN_qd_28_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_28_done
+			add_political_power = 75
+			add_ideas = MAN_buff_politics
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = bunker level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_army
+			add_equipment_to_stockpile = { type = support_equipment amount = 3000 }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_29 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing_bloodless_restoration NOT = { has_country_flag = MAN_qd_29_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_29_done
+			add_manpower = 40000
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 6000 }
+			add_ideas = MAN_buff_army
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_eco
+			add_manpower = 20000
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_32 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing2_22 NOT = { has_country_flag = MAN_qd_32_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_32_done
+			random_owned_state = { add_building_construction = { type = air_base level = 1 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+			add_ideas = MAN_buff_air
+			# MING_RICH
+			add_political_power = 100
+			add_ideas = MAN_buff_politics
+			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 15 } }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_34 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing2_04 NOT = { has_country_flag = MAN_qd_34_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_34_done
+			add_research_slot = 1
+			add_ideas = MAN_buff_research
+			# MING_RICH
+			add_political_power = 100
+			add_stability = 0.03
+			add_ideas = MAN_buff_politics
+			add_equipment_to_stockpile = { type = support_equipment amount = 3000 }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_37 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing2_17 NOT = { has_country_flag = MAN_qd_37_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_37_done
+			random_owned_state = { add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+			add_ideas = MAN_buff_eco
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = naval_base level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = dockyard level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_navy
+			add_war_support = 0.03
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_38 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing_bloodless_restoration NOT = { has_country_flag = MAN_qd_38_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_38_done
+			add_equipment_to_stockpile = { type = convoy amount = 20 }
+			random_owned_state = { add_building_construction = { type = naval_base level = 1 instant_build = yes } }
+			add_ideas = MAN_buff_navy
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = air_base level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = radar_station level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_air
+			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 15 } }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_41 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing2_31 NOT = { has_country_flag = MAN_qd_41_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_41_done
+			add_research_slot = 1
+			add_ideas = MAN_buff_research
+			# MING_RICH
+			add_political_power = 100
+			add_stability = 0.03
+			add_ideas = MAN_buff_politics
+			add_manpower = 20000
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_43 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing2_13 NOT = { has_country_flag = MAN_qd_43_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_43_done
+			add_manpower = 40000
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 6000 }
+			add_ideas = MAN_buff_army
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_eco
+			add_war_support = 0.03
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_46 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing2_26 NOT = { has_country_flag = MAN_qd_46_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_46_done
+			random_owned_state = { add_building_construction = { type = air_base level = 1 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+			add_ideas = MAN_buff_air
+			# QING_MAGIC
+			random_owned_state = { add_building_construction = { type = naval_base level = 2 instant_build = yes } }
+			# MING_RICH
+			add_political_power = 100
+			add_ideas = MAN_buff_politics
+			add_equipment_to_stockpile = { type = support_equipment amount = 3000 }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_47 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing2_17 NOT = { has_country_flag = MAN_qd_47_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_47_done
+			add_political_power = 100
+			add_stability = 0.03
+			add_ideas = MAN_buff_politics
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_research
+			add_manpower = 20000
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_50 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing2_40 NOT = { has_country_flag = MAN_qd_50_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_50_done
+			add_manpower = 40000
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 6000 }
+			add_ideas = MAN_buff_army
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_eco
+			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 15 } }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_52 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing2_22 NOT = { has_country_flag = MAN_qd_52_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_52_done
+			add_equipment_to_stockpile = { type = convoy amount = 20 }
+			random_owned_state = { add_building_construction = { type = naval_base level = 1 instant_build = yes } }
+			add_ideas = MAN_buff_navy
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = air_base level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = radar_station level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_air
+			add_equipment_to_stockpile = { type = support_equipment amount = 3000 }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_55 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing2_35 NOT = { has_country_flag = MAN_qd_55_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_55_done
+			add_research_slot = 1
+			add_ideas = MAN_buff_research
+			# MING_RICH
+			add_political_power = 100
+			add_stability = 0.03
+			add_ideas = MAN_buff_politics
+			add_war_support = 0.03
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_56 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing2_26 NOT = { has_country_flag = MAN_qd_56_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_56_done
+			add_political_power = 75
+			add_ideas = MAN_buff_politics
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = bunker level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_army
+			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 15 } }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MAN_qd_59 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing2_49 NOT = { has_country_flag = MAN_qd_59_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_59_done
+			add_equipment_to_stockpile = { type = convoy amount = 20 }
+			random_owned_state = { add_building_construction = { type = naval_base level = 1 instant_build = yes } }
+			add_ideas = MAN_buff_navy
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = air_base level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = radar_station level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_air
+			add_manpower = 20000
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
+
+MING_qd_eco_cat = {
+	MAN_qd_03 = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		available = { has_completed_focus = MAN_qing_arsenal NOT = { has_country_flag = MAN_qd_03_done } }
+		complete_effect = {
+			set_country_flag = MAN_qd_03_done
+			add_equipment_to_stockpile = { type = convoy amount = 20 }
+			random_owned_state = { add_building_construction = { type = naval_base level = 1 instant_build = yes } }
+			add_ideas = MAN_buff_navy
+			# QING_MAGIC
+			random_owned_state = { add_resource = { type = oil amount = 40 } }
+			random_owned_state = { add_building_construction = { type = synthetic_refinery level = 2 instant_build = yes } }
+			# MING_RICH
+			random_owned_state = { add_building_construction = { type = air_base level = 2 instant_build = yes } }
+			random_owned_state = { add_building_construction = { type = radar_station level = 2 instant_build = yes } }
+			add_ideas = MAN_buff_air
+			random_owned_state = { add_resource = { type = steel amount = 15 } }
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

@@ -1,0 +1,41 @@
+	MING_qm_compile_history = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 50
+		days_re_enable = 90
+		available = { check_variable = { var = MING_orthodoxy value < 91 } }
+		complete_effect = {
+			add_to_variable = { MING_orthodoxy = 10 }
+			add_political_power = 25
+			if = { limit = { check_variable = { var = MING_orthodoxy value > 79 } NOT = { has_country_flag = MING_qm_high } } set_country_flag = MING_qm_high country_event = MING.110 }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_qm_tomb = {
+		icon = GFX_decision_generic_civil_support
+		cost = 50
+		days_re_enable = 90
+		available = { always = yes }
+		complete_effect = { add_to_variable = { MING_orthodoxy = 8 } add_stability = 0.02 }
+		ai_will_do = { factor = 0 }
+	}
+	MING_qm_recruit = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 75
+		days_re_enable = 120
+		available = { always = yes }
+		complete_effect = { add_to_variable = { MING_orthodoxy = 8 } add_manpower = 20000 }
+		ai_will_do = { factor = 0 }
+	}
+	MING_qm_ritual = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 25
+		days_re_enable = 60
+		available = { always = yes }
+		complete_effect = {
+			add_to_variable = { MING_orthodoxy = -8 }
+			add_stability = 0.02
+			if = { limit = { check_variable = { var = MING_orthodoxy value < 21 } NOT = { has_country_flag = MING_qm_low } } set_country_flag = MING_qm_low country_event = MING.111 }
+		}
+		ai_will_do = { factor = 0 }
+	}
+

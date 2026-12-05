@@ -1,0 +1,5 @@
+MING_budget_cat = {
+	icon = GFX_decision_generic_army_support
+	allowed = { tag = CHI }
+	visible = { has_country_flag = MING_restored }
+}

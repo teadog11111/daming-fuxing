@@ -1,0 +1,5 @@
+MING_court_cat = {
+	icon = GFX_decision_generic_political_discourse
+	allowed = { tag = CHI }
+	visible = { has_country_flag = MING_restored }
+}

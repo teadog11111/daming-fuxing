@@ -1,0 +1,59 @@
+	MING_print_money = {
+		icon = GFX_decision_generic_civil_support
+		cost = 25
+		days_re_enable = 60
+		available = { check_variable = { var = MING_debt value > 19 } }
+		complete_effect = {
+			subtract_from_variable = { MING_debt = 20 }
+			add_to_variable = { MING_inflation = 12 }
+			add_stability = -0.01
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_issue_bonds = {
+		icon = GFX_decision_generic_civil_support
+		cost = 25
+		days_re_enable = 120
+		available = { check_variable = { var = MING_debt value > 24 } }
+		complete_effect = {
+			subtract_from_variable = { MING_debt = 25 }
+			add_to_variable = { MING_inflation = 5 }
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_raise_taxes = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 50
+		days_re_enable = 90
+		available = { always = yes }
+		complete_effect = {
+			if = { limit = { check_variable = { var = MING_debt value > 14 } } subtract_from_variable = { MING_debt = 15 } }
+			if = { limit = { check_variable = { var = MING_debt value < 15 } } set_variable = { MING_debt = 0 } }
+			if = { limit = { check_variable = { var = MING_inflation value > 4 } } subtract_from_variable = { MING_inflation = 5 } }
+			add_stability = -0.02
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_cut_spending = {
+		icon = GFX_decision_generic_army_support
+		cost = 25
+		days_re_enable = 90
+		available = { check_variable = { var = MING_debt value > 19 } }
+		complete_effect = {
+			subtract_from_variable = { MING_debt = 20 }
+			add_war_support = -0.03
+		}
+		ai_will_do = { factor = 0 }
+	}
+	MING_repay_debt = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 100
+		days_re_enable = 180
+		available = { check_variable = { var = MING_debt value > 29 } }
+		complete_effect = {
+			subtract_from_variable = { MING_debt = 30 }
+			add_stability = 0.03
+		}
+		ai_will_do = { factor = 0 }
+	}
+

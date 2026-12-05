@@ -1,0 +1,15 @@
+MING_qd_mil_cat = {
+	icon = GFX_decision_generic_army_support
+	allowed = { tag = MAN }
+	visible = { has_country_flag = MING_qm_active }
+}
+MING_qd_pol_cat = {
+	icon = GFX_decision_generic_political_discourse
+	allowed = { tag = MAN }
+	visible = { has_country_flag = MING_qm_active }
+}
+MING_qd_eco_cat = {
+	icon = GFX_decision_generic_industry_support
+	allowed = { tag = MAN }
+	visible = { has_country_flag = MING_qm_active }
+}
