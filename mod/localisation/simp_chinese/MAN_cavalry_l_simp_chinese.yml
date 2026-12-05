@@ -1,0 +1,10 @@
+﻿l_simp_chinese:
+ MAN_cav_cat: "八旗军制"
+ MAN_form_banner_cavalry: "编练八旗铁骑"
+ MAN_form_banner_cavalry_desc: "抽调马队，编成三营八旗铁骑。获得八旗铁骑精神、装备与人力。"
+ MAN_recruit_suolun: "招募索伦骁骑"
+ MAN_recruit_suolun_desc: "征召索伦骑手，编成两营骁骑。获得索伦骁骑精神。"
+ MAN_guanning_iron: "重建关宁铁骑"
+ MAN_guanning_iron_desc: "以重甲骑兵重建关宁铁骑。需要先编练八旗铁骑。"
+ MAN_banner_cavalry: "八旗骑兵"
+ MAN_banner_cavalry_desc: "八旗马队，骑射精熟。"

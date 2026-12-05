@@ -1,0 +1,29 @@
+division_template = {
+	name = "八旗铁骑"
+	regiments = {
+		MAN_banner_cavalry = { x = 0 y = 0 }
+		MAN_banner_cavalry = { x = 1 y = 0 }
+		MAN_banner_cavalry = { x = 2 y = 0 }
+		MAN_banner_cavalry = { x = 3 y = 0 }
+	}
+}
+units = {
+	division = {
+		name = "八旗铁骑第一营"
+		location = 1035
+		division_template = "八旗铁骑"
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "八旗铁骑第二营"
+		location = 1035
+		division_template = "八旗铁骑"
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "八旗铁骑第三营"
+		location = 1035
+		division_template = "八旗铁骑"
+		start_experience_factor = 0.4
+	}
+}

@@ -1,0 +1,12 @@
+technologies = {
+	MAN_banner_cavalry_tech = {
+		allow = {
+			always = no
+		}
+		research_cost = 1
+		start_year = 1936
+		enable_subunits = {
+			MAN_banner_cavalry
+		}
+	}
+}

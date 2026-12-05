@@ -1,0 +1,23 @@
+division_template = {
+	name = "索伦骁骑"
+	regiments = {
+		cavalry = { x = 0 y = 0 }
+		cavalry = { x = 1 y = 0 }
+		cavalry = { x = 2 y = 0 }
+		cavalry = { x = 3 y = 0 }
+	}
+}
+units = {
+	division = {
+		name = "索伦骁骑第一营"
+		location = 1035
+		division_template = "索伦骁骑"
+		start_experience_factor = 0.4
+	}
+	division = {
+		name = "索伦骁骑第二营"
+		location = 1035
+		division_template = "索伦骁骑"
+		start_experience_factor = 0.4
+	}
+}
