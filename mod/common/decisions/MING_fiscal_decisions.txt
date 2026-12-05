@@ -1,3 +1,4 @@
+MING_fiscal_cat = {
 	MING_print_money = {
 		icon = GFX_decision_generic_civil_support
 		cost = 25
@@ -7,6 +8,8 @@
 			subtract_from_variable = { MING_debt = 20 }
 			add_to_variable = { MING_inflation = 12 }
 			add_stability = -0.01
+		
+			add_timed_idea = { idea = MING_sys_inflation days = 180 }
 		}
 		ai_will_do = { factor = 0 }
 	}
@@ -18,6 +21,8 @@
 		complete_effect = {
 			subtract_from_variable = { MING_debt = 25 }
 			add_to_variable = { MING_inflation = 5 }
+		
+			add_timed_idea = { idea = MING_sys_bonds days = 240 }
 		}
 		ai_will_do = { factor = 0 }
 	}
@@ -31,6 +36,8 @@
 			if = { limit = { check_variable = { var = MING_debt value < 15 } } set_variable = { MING_debt = 0 } }
 			if = { limit = { check_variable = { var = MING_inflation value > 4 } } subtract_from_variable = { MING_inflation = 5 } }
 			add_stability = -0.02
+		
+			add_timed_idea = { idea = MING_sys_tax days = 240 }
 		}
 		ai_will_do = { factor = 0 }
 	}
@@ -42,6 +49,8 @@
 		complete_effect = {
 			subtract_from_variable = { MING_debt = 20 }
 			add_war_support = -0.03
+		
+			add_timed_idea = { idea = MING_sys_austerity days = 240 }
 		}
 		ai_will_do = { factor = 0 }
 	}
@@ -53,7 +62,9 @@
 		complete_effect = {
 			subtract_from_variable = { MING_debt = 30 }
 			add_stability = 0.03
+		
+			add_timed_idea = { idea = MING_sys_repay days = 180 }
 		}
 		ai_will_do = { factor = 0 }
 	}
-
+}

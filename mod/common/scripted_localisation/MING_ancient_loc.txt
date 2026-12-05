@@ -14782,3 +14782,641 @@ defined_text = {
 		localization_key = MING_reform_world_factory_desc_normal
 	}
 }
+
+defined_text = {
+	name = MING_state_crown
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_crown_ancient
+	}
+	text = {
+		localization_key = MING_state_crown_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_crown_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_crown_desc_ancient
+	}
+	text = {
+		localization_key = MING_state_crown_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_army
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_army_ancient
+	}
+	text = {
+		localization_key = MING_state_army_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_army_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_army_desc_ancient
+	}
+	text = {
+		localization_key = MING_state_army_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_scholar
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_scholar_ancient
+	}
+	text = {
+		localization_key = MING_state_scholar_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_scholar_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_scholar_desc_ancient
+	}
+	text = {
+		localization_key = MING_state_scholar_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_balanced
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_balanced_ancient
+	}
+	text = {
+		localization_key = MING_state_balanced_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_balanced_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_balanced_desc_ancient
+	}
+	text = {
+		localization_key = MING_state_balanced_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_orth_low
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_orth_low_ancient
+	}
+	text = {
+		localization_key = MING_state_orth_low_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_orth_low_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_orth_low_desc_ancient
+	}
+	text = {
+		localization_key = MING_state_orth_low_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_orth_mid
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_orth_mid_ancient
+	}
+	text = {
+		localization_key = MING_state_orth_mid_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_orth_mid_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_orth_mid_desc_ancient
+	}
+	text = {
+		localization_key = MING_state_orth_mid_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_orth_high
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_orth_high_ancient
+	}
+	text = {
+		localization_key = MING_state_orth_high_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_orth_high_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_orth_high_desc_ancient
+	}
+	text = {
+		localization_key = MING_state_orth_high_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_orth_max
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_orth_max_ancient
+	}
+	text = {
+		localization_key = MING_state_orth_max_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_orth_max_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_orth_max_desc_ancient
+	}
+	text = {
+		localization_key = MING_state_orth_max_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_debt
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_debt_ancient
+	}
+	text = {
+		localization_key = MING_state_debt_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_debt_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_debt_desc_ancient
+	}
+	text = {
+		localization_key = MING_state_debt_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_infl
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_infl_ancient
+	}
+	text = {
+		localization_key = MING_state_infl_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_infl_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_infl_desc_ancient
+	}
+	text = {
+		localization_key = MING_state_infl_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_budget_army
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_budget_army_ancient
+	}
+	text = {
+		localization_key = MING_state_budget_army_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_budget_army_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_budget_army_desc_ancient
+	}
+	text = {
+		localization_key = MING_state_budget_army_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_budget_navy
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_budget_navy_ancient
+	}
+	text = {
+		localization_key = MING_state_budget_navy_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_budget_navy_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_budget_navy_desc_ancient
+	}
+	text = {
+		localization_key = MING_state_budget_navy_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_budget_air
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_budget_air_ancient
+	}
+	text = {
+		localization_key = MING_state_budget_air_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_budget_air_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_budget_air_desc_ancient
+	}
+	text = {
+		localization_key = MING_state_budget_air_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_budget_balanced
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_budget_balanced_ancient
+	}
+	text = {
+		localization_key = MING_state_budget_balanced_normal
+	}
+}
+
+defined_text = {
+	name = MING_state_budget_balanced_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_state_budget_balanced_desc_ancient
+	}
+	text = {
+		localization_key = MING_state_budget_balanced_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_court
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_court_ancient
+	}
+	text = {
+		localization_key = MING_sys_court_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_court_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_court_desc_ancient
+	}
+	text = {
+		localization_key = MING_sys_court_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_crown
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_crown_ancient
+	}
+	text = {
+		localization_key = MING_sys_crown_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_crown_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_crown_desc_ancient
+	}
+	text = {
+		localization_key = MING_sys_crown_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_scholar
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_scholar_ancient
+	}
+	text = {
+		localization_key = MING_sys_scholar_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_scholar_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_scholar_desc_ancient
+	}
+	text = {
+		localization_key = MING_sys_scholar_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_army
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_army_ancient
+	}
+	text = {
+		localization_key = MING_sys_army_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_army_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_army_desc_ancient
+	}
+	text = {
+		localization_key = MING_sys_army_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_inflation
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_inflation_ancient
+	}
+	text = {
+		localization_key = MING_sys_inflation_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_inflation_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_inflation_desc_ancient
+	}
+	text = {
+		localization_key = MING_sys_inflation_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_bonds
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_bonds_ancient
+	}
+	text = {
+		localization_key = MING_sys_bonds_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_bonds_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_bonds_desc_ancient
+	}
+	text = {
+		localization_key = MING_sys_bonds_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_tax
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_tax_ancient
+	}
+	text = {
+		localization_key = MING_sys_tax_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_tax_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_tax_desc_ancient
+	}
+	text = {
+		localization_key = MING_sys_tax_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_austerity
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_austerity_ancient
+	}
+	text = {
+		localization_key = MING_sys_austerity_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_austerity_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_austerity_desc_ancient
+	}
+	text = {
+		localization_key = MING_sys_austerity_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_repay
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_repay_ancient
+	}
+	text = {
+		localization_key = MING_sys_repay_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_repay_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_repay_desc_ancient
+	}
+	text = {
+		localization_key = MING_sys_repay_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_budget_army
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_budget_army_ancient
+	}
+	text = {
+		localization_key = MING_sys_budget_army_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_budget_army_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_budget_army_desc_ancient
+	}
+	text = {
+		localization_key = MING_sys_budget_army_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_budget_navy
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_budget_navy_ancient
+	}
+	text = {
+		localization_key = MING_sys_budget_navy_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_budget_navy_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_budget_navy_desc_ancient
+	}
+	text = {
+		localization_key = MING_sys_budget_navy_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_budget_air
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_budget_air_ancient
+	}
+	text = {
+		localization_key = MING_sys_budget_air_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_budget_air_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_budget_air_desc_ancient
+	}
+	text = {
+		localization_key = MING_sys_budget_air_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_balanced
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_balanced_ancient
+	}
+	text = {
+		localization_key = MING_sys_balanced_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_balanced_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_balanced_desc_ancient
+	}
+	text = {
+		localization_key = MING_sys_balanced_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_orthodoxy
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_orthodoxy_ancient
+	}
+	text = {
+		localization_key = MING_sys_orthodoxy_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_orthodoxy_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_orthodoxy_desc_ancient
+	}
+	text = {
+		localization_key = MING_sys_orthodoxy_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_qm_war
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_qm_war_ancient
+	}
+	text = {
+		localization_key = MING_sys_qm_war_normal
+	}
+}
+
+defined_text = {
+	name = MING_sys_qm_war_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_sys_qm_war_desc_ancient
+	}
+	text = {
+		localization_key = MING_sys_qm_war_desc_normal
+	}
+}

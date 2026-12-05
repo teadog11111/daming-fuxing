@@ -186,8 +186,9 @@ for d in dec:
 
 # ---------- sprites ----------
 SPR = set()
-for p in glob.glob(os.path.join(GAME, "interface", "**", "*.gfx"), recursive=True):
-    SPR |= set(re.findall(r'name = "([A-Za-z0-9_]+)"', read(p, "utf-8-sig")))
+for _root in (GAME, MOD):
+    for p in glob.glob(os.path.join(_root, "interface", "**", "*.gfx"), recursive=True):
+        SPR |= set(re.findall(r'name = "([A-Za-z0-9_]+)"', read(p, "utf-8-sig")))
 for f, d in focus.items():
     if d["icon"] and d["icon"] not in SPR:
         fail("focus %s icon undefined %s" % (f, d["icon"]))

@@ -2365,7 +2365,7 @@ focus_tree = {
 		id = MAN_qing_restore_court
 		icon = GFX_qingf_051
 		dynamic = yes
-		x = -30
+		x = 10
 		y = 17
 		prerequisite = { focus = MAN_reclaim_the_empire }
 		cost = 4
@@ -2394,7 +2394,7 @@ focus_tree = {
 		id = MAN_qing_manchu_han
 		icon = GFX_qingf_001
 		dynamic = yes
-		x = -30
+		x = 10
 		y = 18
 		prerequisite = { focus = MAN_qing_restore_court }
 		cost = 4
@@ -2417,7 +2417,7 @@ focus_tree = {
 		id = MAN_qing_clan_council
 		icon = GFX_qingf_002
 		dynamic = yes
-		x = -30
+		x = 10
 		y = 19
 		prerequisite = { focus = MAN_qing_manchu_han }
 		cost = 4
@@ -2439,7 +2439,7 @@ focus_tree = {
 		id = MAN_qing_household
 		icon = GFX_qingf_003
 		dynamic = yes
-		x = -30
+		x = 10
 		y = 20
 		prerequisite = { focus = MAN_qing_clan_council }
 		cost = 4
@@ -2461,7 +2461,7 @@ focus_tree = {
 		id = MAN_qing_eight_banners
 		icon = GFX_qingf_004
 		dynamic = yes
-		x = 2
+		x = 42
 		y = 17
 		prerequisite = { focus = MAN_reclaim_the_empire }
 		cost = 4
@@ -2486,7 +2486,7 @@ focus_tree = {
 		id = MAN_qing_firearms
 		icon = GFX_qingf_005
 		dynamic = yes
-		x = 2
+		x = 42
 		y = 18
 		prerequisite = { focus = MAN_qing_eight_banners }
 		cost = 4
@@ -2510,7 +2510,7 @@ focus_tree = {
 		id = MAN_qing_border_guard
 		icon = GFX_qingf_006
 		dynamic = yes
-		x = 2
+		x = 42
 		y = 19
 		prerequisite = { focus = MAN_qing_firearms }
 		cost = 4
@@ -2535,7 +2535,7 @@ focus_tree = {
 		id = MAN_qing_homeland
 		icon = GFX_qingf_007
 		dynamic = yes
-		x = 2
+		x = 42
 		y = 20
 		prerequisite = { focus = MAN_qing_border_guard }
 		cost = 4
@@ -2559,7 +2559,7 @@ focus_tree = {
 		id = MAN_qing_mukden_steel
 		icon = GFX_qingf_008
 		dynamic = yes
-		x = 26
+		x = 66
 		y = 17
 		prerequisite = { focus = MAN_reclaim_the_empire }
 		cost = 4
@@ -2582,7 +2582,7 @@ focus_tree = {
 		id = MAN_qing_railway
 		icon = GFX_qingf_009
 		dynamic = yes
-		x = 26
+		x = 66
 		y = 18
 		prerequisite = { focus = MAN_qing_mukden_steel }
 		cost = 4
@@ -2604,7 +2604,7 @@ focus_tree = {
 		id = MAN_qing_coal
 		icon = GFX_qingf_010
 		dynamic = yes
-		x = 26
+		x = 66
 		y = 19
 		prerequisite = { focus = MAN_qing_railway }
 		cost = 4
@@ -2626,7 +2626,7 @@ focus_tree = {
 		id = MAN_qing_arsenal
 		icon = GFX_qingf_011
 		dynamic = yes
-		x = 26
+		x = 66
 		y = 20
 		prerequisite = { focus = MAN_qing_coal }
 		cost = 4
@@ -2648,7 +2648,7 @@ focus_tree = {
 		id = MAN_qing_japan_pact
 		icon = GFX_qingf_012
 		dynamic = yes
-		x = -26
+		x = 14
 		y = 17
 		prerequisite = { focus = MAN_reclaim_the_empire }
 		cost = 4
@@ -2671,7 +2671,7 @@ focus_tree = {
 		id = MAN_qing_balance_japan
 		icon = GFX_qingf_013
 		dynamic = yes
-		x = -26
+		x = 14
 		y = 18
 		prerequisite = { focus = MAN_qing_japan_pact }
 		cost = 4
@@ -2694,7 +2694,7 @@ focus_tree = {
 		id = MAN_qing_recognition
 		icon = GFX_qingf_014
 		dynamic = yes
-		x = -26
+		x = 14
 		y = 19
 		prerequisite = { focus = MAN_qing_balance_japan }
 		cost = 4
@@ -2717,7 +2717,7 @@ focus_tree = {
 		id = MAN_qing_korea
 		icon = GFX_qingf_015
 		dynamic = yes
-		x = -26
+		x = 14
 		y = 20
 		prerequisite = { focus = MAN_qing_recognition }
 		cost = 4
@@ -2740,7 +2740,7 @@ focus_tree = {
 		id = MAN_qing_bohai_fleet
 		icon = GFX_qingf_016
 		dynamic = yes
-		x = 6
+		x = 46
 		y = 17
 		prerequisite = { focus = MAN_reclaim_the_empire }
 		cost = 4
@@ -2764,7 +2764,7 @@ focus_tree = {
 		id = MAN_qing_lushun
 		icon = GFX_qingf_017
 		dynamic = yes
-		x = 6
+		x = 46
 		y = 18
 		prerequisite = { focus = MAN_qing_bohai_fleet }
 		cost = 4
@@ -2787,7 +2787,7 @@ focus_tree = {
 		id = MAN_qing_dockyard
 		icon = GFX_qingf_018
 		dynamic = yes
-		x = 6
+		x = 46
 		y = 19
 		prerequisite = { focus = MAN_qing_lushun }
 		cost = 4
@@ -2810,7 +2810,7 @@ focus_tree = {
 		id = MAN_qing_air_academy
 		icon = GFX_qingf_019
 		dynamic = yes
-		x = 10
+		x = 50
 		y = 17
 		prerequisite = { focus = MAN_reclaim_the_empire }
 		cost = 4
@@ -2833,7 +2833,7 @@ focus_tree = {
 		id = MAN_qing_flying_dragon
 		icon = GFX_qingf_020
 		dynamic = yes
-		x = 10
+		x = 50
 		y = 18
 		prerequisite = { focus = MAN_qing_air_academy }
 		cost = 4
@@ -2856,7 +2856,7 @@ focus_tree = {
 		id = MAN_qing_air_supremacy
 		icon = GFX_qingf_021
 		dynamic = yes
-		x = 10
+		x = 50
 		y = 19
 		prerequisite = { focus = MAN_qing_flying_dragon }
 		cost = 4
@@ -2879,7 +2879,7 @@ focus_tree = {
 		id = MAN_qing_new_deal
 		icon = GFX_qingf_022
 		dynamic = yes
-		x = 30
+		x = 70
 		y = 17
 		prerequisite = { focus = MAN_reclaim_the_empire }
 		cost = 4
@@ -2902,7 +2902,7 @@ focus_tree = {
 		id = MAN_qing_constitution
 		icon = GFX_qingf_023
 		dynamic = yes
-		x = -30
+		x = 10
 		y = 21
 		prerequisite = { focus = MAN_qing_household }
 		cost = 4
@@ -2926,7 +2926,7 @@ focus_tree = {
 		id = MAN_qing_bloodless_restoration
 		icon = GFX_qingf_024
 
-		x = -22
+		x = 18
 		y = 17
 		dynamic = yes
 		prerequisite = { focus = MAN_purge_the_general_affairs_council }
@@ -2968,7 +2968,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qm_adopt_ming
 		icon = GFX_qingf_025
-		x = -22
+		x = 18
 		y = 18
 		dynamic = yes
 		prerequisite = { focus = MAN_qing_bloodless_restoration }
@@ -2991,7 +2991,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qm_ming_history
 		icon = GFX_qingf_026
-		x = -22
+		x = 18
 		y = 19
 		dynamic = yes
 		prerequisite = { focus = MAN_qm_adopt_ming }
@@ -3015,7 +3015,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qm_xiaoling
 		icon = GFX_qingf_027
-		x = -22
+		x = 18
 		y = 20
 		dynamic = yes
 		prerequisite = { focus = MAN_qm_ming_history }
@@ -3038,7 +3038,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qm_ming_officials
 		icon = GFX_qingf_028
-		x = -22
+		x = 18
 		y = 21
 		dynamic = yes
 		prerequisite = { focus = MAN_qm_xiaoling }
@@ -3062,7 +3062,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qm_hua_yi
 		icon = GFX_qingf_029
-		x = -18
+		x = 22
 		y = 18
 		dynamic = yes
 		prerequisite = { focus = MAN_qing_bloodless_restoration }
@@ -3085,7 +3085,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qm_hair_queue
 		icon = GFX_qingf_030
-		x = -18
+		x = 22
 		y = 19
 		dynamic = yes
 		prerequisite = { focus = MAN_qm_hua_yi }
@@ -3109,7 +3109,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qm_three_feudatories
 		icon = GFX_qingf_031
-		x = -18
+		x = 22
 		y = 20
 		dynamic = yes
 		prerequisite = { focus = MAN_qm_hair_queue }
@@ -3131,7 +3131,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qm_southern_ming
 		icon = GFX_qingf_032
-		x = -18
+		x = 22
 		y = 21
 		dynamic = yes
 		prerequisite = { focus = MAN_qm_three_feudatories }
@@ -3154,7 +3154,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qm_orthodoxy_war
 		icon = GFX_qingf_033
-		x = -14
+		x = 26
 		y = 18
 		dynamic = yes
 		prerequisite = { focus = MAN_qing_bloodless_restoration }
@@ -3178,7 +3178,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qm_universal_rule
 		icon = GFX_qingf_034
-		x = -14
+		x = 26
 		y = 19
 		dynamic = yes
 		prerequisite = { focus = MAN_qm_orthodoxy_war }
@@ -3201,7 +3201,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qm_ming_qing_one
 		icon = GFX_qingf_035
-		x = -14
+		x = 26
 		y = 20
 		dynamic = yes
 		prerequisite = { focus = MAN_qm_universal_rule }
@@ -3224,7 +3224,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qm_forbidden_city
 		icon = GFX_qingf_036
-		x = -14
+		x = 26
 		y = 21
 		dynamic = yes
 		prerequisite = { focus = MAN_qm_ming_qing_one }
@@ -3249,7 +3249,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qing2_04
 		icon = GFX_qingf_037
-		x = 10
+		x = 50
 		y = 20
 		dynamic = yes
 		prerequisite = { focus = MAN_qing_air_supremacy }
@@ -3268,7 +3268,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qing2_01
 		icon = GFX_qingf_038
-		x = 2
+		x = 42
 		y = 21
 		dynamic = yes
 		prerequisite = { focus = MAN_qing_homeland }
@@ -3291,7 +3291,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qing2_13
 		icon = GFX_qingf_039
-		x = 10
+		x = 50
 		y = 21
 		dynamic = yes
 		prerequisite = { focus = MAN_qing2_04 }
@@ -3312,7 +3312,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qing2_17
 		icon = GFX_qingf_040
-		x = 6
+		x = 46
 		y = 20
 		dynamic = yes
 		prerequisite = { focus = MAN_qing_dockyard }
@@ -3332,7 +3332,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qing2_22
 		icon = GFX_qingf_041
-		x = 10
+		x = 50
 		y = 22
 		dynamic = yes
 		prerequisite = { focus = MAN_qing2_13 }
@@ -3354,7 +3354,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qing2_26
 		icon = GFX_qingf_042
-		x = 26
+		x = 66
 		y = 21
 		dynamic = yes
 		prerequisite = { focus = MAN_qing_arsenal }
@@ -3373,7 +3373,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qing2_31
 		icon = GFX_qingf_043
-		x = 6
+		x = 46
 		y = 21
 		dynamic = yes
 		prerequisite = { focus = MAN_qing2_17 }
@@ -3393,7 +3393,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qing2_35
 		icon = GFX_qingf_044
-		x = 2
+		x = 42
 		y = 22
 		dynamic = yes
 		prerequisite = { focus = MAN_qing2_01 }
@@ -3412,7 +3412,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qing2_40
 		icon = GFX_qingf_045
-		x = 26
+		x = 66
 		y = 22
 		dynamic = yes
 		prerequisite = { focus = MAN_qing2_26 }
@@ -3431,7 +3431,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qing2_44
 		icon = GFX_qingf_046
-		x = 6
+		x = 46
 		y = 22
 		dynamic = yes
 		prerequisite = { focus = MAN_qing2_31 }
@@ -3450,7 +3450,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qing2_49
 		icon = GFX_qingf_047
-		x = 2
+		x = 42
 		y = 23
 		dynamic = yes
 		prerequisite = { focus = MAN_qing2_35 }
@@ -3469,7 +3469,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qing2_53
 		icon = GFX_qingf_048
-		x = 10
+		x = 50
 		y = 23
 		dynamic = yes
 		prerequisite = { focus = MAN_qing2_22 }
@@ -3488,7 +3488,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qing2_58
 		icon = GFX_qingf_049
-		x = 6
+		x = 46
 		y = 23
 		dynamic = yes
 		prerequisite = { focus = MAN_qing2_44 }
@@ -3507,7 +3507,7 @@ focus_tree = {
 	focus = {
 		id = MAN_qing2_10
 		icon = GFX_qingf_050
-		x = 6
+		x = 46
 		y = 24
 		dynamic = yes
 		prerequisite = { focus = MAN_qing2_58 }

@@ -1,9 +1,12 @@
+MING_court_cat = {
 	MING_hold_court = {
 		icon = GFX_decision_generic_political_discourse
 		cost = 50
 		days_re_enable = 90
 		available = { always = yes }
-		complete_effect = { country_event = MING.80 }
+		complete_effect = { country_event = MING.80 
+			add_timed_idea = { idea = MING_sys_court days = 180 }
+		}
 		ai_will_do = { factor = 0 }
 	}
 	MING_suppress_crown = {
@@ -11,7 +14,9 @@
 		cost = 25
 		days_re_enable = 30
 		available = { check_variable = { var = MING_court_crown value > 10 } }
-		complete_effect = { subtract_from_variable = { MING_court_crown = 10 } }
+		complete_effect = { subtract_from_variable = { MING_court_crown = 10 } 
+			add_timed_idea = { idea = MING_sys_crown days = 180 }
+		}
 		ai_will_do = { factor = 0 }
 	}
 	MING_suppress_scholar = {
@@ -19,7 +24,9 @@
 		cost = 25
 		days_re_enable = 30
 		available = { check_variable = { var = MING_court_scholar value > 10 } }
-		complete_effect = { subtract_from_variable = { MING_court_scholar = 10 } }
+		complete_effect = { subtract_from_variable = { MING_court_scholar = 10 } 
+			add_timed_idea = { idea = MING_sys_scholar days = 180 }
+		}
 		ai_will_do = { factor = 0 }
 	}
 	MING_suppress_army = {
@@ -27,7 +34,9 @@
 		cost = 25
 		days_re_enable = 30
 		available = { check_variable = { var = MING_court_army value > 10 } }
-		complete_effect = { subtract_from_variable = { MING_court_army = 10 } }
+		complete_effect = { subtract_from_variable = { MING_court_army = 10 } 
+			add_timed_idea = { idea = MING_sys_army days = 180 }
+		}
 		ai_will_do = { factor = 0 }
 	}
-
+}

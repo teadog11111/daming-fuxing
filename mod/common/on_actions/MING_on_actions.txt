@@ -16,6 +16,67 @@ on_actions = {
 				set_country_flag = MING_inflation_crisis
 				country_event = MING.87
 			}
+			if = {
+				limit = { has_country_flag = MING_restored }
+				if = { limit = { has_idea = MING_state_orth_low } remove_ideas = MING_state_orth_low }
+				if = { limit = { has_idea = MING_state_orth_mid } remove_ideas = MING_state_orth_mid }
+				if = { limit = { has_idea = MING_state_orth_high } remove_ideas = MING_state_orth_high }
+				if = { limit = { has_idea = MING_state_orth_max } remove_ideas = MING_state_orth_max }
+				if = {
+					limit = { check_variable = { var = MING_court_crown value > 39 } }
+					add_ideas = MING_state_crown
+				}
+				else_if = {
+					limit = { check_variable = { var = MING_court_army value > 39 } }
+					add_ideas = MING_state_army
+				}
+				else_if = {
+					limit = { check_variable = { var = MING_court_scholar value > 39 } }
+					add_ideas = MING_state_scholar
+				}
+				else = { add_ideas = MING_state_balanced }
+				if = { limit = { check_variable = { var = MING_debt value > 79 } } add_ideas = MING_state_debt }
+				if = { limit = { check_variable = { var = MING_inflation value > 69 } } add_ideas = MING_state_infl }
+				if = {
+					limit = { check_variable = { var = MING_budget_army value > 49 } }
+					add_ideas = MING_state_budget_army
+				}
+				else_if = {
+					limit = { check_variable = { var = MING_budget_navy value > 49 } }
+					add_ideas = MING_state_budget_navy
+				}
+				else_if = {
+					limit = { check_variable = { var = MING_budget_air value > 49 } }
+					add_ideas = MING_state_budget_air
+				}
+				else = { add_ideas = MING_state_budget_balanced }
+			}
+			if = {
+				limit = { has_country_flag = MING_qm_active }
+				if = { limit = { has_idea = MING_state_crown } remove_ideas = MING_state_crown }
+				if = { limit = { has_idea = MING_state_army } remove_ideas = MING_state_army }
+				if = { limit = { has_idea = MING_state_scholar } remove_ideas = MING_state_scholar }
+				if = { limit = { has_idea = MING_state_balanced } remove_ideas = MING_state_balanced }
+				if = { limit = { has_idea = MING_state_debt } remove_ideas = MING_state_debt }
+				if = { limit = { has_idea = MING_state_infl } remove_ideas = MING_state_infl }
+				if = { limit = { has_idea = MING_state_budget_army } remove_ideas = MING_state_budget_army }
+				if = { limit = { has_idea = MING_state_budget_navy } remove_ideas = MING_state_budget_navy }
+				if = { limit = { has_idea = MING_state_budget_air } remove_ideas = MING_state_budget_air }
+				if = { limit = { has_idea = MING_state_budget_balanced } remove_ideas = MING_state_budget_balanced }
+				if = {
+					limit = { check_variable = { var = MING_orthodoxy value > 89 } }
+					add_ideas = MING_state_orth_max
+				}
+				else_if = {
+					limit = { check_variable = { var = MING_orthodoxy value > 69 } }
+					add_ideas = MING_state_orth_high
+				}
+				else_if = {
+					limit = { check_variable = { var = MING_orthodoxy value > 24 } }
+					add_ideas = MING_state_orth_mid
+				}
+				else = { add_ideas = MING_state_orth_low }
+			}
 		}
 	}
 }

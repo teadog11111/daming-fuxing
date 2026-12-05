@@ -1,3 +1,4 @@
+MING_budget_cat = {
 	MING_army_first = {
 		icon = GFX_decision_generic_army_support
 		cost = 50
@@ -9,6 +10,8 @@
 			if = { limit = { check_variable = { var = MING_budget_air value > 4 } } subtract_from_variable = { MING_budget_air = 5 } }
 			add_manpower = 20000
 			if = { limit = { check_variable = { var = MING_budget_army value > 59 } } country_event = { id = MING.90 days = 1 } }
+		
+			add_timed_idea = { idea = MING_sys_budget_army days = 240 }
 		}
 		ai_will_do = { factor = 0 }
 	}
@@ -23,6 +26,8 @@
 			if = { limit = { check_variable = { var = MING_budget_air value > 4 } } subtract_from_variable = { MING_budget_air = 5 } }
 			add_equipment_to_stockpile = { type = convoy amount = 20 }
 			if = { limit = { check_variable = { var = MING_budget_navy value > 59 } } country_event = { id = MING.91 days = 1 } }
+		
+			add_timed_idea = { idea = MING_sys_budget_navy days = 240 }
 		}
 		ai_will_do = { factor = 0 }
 	}
@@ -37,6 +42,8 @@
 			if = { limit = { check_variable = { var = MING_budget_navy value > 4 } } subtract_from_variable = { MING_budget_navy = 5 } }
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 3000 }
 			if = { limit = { check_variable = { var = MING_budget_air value > 59 } } country_event = { id = MING.92 days = 1 } }
+		
+			add_timed_idea = { idea = MING_sys_budget_air days = 240 }
 		}
 		ai_will_do = { factor = 0 }
 	}
@@ -52,7 +59,9 @@
 			clr_country_flag = MING_budget_dom
 			add_timed_idea = { idea = MING_budget_balanced days = 180 }
 			add_war_support = 0.03
+		
+			add_timed_idea = { idea = MING_sys_balanced days = 240 }
 		}
 		ai_will_do = { factor = 0 }
 	}
-
+}

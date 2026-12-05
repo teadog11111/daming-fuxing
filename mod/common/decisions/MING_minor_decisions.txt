@@ -382,7 +382,7 @@ MING_pol_dec_cat = {
 			# MING_EXTRA4
 			load_oob = "MING_divine_guard"
 			set_country_flag = MING_shenji_unlocked
-			add_equipment_to_stockpile = { type = MING_shenji_equipment_1 amount = 1000 }
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 1000 }
 			# MING_BUFF
 			add_ideas = MING_buff_army
 		}
@@ -523,7 +523,7 @@ MING_pol_dec_cat = {
 			set_country_flag = MING_md_39_done
 			add_ideas = MING_idea_bamboo_network
 			# MING_EXTRA3
-			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 20 military_intel = 20 } }
+			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 20  } }
 			# MING_BUFF
 			add_ideas = MING_buff_politics
 		}

@@ -17,7 +17,7 @@ focus_tree = {
 	focus = {
 		id = MING_divine_blood
 		icon = GFX_mingf_116
-		x = -26
+		x = 14
 		y = 0
 		dynamic = yes
 
@@ -46,7 +46,7 @@ focus_tree = {
 	focus = {
 		id = MING_cleanse_the_bureaucracy
 		icon = GFX_mingf_001
-		x = -26
+		x = 14
 		y = 2
 		dynamic = yes
 		prerequisite = { focus = MING_divine_blood }
@@ -80,7 +80,7 @@ focus_tree = {
 	focus = {
 		id = MING_psionic_jinyiwei
 		icon = GFX_mingf_002
-		x = -26
+		x = 14
 		y = 10
 		dynamic = yes
 		prerequisite = { focus = MING_reform_cabinet }
@@ -99,7 +99,7 @@ focus_tree = {
 		
 		
 			# MING_FLAVOR
-			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 25 military_intel = 25 } }
+			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 25 } }
 			add_political_power = 50
 		
 		
@@ -110,7 +110,7 @@ focus_tree = {
 	focus = {
 		id = MING_dongchang_dreams
 		icon = GFX_mingf_003
-		x = -26
+		x = 14
 		y = 24
 		dynamic = yes
 		prerequisite = { focus = MING_reform_parliament }
@@ -129,7 +129,7 @@ focus_tree = {
 		
 		
 			# MING_FLAVOR
-			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 20 military_intel = 20 } }
+			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 20 } }
 			add_stability = 0.03
 		
 		
@@ -140,7 +140,7 @@ focus_tree = {
 	focus = {
 		id = MING_restore_exams
 		icon = GFX_mingf_004
-		x = -26
+		x = 14
 		y = 12
 		dynamic = yes
 		prerequisite = { focus = MING_psionic_jinyiwei }
@@ -169,7 +169,7 @@ focus_tree = {
 	focus = {
 		id = MING_eight_legged_essay
 		icon = GFX_mingf_005
-		x = -26
+		x = 14
 		y = 26
 		dynamic = yes
 		prerequisite = { focus = MING_dongchang_dreams }
@@ -196,7 +196,7 @@ focus_tree = {
 	focus = {
 		id = MING_reform_grand_secretariat
 		icon = GFX_mingf_006
-		x = -26
+		x = 14
 		y = 28
 		dynamic = yes
 		prerequisite = { focus = MING_eight_legged_essay }
@@ -223,7 +223,7 @@ focus_tree = {
 	focus = {
 		id = MING_purple_star_altar
 		icon = GFX_mingf_007
-		x = 24
+		x = 64
 		y = 10
 		dynamic = yes
 		prerequisite = { focus = MING_expand_02 }
@@ -254,7 +254,7 @@ focus_tree = {
 	focus = {
 		id = MING_mandate_of_heaven
 		icon = GFX_mingf_008
-		x = -28
+		x = 12
 		y = 18
 		dynamic = yes
 		prerequisite = { focus = MING_sea_ban }
@@ -283,7 +283,7 @@ focus_tree = {
 	focus = {
 		id = MING_divine_theocracy
 		icon = GFX_mingf_009
-		x = -24
+		x = 16
 		y = 22
 		dynamic = yes
 		prerequisite = { focus = MING_reform_secret_police }
@@ -312,7 +312,7 @@ focus_tree = {
 	focus = {
 		id = MING_enlightened_despotism
 		icon = GFX_mingf_010
-		x = -28
+		x = 12
 		y = 26
 		dynamic = yes
 		prerequisite = { focus = MING_reform_parliament }
@@ -341,7 +341,7 @@ focus_tree = {
 	focus = {
 		id = MING_shenjiying
 		icon = GFX_mingf_011
-		x = 0
+		x = 40
 		y = 0
 		dynamic = yes
 		prerequisite = { focus = MING_divine_blood }
@@ -378,7 +378,7 @@ focus_tree = {
 	focus = {
 		id = MING_nine_borders
 		icon = GFX_mingf_012
-		x = 0
+		x = 40
 		y = 12
 		dynamic = yes
 		prerequisite = { focus = MING_reform_japanese_army }
@@ -405,7 +405,7 @@ focus_tree = {
 	focus = {
 		id = MING_weishuo_reform
 		icon = GFX_mingf_013
-		x = 0
+		x = 40
 		y = 24
 		dynamic = yes
 		prerequisite = { focus = MING_war_ministry }
@@ -431,7 +431,7 @@ focus_tree = {
 	focus = {
 		id = MING_terracotta_legion
 		icon = GFX_mingf_014
-		x = 2
+		x = 42
 		y = 2
 		dynamic = yes
 		prerequisite = { focus = MING_shenjiying }
@@ -460,7 +460,7 @@ focus_tree = {
 	focus = {
 		id = MING_heavenly_soldiers
 		icon = GFX_mingf_015
-		x = 0
+		x = 40
 		y = 14
 		dynamic = yes
 		prerequisite = { focus = MING_nine_borders }
@@ -488,7 +488,7 @@ focus_tree = {
 	focus = {
 		id = MING_grand_review
 		icon = GFX_mingf_016
-		x = -2
+		x = 38
 		y = 14
 		dynamic = yes
 		prerequisite = { focus = MING_reform_japanese_army }
@@ -517,7 +517,7 @@ focus_tree = {
 	focus = {
 		id = MING_divine_artillery
 		icon = GFX_mingf_017
-		x = 2
+		x = 42
 		y = 14
 		dynamic = yes
 		prerequisite = { focus = MING_nine_borders }
@@ -545,7 +545,7 @@ focus_tree = {
 	focus = {
 		id = MING_heavenly_army
 		icon = GFX_mingf_018
-		x = -2
+		x = 38
 		y = 22
 		dynamic = yes
 		prerequisite = { focus = MING_air_industry }
@@ -572,7 +572,7 @@ focus_tree = {
 	focus = {
 		id = MING_yongle_dadian
 		icon = GFX_mingf_019
-		x = 26
+		x = 66
 		y = 0
 		dynamic = yes
 		prerequisite = { focus = MING_divine_blood }
@@ -601,7 +601,7 @@ focus_tree = {
 	focus = {
 		id = MING_tiangong_yuan
 		icon = GFX_mingf_020
-		x = 26
+		x = 66
 		y = 20
 		dynamic = yes
 		prerequisite = { focus = MING_expand_24 }
@@ -633,7 +633,7 @@ focus_tree = {
 	focus = {
 		id = MING_academy_of_sciences
 		icon = GFX_mingf_021
-		x = 26
+		x = 66
 		y = 44
 		dynamic = yes
 		prerequisite = { focus = MING_expand_28 }
@@ -662,7 +662,7 @@ focus_tree = {
 	focus = {
 		id = MING_buzhou_mountain
 		icon = GFX_mingf_022
-		x = 28
+		x = 68
 		y = 10
 		dynamic = yes
 		prerequisite = { focus = MING_expand_03 }
@@ -691,7 +691,7 @@ focus_tree = {
 	focus = {
 		id = MING_moon_colony
 		icon = GFX_mingf_023
-		x = 28
+		x = 68
 		y = 34
 		dynamic = yes
 		prerequisite = { focus = MING_expand_07 }
@@ -723,7 +723,7 @@ focus_tree = {
 	focus = {
 		id = MING_lunar_calendar
 		icon = GFX_mingf_024
-		x = 24
+		x = 64
 		y = 14
 		dynamic = yes
 		prerequisite = { focus = MING_expand_04 }
@@ -751,7 +751,7 @@ focus_tree = {
 	focus = {
 		id = MING_qi_industry
 		icon = GFX_mingf_025
-		x = 24
+		x = 64
 		y = 38
 		dynamic = yes
 		prerequisite = { focus = MING_expand_08 }
@@ -780,7 +780,7 @@ focus_tree = {
 	focus = {
 		id = MING_star_navigation
 		icon = GFX_mingf_026
-		x = 28
+		x = 68
 		y = 38
 		dynamic = yes
 		prerequisite = { focus = MING_expand_25 }
@@ -810,7 +810,7 @@ focus_tree = {
 	focus = {
 		id = MING_treasure_fleet
 		icon = GFX_mingf_027
-		x = 0
+		x = 40
 		y = 2
 		dynamic = yes
 		prerequisite = { focus = MING_shenjiying }
@@ -838,7 +838,7 @@ focus_tree = {
 	focus = {
 		id = MING_open_seas
 		icon = GFX_mingf_028
-		x = 26
+		x = 66
 		y = 22
 		dynamic = yes
 		prerequisite = { focus = MING_tiangong_yuan }
@@ -866,7 +866,7 @@ focus_tree = {
 	focus = {
 		id = MING_sea_ban
 		icon = GFX_mingf_029
-		x = -26
+		x = 14
 		y = 14
 		dynamic = yes
 		prerequisite = { focus = MING_restore_exams }
@@ -895,7 +895,7 @@ focus_tree = {
 	focus = {
 		id = MING_tribute_system
 		icon = GFX_mingf_030
-		x = 26
+		x = 66
 		y = 46
 		dynamic = yes
 		prerequisite = { focus = MING_academy_of_sciences }
@@ -927,7 +927,7 @@ focus_tree = {
 	focus = {
 		id = MING_second_expedition
 		icon = GFX_mingf_031
-		x = -2
+		x = 38
 		y = 6
 		dynamic = yes
 		prerequisite = { focus = MING_treasure_fleet }
@@ -955,7 +955,7 @@ focus_tree = {
 	focus = {
 		id = MING_ten_thousand_nations
 		icon = GFX_mingf_032
-		x = -24
+		x = 16
 		y = 18
 		dynamic = yes
 		prerequisite = { focus = MING_donglin_revival }
@@ -982,7 +982,7 @@ focus_tree = {
 	focus = {
 		id = MING_star_fleet
 		icon = GFX_mingf_033
-		x = 2
+		x = 42
 		y = 22
 		dynamic = yes
 		prerequisite = { focus = MING_submarines }
@@ -1010,7 +1010,7 @@ focus_tree = {
 	focus = {
 		id = MING_southern_sea_route
 		icon = GFX_mingf_034
-		x = -26
+		x = 14
 		y = 30
 		dynamic = yes
 		prerequisite = { focus = MING_reform_grand_secretariat }
@@ -1037,7 +1037,7 @@ focus_tree = {
 	focus = {
 		id = MING_air_academy
 		icon = GFX_mingf_035
-		x = 0
+		x = 40
 		y = 4
 		dynamic = yes
 		prerequisite = { focus = MING_treasure_fleet }
@@ -1063,7 +1063,7 @@ focus_tree = {
 	focus = {
 		id = MING_divine_flyers
 		icon = GFX_mingf_036
-		x = 0
+		x = 40
 		y = 16
 		dynamic = yes
 		prerequisite = { focus = MING_heavenly_soldiers }
@@ -1090,7 +1090,7 @@ focus_tree = {
 	focus = {
 		id = MING_sky_fleet
 		icon = GFX_mingf_037
-		x = 0
+		x = 40
 		y = 26
 		dynamic = yes
 		prerequisite = { focus = MING_weishuo_reform }
@@ -1119,7 +1119,7 @@ focus_tree = {
 	focus = {
 		id = MING_strategic_bombing
 		icon = GFX_mingf_038
-		x = 0
+		x = 40
 		y = 28
 		dynamic = yes
 		prerequisite = { focus = MING_sky_fleet }
@@ -1146,7 +1146,7 @@ focus_tree = {
 	focus = {
 		id = MING_moon_airbase
 		icon = GFX_mingf_039
-		x = 2
+		x = 42
 		y = 6
 		dynamic = yes
 		prerequisite = { focus = MING_air_academy }
@@ -1173,7 +1173,7 @@ focus_tree = {
 	focus = {
 		id = MING_air_superiority
 		icon = GFX_mingf_040
-		x = -2
+		x = 38
 		y = 18
 		dynamic = yes
 		prerequisite = { focus = MING_heavenly_soldiers }
@@ -1202,7 +1202,7 @@ focus_tree = {
 	focus = {
 		id = MING_jet_program
 		icon = GFX_mingf_041
-		x = -2
+		x = 38
 		y = 10
 		dynamic = yes
 		prerequisite = { focus = MING_reform_german_army }
@@ -1229,7 +1229,7 @@ focus_tree = {
 	focus = {
 		id = MING_air_industry
 		icon = GFX_mingf_042
-		x = 0
+		x = 40
 		y = 18
 		dynamic = yes
 		prerequisite = { focus = MING_divine_flyers }
@@ -1254,7 +1254,7 @@ focus_tree = {
 	focus = {
 		id = MING_donglin_revival
 		icon = GFX_mingf_043
-		x = -26
+		x = 14
 		y = 16
 		dynamic = yes
 		prerequisite = { focus = MING_sea_ban }
@@ -1283,7 +1283,7 @@ focus_tree = {
 	focus = {
 		id = MING_ancient_script
 		icon = GFX_mingf_044
-		x = -26
+		x = 14
 		y = 32
 		dynamic = yes
 		prerequisite = { focus = MING_southern_sea_route }
@@ -1314,7 +1314,7 @@ focus_tree = {
 	focus = {
 		id = MING_restore_princes
 		icon = GFX_mingf_045
-		x = -26
+		x = 14
 		y = 34
 		dynamic = yes
 		prerequisite = { focus = MING_ancient_script }
@@ -1343,7 +1343,7 @@ focus_tree = {
 	focus = {
 		id = MING_eunuch_purge
 		icon = GFX_mingf_046
-		x = -26
+		x = 14
 		y = 36
 		dynamic = yes
 		prerequisite = { focus = MING_restore_princes }
@@ -1371,7 +1371,7 @@ focus_tree = {
 	focus = {
 		id = MING_submarines
 		icon = GFX_mingf_047
-		x = 0
+		x = 40
 		y = 20
 		dynamic = yes
 		prerequisite = { focus = MING_air_industry }
@@ -1398,7 +1398,7 @@ focus_tree = {
 	focus = {
 		id = MING_carrier
 		icon = GFX_mingf_048
-		x = 0
+		x = 40
 		y = 30
 		dynamic = yes
 		prerequisite = { focus = MING_strategic_bombing }
@@ -1425,7 +1425,7 @@ focus_tree = {
 	focus = {
 		id = MING_marines
 		icon = GFX_mingf_049
-		x = 0
+		x = 40
 		y = 32
 		dynamic = yes
 		prerequisite = { focus = MING_carrier }
@@ -1452,7 +1452,7 @@ focus_tree = {
 	focus = {
 		id = MING_sea_trade
 		icon = GFX_mingf_050
-		x = 26
+		x = 66
 		y = 48
 		dynamic = yes
 		prerequisite = { focus = MING_tribute_system }
@@ -1484,7 +1484,7 @@ focus_tree = {
 	focus = {
 		id = MING_ministry_of_rites
 		icon = GFX_mingf_051
-		x = -26
+		x = 14
 		y = 4
 		dynamic = yes
 		prerequisite = { focus = MING_cleanse_the_bureaucracy }
@@ -1510,7 +1510,7 @@ focus_tree = {
 	focus = {
 		id = MING_tributary_reform
 		icon = GFX_mingf_052
-		x = -26
+		x = 14
 		y = 18
 		dynamic = yes
 		prerequisite = { focus = MING_donglin_revival }
@@ -1538,7 +1538,7 @@ focus_tree = {
 	focus = {
 		id = MING_open_ports
 		icon = GFX_mingf_053
-		x = 26
+		x = 66
 		y = 24
 		dynamic = yes
 		prerequisite = { focus = MING_open_seas }
@@ -1566,7 +1566,7 @@ focus_tree = {
 	focus = {
 		id = MING_united_front
 		icon = GFX_mingf_054
-		x = -24
+		x = 16
 		y = 2
 		dynamic = yes
 		prerequisite = { focus = MING_divine_blood }
@@ -1595,7 +1595,7 @@ focus_tree = {
 	focus = {
 		id = MING_soviet_pact
 		icon = GFX_mingf_055
-		x = -28
+		x = 12
 		y = 6
 		dynamic = yes
 		prerequisite = { focus = MING_cleanse_the_bureaucracy }
@@ -1621,7 +1621,7 @@ focus_tree = {
 	focus = {
 		id = MING_american_aid
 		icon = GFX_mingf_056
-		x = -24
+		x = 16
 		y = 6
 		dynamic = yes
 		prerequisite = { focus = MING_ministry_of_rites }
@@ -1649,7 +1649,7 @@ focus_tree = {
 	focus = {
 		id = MING_abolish_treaties
 		icon = GFX_mingf_057
-		x = -28
+		x = 12
 		y = 14
 		dynamic = yes
 		prerequisite = { focus = MING_psionic_jinyiwei }
@@ -1678,7 +1678,7 @@ focus_tree = {
 	focus = {
 		id = MING_asian_monroe
 		icon = GFX_mingf_058
-		x = -28
+		x = 12
 		y = 22
 		dynamic = yes
 		prerequisite = { focus = MING_tributary_reform }
@@ -1707,7 +1707,7 @@ focus_tree = {
 	focus = {
 		id = MING_world_tribute
 		icon = GFX_mingf_059
-		x = 24
+		x = 64
 		y = 42
 		dynamic = yes
 		prerequisite = { focus = MING_expand_26 }
@@ -1735,7 +1735,7 @@ focus_tree = {
 	focus = {
 		id = MING_league_exit
 		icon = GFX_mingf_060
-		x = -24
+		x = 16
 		y = 26
 		dynamic = yes
 		prerequisite = { focus = MING_dongchang_dreams }
@@ -1764,7 +1764,7 @@ focus_tree = {
 	focus = {
 		id = MING_war_ministry
 		icon = GFX_mingf_061
-		x = 0
+		x = 40
 		y = 22
 		dynamic = yes
 		prerequisite = { focus = MING_submarines }
@@ -1793,7 +1793,7 @@ focus_tree = {
 	focus = {
 		id = MING_retake_north
 		icon = GFX_mingf_062
-		x = 0
+		x = 40
 		y = 34
 		dynamic = yes
 		prerequisite = { focus = MING_marines }
@@ -1814,21 +1814,44 @@ focus_tree = {
 			add_state_core = 608
 			add_state_core = 715
 			add_state_core = 716
-			if = {limit={country_exists=JAP} create_wargoal={type=take_claimed_state target=JAP}}
 			add_ideas = MING_idea_retake_north
 		
 			# MING_EXTRA_EFFECTS
-			if = { limit = { country_exists = JAP } create_wargoal = { type = annex_everything target = JAP } }
 		
 		
 			# MING_BUFF
 			add_ideas = MING_buff_eco
+		
+			if = { limit = { country_exists = JAP JAP = { controls_state = 608 } } create_wargoal = { type = take_claimed_state target = JAP } }
+			else_if = { limit = { country_exists = JAP JAP = { controls_state = 715 } } create_wargoal = { type = take_claimed_state target = JAP } }
+			else_if = { limit = { country_exists = JAP JAP = { controls_state = 716 } } create_wargoal = { type = take_claimed_state target = JAP } }
+			else_if = { limit = { country_exists = JAP JAP = { controls_state = 609 } } create_wargoal = { type = take_claimed_state target = JAP } }
+			else_if = { limit = { country_exists = PRC PRC = { controls_state = 608 } } create_wargoal = { type = take_claimed_state target = PRC } }
+			else_if = { limit = { country_exists = PRC PRC = { controls_state = 715 } } create_wargoal = { type = take_claimed_state target = PRC } }
+			else_if = { limit = { country_exists = PRC PRC = { controls_state = 716 } } create_wargoal = { type = take_claimed_state target = PRC } }
+			else_if = { limit = { country_exists = PRC PRC = { controls_state = 609 } } create_wargoal = { type = take_claimed_state target = PRC } }
+			else_if = { limit = { country_exists = SND SND = { controls_state = 608 } } create_wargoal = { type = take_claimed_state target = SND } }
+			else_if = { limit = { country_exists = SND SND = { controls_state = 715 } } create_wargoal = { type = take_claimed_state target = SND } }
+			else_if = { limit = { country_exists = SND SND = { controls_state = 716 } } create_wargoal = { type = take_claimed_state target = SND } }
+			else_if = { limit = { country_exists = SND SND = { controls_state = 609 } } create_wargoal = { type = take_claimed_state target = SND } }
+			else_if = { limit = { country_exists = XSM XSM = { controls_state = 608 } } create_wargoal = { type = take_claimed_state target = XSM } }
+			else_if = { limit = { country_exists = XSM XSM = { controls_state = 715 } } create_wargoal = { type = take_claimed_state target = XSM } }
+			else_if = { limit = { country_exists = XSM XSM = { controls_state = 716 } } create_wargoal = { type = take_claimed_state target = XSM } }
+			else_if = { limit = { country_exists = XSM XSM = { controls_state = 609 } } create_wargoal = { type = take_claimed_state target = XSM } }
+			else_if = { limit = { country_exists = CXB CXB = { controls_state = 608 } } create_wargoal = { type = take_claimed_state target = CXB } }
+			else_if = { limit = { country_exists = CXB CXB = { controls_state = 715 } } create_wargoal = { type = take_claimed_state target = CXB } }
+			else_if = { limit = { country_exists = CXB CXB = { controls_state = 716 } } create_wargoal = { type = take_claimed_state target = CXB } }
+			else_if = { limit = { country_exists = CXB CXB = { controls_state = 609 } } create_wargoal = { type = take_claimed_state target = CXB } }
+			else_if = { limit = { country_exists = MAN MAN = { controls_state = 608 } } create_wargoal = { type = take_claimed_state target = MAN } }
+			else_if = { limit = { country_exists = MAN MAN = { controls_state = 715 } } create_wargoal = { type = take_claimed_state target = MAN } }
+			else_if = { limit = { country_exists = MAN MAN = { controls_state = 716 } } create_wargoal = { type = take_claimed_state target = MAN } }
+			else_if = { limit = { country_exists = MAN MAN = { controls_state = 609 } } create_wargoal = { type = take_claimed_state target = MAN } }
 		}
 	}
 	focus = {
 		id = MING_retake_south
 		icon = GFX_mingf_063
-		x = 0
+		x = 40
 		y = 36
 		dynamic = yes
 		prerequisite = { focus = MING_retake_north }
@@ -1848,17 +1871,35 @@ focus_tree = {
 			add_ideas = MING_idea_retake_south
 		
 			# MING_EXTRA_EFFECTS
-			if = { limit = { country_exists = JAP } create_wargoal = { type = annex_everything target = JAP } }
 		
 		
 			# MING_BUFF
 			add_ideas = MING_buff_eco
+		
+			if = { limit = { country_exists = JAP JAP = { controls_state = 597 } } create_wargoal = { type = take_claimed_state target = JAP } }
+			else_if = { limit = { country_exists = JAP JAP = { controls_state = 598 } } create_wargoal = { type = take_claimed_state target = JAP } }
+			else_if = { limit = { country_exists = JAP JAP = { controls_state = 599 } } create_wargoal = { type = take_claimed_state target = JAP } }
+			else_if = { limit = { country_exists = PRC PRC = { controls_state = 597 } } create_wargoal = { type = take_claimed_state target = PRC } }
+			else_if = { limit = { country_exists = PRC PRC = { controls_state = 598 } } create_wargoal = { type = take_claimed_state target = PRC } }
+			else_if = { limit = { country_exists = PRC PRC = { controls_state = 599 } } create_wargoal = { type = take_claimed_state target = PRC } }
+			else_if = { limit = { country_exists = GXC GXC = { controls_state = 597 } } create_wargoal = { type = take_claimed_state target = GXC } }
+			else_if = { limit = { country_exists = GXC GXC = { controls_state = 598 } } create_wargoal = { type = take_claimed_state target = GXC } }
+			else_if = { limit = { country_exists = GXC GXC = { controls_state = 599 } } create_wargoal = { type = take_claimed_state target = GXC } }
+			else_if = { limit = { country_exists = YUN YUN = { controls_state = 597 } } create_wargoal = { type = take_claimed_state target = YUN } }
+			else_if = { limit = { country_exists = YUN YUN = { controls_state = 598 } } create_wargoal = { type = take_claimed_state target = YUN } }
+			else_if = { limit = { country_exists = YUN YUN = { controls_state = 599 } } create_wargoal = { type = take_claimed_state target = YUN } }
+			else_if = { limit = { country_exists = SND SND = { controls_state = 597 } } create_wargoal = { type = take_claimed_state target = SND } }
+			else_if = { limit = { country_exists = SND SND = { controls_state = 598 } } create_wargoal = { type = take_claimed_state target = SND } }
+			else_if = { limit = { country_exists = SND SND = { controls_state = 599 } } create_wargoal = { type = take_claimed_state target = SND } }
+			else_if = { limit = { country_exists = XSM XSM = { controls_state = 597 } } create_wargoal = { type = take_claimed_state target = XSM } }
+			else_if = { limit = { country_exists = XSM XSM = { controls_state = 598 } } create_wargoal = { type = take_claimed_state target = XSM } }
+			else_if = { limit = { country_exists = XSM XSM = { controls_state = 599 } } create_wargoal = { type = take_claimed_state target = XSM } }
 		}
 	}
 	focus = {
 		id = MING_recover_hongkong
 		icon = GFX_mingf_064
-		x = -24
+		x = 16
 		y = 14
 		dynamic = yes
 		prerequisite = { focus = MING_restore_exams }
@@ -1873,23 +1914,29 @@ focus_tree = {
 			country_event = MING.62
 			add_state_claim = 597
 			add_state_claim = 598
-			if = {limit={country_exists=ENG} create_wargoal={type=take_claimed_state target=ENG}}
-			if = {limit={country_exists=POR} create_wargoal={type=take_claimed_state target=POR}}
 			add_ideas = MING_idea_recover_hongkong
 		
 			# MING_EXTRA2
-			if = { limit = { country_exists = JAP } create_wargoal = { type = annex_everything target = JAP } }
 			add_command_power = 30
 		
 		
 			# MING_BUFF
 			add_ideas = MING_buff_eco
+		
+			if = { limit = { country_exists = JAP JAP = { controls_state = 597 } } create_wargoal = { type = take_claimed_state target = JAP } }
+			else_if = { limit = { country_exists = JAP JAP = { controls_state = 598 } } create_wargoal = { type = take_claimed_state target = JAP } }
+			else_if = { limit = { country_exists = ENG ENG = { controls_state = 597 } } create_wargoal = { type = take_claimed_state target = ENG } }
+			else_if = { limit = { country_exists = ENG ENG = { controls_state = 598 } } create_wargoal = { type = take_claimed_state target = ENG } }
+			else_if = { limit = { country_exists = POR POR = { controls_state = 597 } } create_wargoal = { type = take_claimed_state target = POR } }
+			else_if = { limit = { country_exists = POR POR = { controls_state = 598 } } create_wargoal = { type = take_claimed_state target = POR } }
+			else_if = { limit = { country_exists = GXC GXC = { controls_state = 597 } } create_wargoal = { type = take_claimed_state target = GXC } }
+			else_if = { limit = { country_exists = GXC GXC = { controls_state = 598 } } create_wargoal = { type = take_claimed_state target = GXC } }
 		}
 	}
 	focus = {
 		id = MING_pacific_campaign
 		icon = GFX_mingf_065
-		x = 2
+		x = 42
 		y = 10
 		dynamic = yes
 		prerequisite = { focus = MING_reform_soviet_army }
@@ -1918,7 +1965,7 @@ focus_tree = {
 	focus = {
 		id = MING_conquer_japan
 		icon = GFX_mingf_066
-		x = 2
+		x = 42
 		y = 18
 		dynamic = yes
 		prerequisite = { focus = MING_divine_flyers }
@@ -1946,7 +1993,7 @@ focus_tree = {
 	focus = {
 		id = MING_world_war
 		icon = GFX_mingf_067
-		x = -2
+		x = 38
 		y = 26
 		dynamic = yes
 		prerequisite = { focus = MING_war_ministry }
@@ -1975,7 +2022,7 @@ focus_tree = {
 	focus = {
 		id = MING_total_war
 		icon = GFX_mingf_068
-		x = 2
+		x = 42
 		y = 26
 		dynamic = yes
 		prerequisite = { focus = MING_weishuo_reform }
@@ -2002,7 +2049,7 @@ focus_tree = {
 	focus = {
 		id = MING_logistics
 		icon = GFX_mingf_069
-		x = 0
+		x = 40
 		y = 38
 		dynamic = yes
 		prerequisite = { focus = MING_retake_south }
@@ -2028,7 +2075,7 @@ focus_tree = {
 	focus = {
 		id = MING_railways
 		icon = GFX_mingf_070
-		x = 28
+		x = 68
 		y = 14
 		dynamic = yes
 		prerequisite = { focus = MING_expand_21 }
@@ -2055,7 +2102,7 @@ focus_tree = {
 	focus = {
 		id = MING_steel
 		icon = GFX_mingf_071
-		x = 24
+		x = 64
 		y = 18
 		dynamic = yes
 		prerequisite = { focus = MING_expand_22 }
@@ -2081,7 +2128,7 @@ focus_tree = {
 	focus = {
 		id = MING_reform_absolutism
 		icon = GFX_mingf_072
-		x = -26
+		x = 14
 		y = 6
 		dynamic = yes
 		prerequisite = { focus = MING_ministry_of_rites }
@@ -2105,7 +2152,7 @@ focus_tree = {
 	focus = {
 		id = MING_reform_secret_police
 		icon = GFX_mingf_073
-		x = -26
+		x = 14
 		y = 20
 		dynamic = yes
 		prerequisite = { focus = MING_tributary_reform }
@@ -2116,7 +2163,7 @@ focus_tree = {
 		}
 
 		completion_reward = {
-			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 25 military_intel = 25 } }
+			if = { limit = { country_exists = JAP } add_intel = { target = JAP civilian_intel = 25 } }
 			add_war_support = 0.05
 		
 		
@@ -2127,7 +2174,7 @@ focus_tree = {
 	focus = {
 		id = MING_reform_divine_right
 		icon = GFX_mingf_074
-		x = -28
+		x = 12
 		y = 10
 		dynamic = yes
 		prerequisite = { focus = MING_reform_absolutism }
@@ -2149,7 +2196,7 @@ focus_tree = {
 	focus = {
 		id = MING_reform_cabinet
 		icon = GFX_mingf_075
-		x = -26
+		x = 14
 		y = 8
 		dynamic = yes
 		prerequisite = { focus = MING_reform_absolutism }
@@ -2173,7 +2220,7 @@ focus_tree = {
 	focus = {
 		id = MING_reform_parliament
 		icon = GFX_mingf_076
-		x = -26
+		x = 14
 		y = 22
 		dynamic = yes
 		prerequisite = { focus = MING_reform_secret_police }
@@ -2195,7 +2242,7 @@ focus_tree = {
 	focus = {
 		id = MING_reform_local_self
 		icon = GFX_mingf_077
-		x = -24
+		x = 16
 		y = 10
 		dynamic = yes
 		prerequisite = { focus = MING_reform_cabinet }
@@ -2217,7 +2264,7 @@ focus_tree = {
 	focus = {
 		id = MING_reform_german_army
 		icon = GFX_mingf_078
-		x = 0
+		x = 40
 		y = 6
 		dynamic = yes
 		prerequisite = { focus = MING_air_academy }
@@ -2241,7 +2288,7 @@ focus_tree = {
 	focus = {
 		id = MING_reform_soviet_army
 		icon = GFX_mingf_079
-		x = 0
+		x = 40
 		y = 8
 		dynamic = yes
 		prerequisite = { focus = MING_reform_german_army }
@@ -2265,7 +2312,7 @@ focus_tree = {
 	focus = {
 		id = MING_reform_japanese_army
 		icon = GFX_mingf_080
-		x = 0
+		x = 40
 		y = 10
 		dynamic = yes
 		prerequisite = { focus = MING_reform_soviet_army }
@@ -2289,7 +2336,7 @@ focus_tree = {
 	focus = {
 		id = MING_reform_five_year
 		icon = GFX_mingf_081
-		x = 26
+		x = 66
 		y = 2
 		dynamic = yes
 		prerequisite = { focus = MING_yongle_dadian }
@@ -2312,7 +2359,7 @@ focus_tree = {
 	focus = {
 		id = MING_reform_great_leap
 		icon = GFX_mingf_082
-		x = 26
+		x = 66
 		y = 26
 		dynamic = yes
 		prerequisite = { focus = MING_open_ports }
@@ -2334,7 +2381,7 @@ focus_tree = {
 	focus = {
 		id = MING_reform_world_factory
 		icon = GFX_mingf_083
-		x = 26
+		x = 66
 		y = 50
 		dynamic = yes
 		prerequisite = { focus = MING_sea_trade }
@@ -2359,7 +2406,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_01
 		icon = GFX_mingf_084
-		x = 26
+		x = 66
 		y = 4
 		dynamic = yes
 		prerequisite = { focus = MING_reform_five_year }
@@ -2382,7 +2429,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_02
 		icon = GFX_mingf_085
-		x = 26
+		x = 66
 		y = 6
 		dynamic = yes
 		prerequisite = { focus = MING_expand_01 }
@@ -2405,7 +2452,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_03
 		icon = GFX_mingf_086
-		x = 26
+		x = 66
 		y = 8
 		dynamic = yes
 		prerequisite = { focus = MING_expand_02 }
@@ -2428,7 +2475,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_04
 		icon = GFX_mingf_087
-		x = 26
+		x = 66
 		y = 10
 		dynamic = yes
 		prerequisite = { focus = MING_expand_03 }
@@ -2451,7 +2498,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_05
 		icon = GFX_mingf_088
-		x = 26
+		x = 66
 		y = 28
 		dynamic = yes
 		prerequisite = { focus = MING_reform_great_leap }
@@ -2474,7 +2521,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_06
 		icon = GFX_mingf_089
-		x = 26
+		x = 66
 		y = 30
 		dynamic = yes
 		prerequisite = { focus = MING_expand_05 }
@@ -2497,7 +2544,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_07
 		icon = GFX_mingf_090
-		x = 26
+		x = 66
 		y = 32
 		dynamic = yes
 		prerequisite = { focus = MING_expand_06 }
@@ -2520,7 +2567,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_08
 		icon = GFX_mingf_091
-		x = 26
+		x = 66
 		y = 34
 		dynamic = yes
 		prerequisite = { focus = MING_expand_07 }
@@ -2543,7 +2590,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_09
 		icon = GFX_mingf_092
-		x = 26
+		x = 66
 		y = 52
 		dynamic = yes
 		prerequisite = { focus = MING_reform_world_factory }
@@ -2566,7 +2613,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_10
 		icon = GFX_mingf_093
-		x = 26
+		x = 66
 		y = 54
 		dynamic = yes
 		prerequisite = { focus = MING_expand_09 }
@@ -2589,7 +2636,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_11
 		icon = GFX_mingf_094
-		x = 26
+		x = 66
 		y = 56
 		dynamic = yes
 		prerequisite = { focus = MING_expand_10 }
@@ -2612,7 +2659,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_12
 		icon = GFX_mingf_095
-		x = 26
+		x = 66
 		y = 58
 		dynamic = yes
 		prerequisite = { focus = MING_expand_11 }
@@ -2635,7 +2682,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_13
 		icon = GFX_mingf_096
-		x = 28
+		x = 68
 		y = 18
 		dynamic = yes
 		prerequisite = { focus = MING_expand_23 }
@@ -2658,7 +2705,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_14
 		icon = GFX_mingf_097
-		x = 24
+		x = 64
 		y = 22
 		dynamic = yes
 		prerequisite = { focus = MING_expand_24 }
@@ -2681,7 +2728,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_15
 		icon = GFX_mingf_098
-		x = 28
+		x = 68
 		y = 22
 		dynamic = yes
 		prerequisite = { focus = MING_tiangong_yuan }
@@ -2704,7 +2751,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_16
 		icon = GFX_mingf_099
-		x = 24
+		x = 64
 		y = 26
 		dynamic = yes
 		prerequisite = { focus = MING_open_seas }
@@ -2727,7 +2774,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_21
 		icon = GFX_mingf_100
-		x = 26
+		x = 66
 		y = 12
 		dynamic = yes
 		prerequisite = { focus = MING_expand_04 }
@@ -2750,7 +2797,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_22
 		icon = GFX_mingf_101
-		x = 26
+		x = 66
 		y = 14
 		dynamic = yes
 		prerequisite = { focus = MING_expand_21 }
@@ -2773,7 +2820,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_23
 		icon = GFX_mingf_102
-		x = 26
+		x = 66
 		y = 16
 		dynamic = yes
 		prerequisite = { focus = MING_expand_22 }
@@ -2796,7 +2843,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_24
 		icon = GFX_mingf_103
-		x = 26
+		x = 66
 		y = 18
 		dynamic = yes
 		prerequisite = { focus = MING_expand_23 }
@@ -2819,7 +2866,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_25
 		icon = GFX_mingf_104
-		x = 26
+		x = 66
 		y = 36
 		dynamic = yes
 		prerequisite = { focus = MING_expand_08 }
@@ -2842,7 +2889,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_26
 		icon = GFX_mingf_105
-		x = 26
+		x = 66
 		y = 38
 		dynamic = yes
 		prerequisite = { focus = MING_expand_25 }
@@ -2865,7 +2912,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_27
 		icon = GFX_mingf_106
-		x = 26
+		x = 66
 		y = 40
 		dynamic = yes
 		prerequisite = { focus = MING_expand_26 }
@@ -2888,7 +2935,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_28
 		icon = GFX_mingf_107
-		x = 26
+		x = 66
 		y = 42
 		dynamic = yes
 		prerequisite = { focus = MING_expand_27 }
@@ -2910,7 +2957,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_29
 		icon = GFX_mingf_108
-		x = 26
+		x = 66
 		y = 60
 		dynamic = yes
 		prerequisite = { focus = MING_expand_12 }
@@ -2932,7 +2979,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_30
 		icon = GFX_mingf_109
-		x = 28
+		x = 68
 		y = 2
 		dynamic = yes
 		prerequisite = { focus = MING_yongle_dadian }
@@ -2954,7 +3001,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_31
 		icon = GFX_mingf_110
-		x = 24
+		x = 64
 		y = 6
 		dynamic = yes
 		prerequisite = { focus = MING_reform_five_year }
@@ -2976,7 +3023,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_32
 		icon = GFX_mingf_111
-		x = 28
+		x = 68
 		y = 6
 		dynamic = yes
 		prerequisite = { focus = MING_expand_01 }
@@ -2999,7 +3046,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_33
 		icon = GFX_mingf_112
-		x = 28
+		x = 68
 		y = 26
 		dynamic = yes
 		prerequisite = { focus = MING_open_ports }
@@ -3022,7 +3069,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_34
 		icon = GFX_mingf_113
-		x = 24
+		x = 64
 		y = 30
 		dynamic = yes
 		prerequisite = { focus = MING_reform_great_leap }
@@ -3045,7 +3092,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_35
 		icon = GFX_mingf_114
-		x = 28
+		x = 68
 		y = 30
 		dynamic = yes
 		prerequisite = { focus = MING_expand_05 }
@@ -3068,7 +3115,7 @@ focus_tree = {
 	focus = {
 		id = MING_expand_36
 		icon = GFX_mingf_115
-		x = 24
+		x = 64
 		y = 34
 		dynamic = yes
 		prerequisite = { focus = MING_expand_06 }
