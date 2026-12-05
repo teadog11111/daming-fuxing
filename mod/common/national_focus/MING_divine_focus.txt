@@ -374,7 +374,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_army
 		
-			add_army_experience = 25
+			add_army_xp = 25
 		}
 	}
 	focus = {
@@ -403,7 +403,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_army
 		
-			add_army_experience = 25
+			add_army_xp = 25
 		}
 	}
 	focus = {
@@ -460,7 +460,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_army
 		
-			add_army_experience = 25
+			add_army_xp = 25
 		}
 	}
 	focus = {
@@ -490,7 +490,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_army
 		
-			add_army_experience = 25
+			add_army_xp = 25
 		}
 	}
 	focus = {
@@ -521,7 +521,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_army
 		
-			add_army_experience = 50
+			add_army_xp = 50
 		}
 	}
 	focus = {
@@ -844,7 +844,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_navy
 		
-			add_navy_experience = 25
+			add_navy_xp = 25
 		}
 	}
 	focus = {
@@ -874,7 +874,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_navy
 		
-			add_navy_experience = 15
+			add_navy_xp = 15
 		}
 	}
 	focus = {
@@ -924,8 +924,8 @@ focus_tree = {
 			add_ideas = MING_idea_tribute
 			add_political_power = 100
 			set_country_flag = MING_tribute
-			if = {limit={country_exists=TIB} puppet=TIB}
-			if = {limit={country_exists=SIA} puppet=SIA}
+			if = { limit = { country_exists = TIB TIB = { is_subject = no } } puppet = TIB }
+			if = { limit = { country_exists = SIA SIA = { is_subject = no } } puppet = SIA }
 			set_country_flag = MING_mech_tribute
 			add_to_variable = {MING_mandate=10}
 		
@@ -1020,7 +1020,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_navy
 		
-			add_navy_experience = 50
+			add_navy_xp = 50
 		}
 	}
 	focus = {
@@ -1075,7 +1075,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_air
 		
-			add_air_experience = 25
+			add_air_xp = 25
 		}
 	}
 	focus = {
@@ -1104,7 +1104,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_air
 		
-			add_air_experience = 25
+			add_air_xp = 25
 		}
 	}
 	focus = {
@@ -1135,7 +1135,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_navy
 		
-			add_air_experience = 25
+			add_air_xp = 25
 		}
 	}
 	focus = {
@@ -1164,7 +1164,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_air
 		
-			add_air_experience = 30
+			add_air_xp = 30
 		}
 	}
 	focus = {
@@ -1222,7 +1222,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_air
 		
-			add_air_experience = 30
+			add_air_xp = 30
 		}
 	}
 	focus = {
@@ -1251,7 +1251,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_air
 		
-			add_air_experience = 50
+			add_air_xp = 50
 		}
 	}
 	focus = {
@@ -1278,7 +1278,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_air
 		
-			add_air_experience = 25
+			add_air_xp = 25
 		}
 	}
 	focus = {
@@ -1424,7 +1424,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_navy
 		
-			add_navy_experience = 25
+			add_navy_xp = 25
 		}
 	}
 	focus = {
@@ -1453,7 +1453,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_navy
 		
-			add_navy_experience = 25
+			add_navy_xp = 25
 		}
 	}
 	focus = {
@@ -1482,7 +1482,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_navy
 		
-			add_navy_experience = 15
+			add_navy_xp = 15
 		}
 	}
 	focus = {
@@ -1563,7 +1563,7 @@ focus_tree = {
 		
 		
 			# MING_EXTRA3
-			if = { limit = { country_exists = TIB TIB = { NOT = { is_puppet_of = ROOT } } } puppet = TIB }
+			if = { limit = { country_exists = TIB TIB = { is_subject = no } } puppet = TIB }
 			add_political_power = 75
 		
 		

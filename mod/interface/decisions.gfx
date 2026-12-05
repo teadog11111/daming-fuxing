@@ -3913,4 +3913,17 @@ spriteTypes = {
 		name = "GFX_qingf_051"
 		texturefile = "gfx/interface/goals/QING_ic/GFX_qingf_051.dds"
 	}
+
+	spriteType = {
+		name = "GFX_unit_MING_shenjiying_icon_small"
+		texturefile = "gfx/texticons/unit_cavalry_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
+	spriteType = {
+		name = "GFX_unit_MAN_banner_cavalry_icon_small"
+		texturefile = "gfx/texticons/unit_cavalry_icon_small.dds"
+		legacy_lazy_load = no
+		noOfFrames = 2
+	}
 }
