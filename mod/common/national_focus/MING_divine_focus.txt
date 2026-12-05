@@ -374,7 +374,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_army
 		
-			add_army_xp = 25
+			army_experience = 25
 		}
 	}
 	focus = {
@@ -403,7 +403,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_army
 		
-			add_army_xp = 25
+			army_experience = 25
 		}
 	}
 	focus = {
@@ -460,7 +460,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_army
 		
-			add_army_xp = 25
+			army_experience = 25
 		}
 	}
 	focus = {
@@ -490,7 +490,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_army
 		
-			add_army_xp = 25
+			army_experience = 25
 		}
 	}
 	focus = {
@@ -521,7 +521,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_army
 		
-			add_army_xp = 50
+			army_experience = 50
 		}
 	}
 	focus = {
@@ -844,7 +844,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_navy
 		
-			add_navy_xp = 25
+			navy_experience = 25
 		}
 	}
 	focus = {
@@ -874,7 +874,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_navy
 		
-			add_navy_xp = 15
+			navy_experience = 15
 		}
 	}
 	focus = {
@@ -1020,7 +1020,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_navy
 		
-			add_navy_xp = 50
+			navy_experience = 50
 		}
 	}
 	focus = {
@@ -1075,7 +1075,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_air
 		
-			add_air_xp = 25
+			air_experience = 25
 		}
 	}
 	focus = {
@@ -1104,7 +1104,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_air
 		
-			add_air_xp = 25
+			air_experience = 25
 		}
 	}
 	focus = {
@@ -1135,7 +1135,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_navy
 		
-			add_air_xp = 25
+			air_experience = 25
 		}
 	}
 	focus = {
@@ -1164,7 +1164,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_air
 		
-			add_air_xp = 30
+			air_experience = 30
 		}
 	}
 	focus = {
@@ -1222,7 +1222,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_air
 		
-			add_air_xp = 30
+			air_experience = 30
 		}
 	}
 	focus = {
@@ -1251,7 +1251,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_air
 		
-			add_air_xp = 50
+			air_experience = 50
 		}
 	}
 	focus = {
@@ -1278,7 +1278,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_air
 		
-			add_air_xp = 25
+			air_experience = 25
 		}
 	}
 	focus = {
@@ -1424,7 +1424,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_navy
 		
-			add_navy_xp = 25
+			navy_experience = 25
 		}
 	}
 	focus = {
@@ -1453,7 +1453,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_navy
 		
-			add_navy_xp = 25
+			navy_experience = 25
 		}
 	}
 	focus = {
@@ -1482,7 +1482,7 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_navy
 		
-			add_navy_xp = 15
+			navy_experience = 15
 		}
 	}
 	focus = {

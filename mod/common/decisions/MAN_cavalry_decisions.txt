@@ -11,7 +11,7 @@ MAN_cav_cat = {
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 8000 }
 			add_manpower = 20000
 			load_oob = "MAN_qing_banner_cavalry"
-			add_army_xp = 25
+			army_experience = 25
 		}
 		ai_will_do = { factor = 10 }
 	}
@@ -38,7 +38,7 @@ MAN_cav_cat = {
 			set_country_flag = MAN_guanning_done
 			add_ideas = MAN_idea_guanning_iron
 			add_equipment_to_stockpile = { type = infantry_equipment amount = 6000 }
-			add_army_xp = 50
+			army_experience = 50
 		}
 		ai_will_do = { factor = 10 }
 	}
