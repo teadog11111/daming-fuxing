@@ -3333,6 +3333,303 @@ defined_text = {
 }
 
 defined_text = {
+	name = MING_god_cat
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_god_cat_ancient
+	}
+	text = {
+		localization_key = MING_god_cat_normal
+	}
+}
+
+defined_text = {
+	name = MING_last_stand
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_last_stand_ancient
+	}
+	text = {
+		localization_key = MING_last_stand_normal
+	}
+}
+
+defined_text = {
+	name = MING_last_stand_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_last_stand_desc_ancient
+	}
+	text = {
+		localization_key = MING_last_stand_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_grand_review_dec
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_grand_review_dec_ancient
+	}
+	text = {
+		localization_key = MING_grand_review_dec_normal
+	}
+}
+
+defined_text = {
+	name = MING_grand_review_dec_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_grand_review_dec_desc_ancient
+	}
+	text = {
+		localization_key = MING_grand_review_dec_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_volley_dec
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_volley_dec_ancient
+	}
+	text = {
+		localization_key = MING_volley_dec_normal
+	}
+}
+
+defined_text = {
+	name = MING_volley_dec_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_volley_dec_desc_ancient
+	}
+	text = {
+		localization_key = MING_volley_dec_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_voyage_dec
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_voyage_dec_ancient
+	}
+	text = {
+		localization_key = MING_voyage_dec_normal
+	}
+}
+
+defined_text = {
+	name = MING_voyage_dec_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_voyage_dec_desc_ancient
+	}
+	text = {
+		localization_key = MING_voyage_dec_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_tribute_dec
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_tribute_dec_ancient
+	}
+	text = {
+		localization_key = MING_tribute_dec_normal
+	}
+}
+
+defined_text = {
+	name = MING_tribute_dec_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_tribute_dec_desc_ancient
+	}
+	text = {
+		localization_key = MING_tribute_dec_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_god_i
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_god_i_ancient
+	}
+	text = {
+		localization_key = MING_god_i_normal
+	}
+}
+
+defined_text = {
+	name = MING_god_i_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_god_i_desc_ancient
+	}
+	text = {
+		localization_key = MING_god_i_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_god_ii
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_god_ii_ancient
+	}
+	text = {
+		localization_key = MING_god_ii_normal
+	}
+}
+
+defined_text = {
+	name = MING_god_ii_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_god_ii_desc_ancient
+	}
+	text = {
+		localization_key = MING_god_ii_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_god_iii
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_god_iii_ancient
+	}
+	text = {
+		localization_key = MING_god_iii_normal
+	}
+}
+
+defined_text = {
+	name = MING_god_iii_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_god_iii_desc_ancient
+	}
+	text = {
+		localization_key = MING_god_iii_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_god_iv
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_god_iv_ancient
+	}
+	text = {
+		localization_key = MING_god_iv_normal
+	}
+}
+
+defined_text = {
+	name = MING_god_iv_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_god_iv_desc_ancient
+	}
+	text = {
+		localization_key = MING_god_iv_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_last_stand_buff
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_last_stand_buff_ancient
+	}
+	text = {
+		localization_key = MING_last_stand_buff_normal
+	}
+}
+
+defined_text = {
+	name = MING_last_stand_buff_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_last_stand_buff_desc_ancient
+	}
+	text = {
+		localization_key = MING_last_stand_buff_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_grand_review_buff
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_grand_review_buff_ancient
+	}
+	text = {
+		localization_key = MING_grand_review_buff_normal
+	}
+}
+
+defined_text = {
+	name = MING_grand_review_buff_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_grand_review_buff_desc_ancient
+	}
+	text = {
+		localization_key = MING_grand_review_buff_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_volley_buff
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_volley_buff_ancient
+	}
+	text = {
+		localization_key = MING_volley_buff_normal
+	}
+}
+
+defined_text = {
+	name = MING_volley_buff_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_volley_buff_desc_ancient
+	}
+	text = {
+		localization_key = MING_volley_buff_desc_normal
+	}
+}
+
+defined_text = {
+	name = MING_voyage_buff
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_voyage_buff_ancient
+	}
+	text = {
+		localization_key = MING_voyage_buff_normal
+	}
+}
+
+defined_text = {
+	name = MING_voyage_buff_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_voyage_buff_desc_ancient
+	}
+	text = {
+		localization_key = MING_voyage_buff_desc_normal
+	}
+}
+
+defined_text = {
 	name = MING_restoration_cat
 	text = {
 		trigger = { has_global_flag = MING_ancient_script }

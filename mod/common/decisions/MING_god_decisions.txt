@@ -1,0 +1,58 @@
+MING_god_cat = {
+	MING_last_stand = {
+		icon = GFX_decision_generic_army_support
+		cost = 50
+		days_re_enable = 180
+		available = { has_country_flag = MING_can_last_stand has_war = yes OR = { stability < 0.5 war_support < 0.5 } }
+		complete_effect = {
+			add_timed_idea = { idea = MING_last_stand_buff days = 180 }
+			add_manpower = 200000
+			add_war_support = 0.05
+		}
+		ai_will_do = { factor = 10 }
+	}
+	MING_grand_review_dec = {
+		icon = GFX_decision_generic_army_support
+		cost = 75
+		days_re_enable = 180
+		available = { has_country_flag = MING_can_last_stand }
+		complete_effect = {
+			add_timed_idea = { idea = MING_grand_review_buff days = 180 }
+			army_experience = 25
+		}
+		ai_will_do = { factor = 5 }
+	}
+	MING_volley_dec = {
+		icon = GFX_decision_generic_army_support
+		cost = 50
+		days_re_enable = 60
+		available = { has_country_flag = MING_can_volley has_war = yes }
+		complete_effect = {
+			add_timed_idea = { idea = MING_volley_buff days = 60 }
+		}
+		ai_will_do = { factor = 10 }
+	}
+	MING_voyage_dec = {
+		icon = GFX_decision_generic_civil_support
+		cost = 75
+		days_re_enable = 180
+		available = { has_country_flag = MING_can_voyage }
+		complete_effect = {
+			add_timed_idea = { idea = MING_voyage_buff days = 180 }
+			navy_experience = 25
+		}
+		ai_will_do = { factor = 5 }
+	}
+	MING_tribute_dec = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 50
+		days_re_enable = 120
+		available = { has_country_flag = MING_can_tribute }
+		complete_effect = {
+			add_political_power = 100
+			add_stability = 0.03
+			random_owned_state = { add_resource = { type = steel amount = 20 } }
+		}
+		ai_will_do = { factor = 5 }
+	}
+}

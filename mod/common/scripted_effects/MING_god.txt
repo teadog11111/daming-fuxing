@@ -1,0 +1,36 @@
+MING_apply_god = {
+	if = {
+		limit = { check_variable = { var = MING_god_level value > 14 } }
+		if = { limit = { has_idea = MING_god_iii } remove_ideas = MING_god_iii }
+		if = { limit = { has_idea = MING_god_ii } remove_ideas = MING_god_ii }
+		if = { limit = { has_idea = MING_god_i } remove_ideas = MING_god_i }
+		add_ideas = MING_god_iv
+	}
+	else_if = {
+		limit = { check_variable = { var = MING_god_level value > 9 } }
+		if = { limit = { has_idea = MING_god_iv } remove_ideas = MING_god_iv }
+		if = { limit = { has_idea = MING_god_ii } remove_ideas = MING_god_ii }
+		if = { limit = { has_idea = MING_god_i } remove_ideas = MING_god_i }
+		add_ideas = MING_god_iii
+	}
+	else_if = {
+		limit = { check_variable = { var = MING_god_level value > 5 } }
+		if = { limit = { has_idea = MING_god_iv } remove_ideas = MING_god_iv }
+		if = { limit = { has_idea = MING_god_iii } remove_ideas = MING_god_iii }
+		if = { limit = { has_idea = MING_god_i } remove_ideas = MING_god_i }
+		add_ideas = MING_god_ii
+	}
+	else_if = {
+		limit = { check_variable = { var = MING_god_level value > 0 } }
+		if = { limit = { has_idea = MING_god_iv } remove_ideas = MING_god_iv }
+		if = { limit = { has_idea = MING_god_iii } remove_ideas = MING_god_iii }
+		if = { limit = { has_idea = MING_god_ii } remove_ideas = MING_god_ii }
+		add_ideas = MING_god_i
+	}
+}
+
+MING_god_awaken = {
+	if = { limit = { NOT = { check_variable = { var = MING_god_level value > 0 } } } set_variable = { MING_god_level = 0 } }
+	add_to_variable = { MING_god_level = 1 }
+	MING_apply_god = yes
+}

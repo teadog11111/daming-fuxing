@@ -164,6 +164,8 @@ focus_tree = {
 		
 			# MING_BUFF
 			add_ideas = MING_buff_research
+		
+			MING_god_awaken = yes
 		}
 	}
 	focus = {
@@ -249,6 +251,8 @@ focus_tree = {
 		
 			# MING_BUFF
 			add_ideas = MING_buff_politics
+		
+			MING_god_awaken = yes
 		}
 	}
 	focus = {
@@ -278,6 +282,8 @@ focus_tree = {
 		
 			# MING_BUFF
 			add_ideas = MING_buff_politics
+		
+			MING_god_awaken = yes
 		}
 	}
 	focus = {
@@ -375,6 +381,8 @@ focus_tree = {
 			add_ideas = MING_buff_army
 		
 			army_experience = 25
+		
+			MING_god_awaken = yes
 		}
 	}
 	focus = {
@@ -522,6 +530,9 @@ focus_tree = {
 			add_ideas = MING_buff_army
 		
 			army_experience = 50
+		
+			MING_god_awaken = yes
+			set_country_flag = MING_can_last_stand
 		}
 	}
 	focus = {
@@ -550,6 +561,9 @@ focus_tree = {
 		
 			# MING_BUFF
 			add_ideas = MING_buff_army
+		
+			MING_god_awaken = yes
+			set_country_flag = MING_can_volley
 		}
 	}
 	focus = {
@@ -638,6 +652,8 @@ focus_tree = {
 		
 			# MING_BUFF
 			add_ideas = MING_buff_eco
+		
+			MING_god_awaken = yes
 		}
 	}
 	focus = {
@@ -785,6 +801,8 @@ focus_tree = {
 		
 			# MING_BUFF
 			add_ideas = MING_buff_eco
+		
+			MING_god_awaken = yes
 		}
 	}
 	focus = {
@@ -845,6 +863,9 @@ focus_tree = {
 			add_ideas = MING_buff_navy
 		
 			navy_experience = 25
+		
+			MING_god_awaken = yes
+			set_country_flag = MING_can_voyage
 		}
 	}
 	focus = {
@@ -1021,6 +1042,8 @@ focus_tree = {
 			add_ideas = MING_buff_navy
 		
 			navy_experience = 50
+		
+			MING_god_awaken = yes
 		}
 	}
 	focus = {
@@ -1223,6 +1246,8 @@ focus_tree = {
 			add_ideas = MING_buff_air
 		
 			air_experience = 30
+		
+			MING_god_awaken = yes
 		}
 	}
 	focus = {
@@ -1252,6 +1277,8 @@ focus_tree = {
 			add_ideas = MING_buff_air
 		
 			air_experience = 50
+		
+			MING_god_awaken = yes
 		}
 	}
 	focus = {
@@ -1772,6 +1799,9 @@ focus_tree = {
 			# MING_BUFF
 			add_ideas = MING_buff_politics
 			set_country_flag = MING_annex_subjects
+		
+			MING_god_awaken = yes
+			set_country_flag = MING_can_tribute
 		}
 	}
 	focus = {
@@ -2267,6 +2297,8 @@ focus_tree = {
 		
 			# MING_BUFF
 			add_ideas = MING_buff_politics
+		
+			MING_god_awaken = yes
 		}
 	}
 	focus = {
@@ -2313,6 +2345,8 @@ focus_tree = {
 		
 			# MING_BUFF
 			add_ideas = MING_buff_politics
+		
+			MING_god_awaken = yes
 		}
 	}
 	focus = {
