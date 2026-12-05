@@ -204,7 +204,7 @@ MING_idea_divine_artillery = {
 			removal_cost = -1
 
 			modifier = {
-				army_artillery_attack_factor = 0.10
+				army_attack_factor = 0.10
 				army_artillery_defence_factor = 0.05
 			}
 		}
@@ -1038,7 +1038,7 @@ MING_idea_artillery_doctrine = {
 			removal_cost = -1
 
 			modifier = {
-				army_artillery_attack_factor = 0.15
+				army_attack_factor = 0.15
 				army_artillery_defence_factor = 0.05
 			}
 		}

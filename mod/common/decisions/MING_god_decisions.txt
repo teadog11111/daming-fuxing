@@ -3,7 +3,7 @@ MING_god_cat = {
 		icon = GFX_decision_generic_army_support
 		cost = 50
 		days_re_enable = 180
-		available = { has_country_flag = MING_can_last_stand has_war = yes OR = { stability < 0.5 war_support < 0.5 } }
+		available = { has_country_flag = MING_can_last_stand has_war = yes OR = { has_stability < 0.5 has_war_support < 0.5 } }
 		complete_effect = {
 			add_timed_idea = { idea = MING_last_stand_buff days = 180 }
 			add_manpower = 200000

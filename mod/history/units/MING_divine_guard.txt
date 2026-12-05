@@ -5,12 +5,10 @@ division_template = {
 		MING_shenjiying = { x = 0 y = 0 }
 		MING_shenjiying = { x = 1 y = 0 }
 		MING_shenjiying = { x = 2 y = 0 }
-		artillery = { x = 0 y = 1 }
 		artillery = { x = 1 y = 1 }
 	}
 	support = {
 		engineer = { x = 0 y = 0 }
-		artillery = { x = 0 y = 1 }
 	}
 }
 units = {

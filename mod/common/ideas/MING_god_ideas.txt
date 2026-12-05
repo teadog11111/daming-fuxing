@@ -32,7 +32,7 @@ ideas = {
 				research_speed_factor = 0.10
 				production_factory_efficiency_gain_factor = 0.10
 				army_org_factor = 0.05
-				artillery_attack_factor = 0.10
+				army_attack_factor = 0.10
 				war_support_factor = 0.05
 			}
 		}
@@ -46,7 +46,7 @@ ideas = {
 				research_speed_factor = 0.15
 				production_factory_efficiency_gain_factor = 0.15
 				army_org_factor = 0.08
-				artillery_attack_factor = 0.15
+				army_attack_factor = 0.15
 				war_support_factor = 0.10
 				consumer_goods_factor = -0.03
 			}
@@ -78,7 +78,6 @@ ideas = {
 			allowed = { always = yes }
 			removal_cost = -1
 			modifier = {
-				artillery_attack_factor = 0.25
 				army_attack_factor = 0.15
 			}
 		}

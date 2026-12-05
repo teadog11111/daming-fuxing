@@ -544,11 +544,13 @@ country_event = {
 	option = {
 		name = MING_28_a
 
-		remove_trait = { trait = generallissimo }
-		remove_trait = { trait = CHI_generallissimo_sea }
-		remove_trait = { trait = blue_shirt_connections_0 }
-		add_trait = { trait = MING_son_of_heaven }
-		add_trait = { trait = MING_restorer_of_ming }
+		CHI_chiang_kaishek = {
+			remove_trait = { trait = generallissimo ideology = despotism }
+			remove_trait = { trait = CHI_generallissimo_sea ideology = despotism }
+			remove_trait = { trait = blue_shirt_connections_0 ideology = despotism }
+			add_trait = { trait = MING_son_of_heaven ideology = despotism }
+			add_trait = { trait = MING_restorer_of_ming ideology = despotism }
+		}
 	}
 }
 
