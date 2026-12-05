@@ -1,0 +1,10 @@
+﻿l_simp_chinese:
+ MING_vassal_cat: "藩属"
+ MING_vassal_cat_normal: "藩属"
+ MING_vassal_cat_ancient: "藩屬"
+ MING_annex_vassals: "收藩属为直辖"
+ MING_annex_vassals_normal: "收藩属为直辖"
+ MING_annex_vassals_ancient: "收藩屬為直轄"
+ MING_annex_vassals_desc: "将现有附属国并入版图，其地尽为朝廷核心。消耗 150 政治点。"
+ MING_annex_vassals_desc_normal: "将现有附属国并入版图，其地尽为朝廷核心。消耗 150 政治点。"
+ MING_annex_vassals_desc_ancient: "將現有附屬國并入版圖，其地盡為朝廷核心。消耗 150 政治點。"

@@ -1,0 +1,20 @@
+MING_vassal_cat = {
+	MING_annex_vassals = {
+		icon = GFX_decision_generic_political_discourse
+		cost = 150
+		days_re_enable = 180
+		available = {
+			any_country = { is_subject_of = ROOT }
+		}
+		complete_effect = {
+			every_country = {
+				limit = { is_subject_of = ROOT }
+				ROOT = { annex_country = { target = PREV transfer_troops = yes } }
+			}
+			every_owned_state = { add_core_of = ROOT }
+			add_war_support = 0.05
+			add_stability = 0.03
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

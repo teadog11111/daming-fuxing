@@ -15420,3 +15420,36 @@ defined_text = {
 		localization_key = MING_sys_qm_war_desc_normal
 	}
 }
+
+defined_text = {
+	name = MING_vassal_cat
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_vassal_cat_ancient
+	}
+	text = {
+		localization_key = MING_vassal_cat_normal
+	}
+}
+
+defined_text = {
+	name = MING_annex_vassals
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_annex_vassals_ancient
+	}
+	text = {
+		localization_key = MING_annex_vassals_normal
+	}
+}
+
+defined_text = {
+	name = MING_annex_vassals_desc
+	text = {
+		trigger = { has_global_flag = MING_ancient_script }
+		localization_key = MING_annex_vassals_desc_ancient
+	}
+	text = {
+		localization_key = MING_annex_vassals_desc_normal
+	}
+}
