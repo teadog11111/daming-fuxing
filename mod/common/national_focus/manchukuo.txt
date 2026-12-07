@@ -2926,10 +2926,10 @@ focus_tree = {
 		id = MAN_qing_bloodless_restoration
 		icon = GFX_qingf_024
 
-		x = 18
-		y = 17
+		x = 0
+		y = 3
 		dynamic = yes
-		prerequisite = { focus = MAN_purge_the_general_affairs_council }
+		prerequisite = { focus = MAN_independence_war }
 		cost = 1
 
 		ai_will_do = {
