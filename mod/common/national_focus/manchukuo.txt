@@ -2479,7 +2479,7 @@ focus_tree = {
 			# MING_RICH
 			random_owned_state = { add_building_construction = { type = arms_factory level = 2 instant_build = yes } }
 			random_owned_state = { add_building_construction = { type = bunker level = 2 instant_build = yes } }
-			add_equipment_to_stockpile = { type = support_equipment amount = 3000 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 3000 }
 		}
 	}
 	focus = {
@@ -2619,7 +2619,7 @@ focus_tree = {
 		
 			# MING_RICH
 			random_owned_state = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
-			add_equipment_to_stockpile = { type = support_equipment amount = 3000 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 3000 }
 		}
 	}
 	focus = {
@@ -2757,7 +2757,7 @@ focus_tree = {
 		
 			# MING_RICH
 			random_owned_state = { add_building_construction = { type = dockyard level = 2 instant_build = yes } }
-			add_equipment_to_stockpile = { type = support_equipment amount = 3000 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 3000 }
 		}
 	}
 	focus = {
@@ -2895,7 +2895,7 @@ focus_tree = {
 			# MING_RICH
 			add_political_power = 100
 			add_ideas = MAN_buff_politics
-			add_equipment_to_stockpile = { type = support_equipment amount = 3000 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 3000 }
 		}
 	}
 	focus = {
@@ -2949,7 +2949,14 @@ focus_tree = {
 			}
 			if = {
 				limit = { country_exists = JAP }
-				puppet = JAP
+				JAP = {
+					if = { limit = { country_exists = MAN MAN = { is_subject_of = JAP } } release_puppet = MAN }
+					if = { limit = { country_exists = MEN MEN = { is_subject_of = JAP } } release_puppet = MEN }
+				}
+				if = {
+					limit = { NOT = { JAP = { any_country = { is_subject_of = JAP } } } }
+					puppet = JAP
+				}
 				JAP = { white_peace = CHI }
 			}
 			set_country_flag = MING_qm_active
@@ -3056,7 +3063,7 @@ focus_tree = {
 			# MING_RICH
 			add_political_power = 100
 			add_ideas = MAN_buff_politics
-			add_equipment_to_stockpile = { type = support_equipment amount = 3000 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 3000 }
 		}
 	}
 	focus = {
@@ -3195,7 +3202,7 @@ focus_tree = {
 			# MING_RICH
 			add_political_power = 100
 			add_ideas = MAN_buff_politics
-			add_equipment_to_stockpile = { type = support_equipment amount = 3000 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 3000 }
 		}
 	}
 	focus = {
@@ -3262,7 +3269,7 @@ focus_tree = {
 			# MING_RICH
 			add_political_power = 100
 			add_ideas = MAN_buff_politics
-			add_equipment_to_stockpile = { type = support_equipment amount = 3000 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 3000 }
 		}
 	}
 	focus = {
@@ -3348,7 +3355,7 @@ focus_tree = {
 			random_owned_state = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
 			random_owned_state = { add_building_construction = { type = infrastructure level = 2 instant_build = yes } }
 			add_ideas = MAN_buff_eco
-			add_equipment_to_stockpile = { type = support_equipment amount = 3000 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 3000 }
 		}
 	}
 	focus = {
@@ -3425,7 +3432,7 @@ focus_tree = {
 			# MING_RICH
 			random_owned_state = { add_building_construction = { type = industrial_complex level = 2 instant_build = yes } }
 			add_ideas = MAN_buff_research
-			add_equipment_to_stockpile = { type = support_equipment amount = 3000 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 3000 }
 		}
 	}
 	focus = {
@@ -3501,7 +3508,7 @@ focus_tree = {
 			random_owned_state = { add_building_construction = { type = naval_base level = 2 instant_build = yes } }
 			random_owned_state = { add_building_construction = { type = dockyard level = 2 instant_build = yes } }
 			add_ideas = MAN_buff_navy
-			add_equipment_to_stockpile = { type = support_equipment amount = 3000 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 3000 }
 		}
 	}
 	focus = {
@@ -3521,7 +3528,7 @@ focus_tree = {
 			random_owned_state = { add_building_construction = { type = air_base level = 2 instant_build = yes } }
 			random_owned_state = { add_building_construction = { type = radar_station level = 2 instant_build = yes } }
 			add_ideas = MAN_buff_air
-			add_equipment_to_stockpile = { type = support_equipment amount = 3000 }
+			add_equipment_to_stockpile = { type = support_equipment_1 amount = 3000 }
 		}
 	}
 

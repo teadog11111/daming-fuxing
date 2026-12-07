@@ -77,6 +77,12 @@ python tools/global_check2.py      # full consistency check
 - Overrides the vanilla Manchukuo tree and disables the DLC Manchukuo tree for MAN on purpose
 - New game recommended
 
+## Reference / 参考
+
+- docs/hoi4_reference/effects.md — 原版效果、触发器、修正器提取表
+- docs/hoi4_reference/modifiers.txt — 修正器白名单
+- docs/hoi4_reference/effects_raw.txt — 原版脚本键名频次
+
 ## Credits / 致谢
 
 - Art direction and reference images: the mod author
